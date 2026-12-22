@@ -32,9 +32,15 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: "3.12", cache: pip}
       - name: যন্ত্রপাতি
+        timeout-minutes: 20
         run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg librsvg2-bin fonts-noto-core libraqm0 libfribidi0 > /dev/null
+          # সার্ভার আটকে গেলে ৪ মিনিটে ছেড়ে আবার চেষ্টা (সর্বোচ্চ ৪ বার)
+          ok=0
+          for i in 1 2 3 4; do
+            if sudo timeout 240 bash -c 'export DEBIAN_FRONTEND=noninteractive; apt-get -o Acquire::http::Timeout=30 update -qq && apt-get -o Acquire::http::Timeout=30 -o DPkg::Lock::Timeout=60 install -y -qq --no-install-recommends ffmpeg librsvg2-bin fonts-noto-core libraqm0 libfribidi0 > /dev/null'; then ok=1; break; fi
+            echo "চেষ্টা $i আটকে গেল"; sudo dpkg --configure -a || true; sleep 10
+          done
+          [ $ok = 1 ]
           pip install -q -r requirements.txt
       - name: পরীক্ষা (কোড বদলালে)
         if: github.event_name == 'push'
