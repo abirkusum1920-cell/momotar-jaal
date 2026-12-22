@@ -75,6 +75,8 @@ def sanitize(spec, vertical=True, headline=""):
             y = _num(y, None, 0.05, 1.0)
             if y is None:
                 y = "ground"
+        if it["what"] in ("sun", "cloud_rain", "lightning"):  # আকাশের জিনিস কখনো মাটিতে নয়
+            y = 0.2
         in_hand = bool(it.get("in_hand")) and it["what"] in HANDHELD
         if it.get("in_hand") and not in_hand:
             warn.append(f"'{it['what']}' হাতে ধরা যায় না → মাটিতে")
