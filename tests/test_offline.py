@@ -1,11 +1,14 @@
 """ইন্টারনেট ছাড়া পরীক্ষা: হাতে লেখা নমুনা গল্প + কণ্ঠের বদলে সুর। আসল রেন্ডার, সাবটাইটেল, শব্দ, যাচাই।"""
 import json
+import os
 import shutil
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from studio import audio, config, pipeline, story  # noqa: E402
+
+os.environ.pop("GITHUB_REPOSITORY", None)  # পরীক্ষার ভিডিও কখনো Releases-এ উঠবে না
 
 L = lambda bn, hi, en: {"bn": bn, "hi": hi, "en": en}
 
