@@ -1,0 +1,437 @@
+{
+ "id": "MJ-20261222-01",
+ "date": "2026-12-22",
+ "settings": {
+  "automation": true,
+  "formats": [
+   "vertical"
+  ],
+  "duration": 60,
+  "genre": "mixed"
+ },
+ "script": {
+  "title": {
+   "bn": "অঙ্কুরের গান",
+   "hi": "अंकुर का गीत",
+   "en": "Song of the Sprout"
+  },
+  "synopsis_en": "A young girl named Meera plants a seed in a dry village field and cares for it patiently. When dark clouds finally gather and rain falls, the tiny seed sprouts into a bright green plant, bringing joy and life back to the earth.",
+  "synopsis_bn": "মীরা নামের একটি ছোট মেয়ে গ্রামের শুকনো মাঠে একটি বীজ বোনে এবং ধৈর্যের সাথে তার যত্ন নেয়। অবশেষে যখন মেঘ জমে বৃষ্টি নামে, তখন সেই ছোট বীজটি একটি সবুজ গাছ হয়ে ওঠে এবং মাটিতে প্রাণ ফিরিয়ে আনে।",
+  "characters": [
+   {
+    "id": "c1",
+    "name": {
+     "bn": "মীরা",
+     "hi": "मीरा",
+     "en": "Meera"
+    },
+    "type": "child",
+    "gender": "f",
+    "top": "#ff7043",
+    "bottom": "#4caf50"
+   }
+  ],
+  "scenes": [
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "শুকনো মাটিতে মীরা একটি ছোট্ট বীজ রাখল।",
+     "hi": "सूखी मिट्टी में मीरा ने एक छोटा बीज रखा।",
+     "en": "Meera placed a tiny seed in the dry soil."
+    },
+    "mood": "calm",
+    "sfx": "birds",
+    "visual": {
+     "bg": "field",
+     "night": false,
+     "camera": "medium",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "people": [
+      {
+       "who": "c1",
+       "pose": "crouch",
+       "face": "calm",
+       "x": 0.4,
+       "size": "big",
+       "flip": false
+      }
+     ],
+     "items": [
+      {
+       "what": "tree",
+       "x": 0.8,
+       "y": "ground",
+       "size": "big"
+      }
+     ],
+     "marks": []
+    }
+   },
+   {
+    "speaker": "c1",
+    "line": {
+     "bn": "তুমি জল চাও, তাই না?",
+     "hi": "तुम्हें पानी चाहिए, है ना?",
+     "en": "You need water, don't you?"
+    },
+    "mood": "hopeful",
+    "sfx": "none",
+    "visual": {
+     "bg": "field",
+     "night": false,
+     "camera": "close",
+     "focus": [
+      0.4,
+      0.6
+     ],
+     "people": [
+      {
+       "who": "c1",
+       "pose": "hold",
+       "face": "happy",
+       "x": 0.4,
+       "size": "big",
+       "flip": false
+      }
+     ],
+     "items": [
+      {
+       "what": "water_bottle",
+       "x": 0.5,
+       "y": "ground",
+       "size": "small",
+       "in_hand": true
+      }
+     ],
+     "marks": []
+    }
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "সে প্রতিদিন এক ফোঁটা করে জল দিত।",
+     "hi": "वह रोज एक बूंद पानी देती थी।",
+     "en": "Every day she poured a single drop of water."
+    },
+    "mood": "calm",
+    "sfx": "none",
+    "visual": {
+     "bg": "field",
+     "night": false,
+     "camera": "medium",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "people": [
+      {
+       "who": "c1",
+       "pose": "crouch",
+       "face": "calm",
+       "x": 0.4,
+       "size": "big",
+       "flip": false
+      }
+     ],
+     "items": [
+      {
+       "what": "bucket",
+       "x": 0.6,
+       "y": "ground",
+       "size": "small"
+      }
+     ],
+     "marks": []
+    }
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "কিন্তু আকাশ ছিল নীল ও মেঘহীন।",
+     "hi": "लेकिन आसमान नीला और बादलों से रहित था।",
+     "en": "But the sky stayed blue and cloudless."
+    },
+    "mood": "tense",
+    "sfx": "wind",
+    "visual": {
+     "bg": "heat",
+     "night": false,
+     "camera": "wide",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "people": [
+      {
+       "who": "c1",
+       "pose": "look_around",
+       "face": "sad",
+       "x": 0.5,
+       "size": "small",
+       "flip": false
+      }
+     ],
+     "items": [
+      {
+       "what": "sun",
+       "x": 0.8,
+       "y": "sky",
+       "size": "big"
+      }
+     ],
+     "marks": []
+    }
+   },
+   {
+    "speaker": "c1",
+    "line": {
+     "bn": "মেঘেরা, তোমরা কি আসবে না?",
+     "hi": "बादलों, क्या तुम नहीं आओगे?",
+     "en": "Clouds, will you not come?"
+    },
+    "mood": "sad",
+    "sfx": "none",
+    "visual": {
+     "bg": "field",
+     "night": false,
+     "camera": "medium",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "people": [
+      {
+       "who": "c1",
+       "pose": "hands_up",
+       "face": "sad",
+       "x": 0.5,
+       "size": "big",
+       "flip": false
+      }
+     ],
+     "items": [],
+     "marks": []
+    }
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "হঠাৎ আকাশে কালো মেঘ জমে উঠল।",
+     "hi": "अचानक आसमान में काले बादल घिर आए।",
+     "en": "Suddenly dark clouds gathered in the sky."
+    },
+    "mood": "hopeful",
+    "sfx": "thunder",
+    "visual": {
+     "bg": "storm",
+     "night": false,
+     "camera": "wide",
+     "focus": [
+      0.5,
+      0.5
+     ],
+     "people": [
+      {
+       "who": "c1",
+       "pose": "stand",
+       "face": "happy",
+       "x": 0.5,
+       "size": "small",
+       "flip": false
+      }
+     ],
+     "items": [
+      {
+       "what": "cloud_rain",
+       "x": 0.5,
+       "y": "sky",
+       "size": "big"
+      }
+     ],
+     "marks": []
+    }
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "ঝমঝম করে বৃষ্টি নামল মাটিতে।",
+     "hi": "झमाझम बारिश जमीन पर बरस पड़ी।",
+     "en": "Rain poured down heavily onto the earth."
+    },
+    "mood": "happy",
+    "sfx": "rain",
+    "visual": {
+     "bg": "field",
+     "night": false,
+     "camera": "medium",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "people": [
+      {
+       "who": "c1",
+       "pose": "dance",
+       "face": "happy",
+       "x": 0.5,
+       "size": "big",
+       "flip": false
+      }
+     ],
+     "items": [
+      {
+       "what": "cloud_rain",
+       "x": 0.5,
+       "y": "sky",
+       "size": "big"
+      }
+     ],
+     "marks": []
+    }
+   },
+   {
+    "speaker": "c1",
+    "line": {
+     "bn": "দেখো, ও জেগে উঠেছে!",
+     "hi": "देखो, वह जाग गया है!",
+     "en": "Look, it has awakened!"
+    },
+    "mood": "happy",
+    "sfx": "none",
+    "visual": {
+     "bg": "field",
+     "night": false,
+     "camera": "close",
+     "focus": [
+      0.5,
+      0.7
+     ],
+     "people": [
+      {
+       "who": "c1",
+       "pose": "point",
+       "face": "happy",
+       "x": 0.3,
+       "size": "big",
+       "flip": false
+      }
+     ],
+     "items": [
+      {
+       "what": "tree",
+       "x": 0.6,
+       "y": "ground",
+       "size": "small"
+      }
+     ],
+     "marks": [
+      {
+       "type": "tick",
+       "x": 0.6,
+       "y": 0.6
+      }
+     ]
+    }
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "ছোট্ট বীজটি হাসল নতুন পাতার রঙে।",
+     "hi": "छोटा बीज नए पत्तों के रंग में मुस्कुराया।",
+     "en": "The tiny seed smiled in vibrant green leaves."
+    },
+    "mood": "happy",
+    "sfx": "birds",
+    "visual": {
+     "bg": "field",
+     "night": false,
+     "camera": "wide",
+     "focus": [
+      0.5,
+      0.6
+     ],
+     "people": [
+      {
+       "who": "c1",
+       "pose": "happy",
+       "face": "happy",
+       "x": 0.5,
+       "size": "medium",
+       "flip": false
+      }
+     ],
+     "items": [
+      {
+       "what": "tree",
+       "x": 0.5,
+       "y": "ground",
+       "size": "big"
+      }
+     ],
+     "marks": [
+      {
+       "type": "heart",
+       "x": 0.5,
+       "y": 0.4
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "videos": {
+  "bn-vertical": {
+   "lang": "bn",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 49.3,
+   "resolution": "1080x1920",
+   "bytes": 5600848,
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261222-01/MJ-20261222-01-bn-vertical.mp4",
+   "error": "",
+   "made": "2026-12-22T18:13:50+05:30"
+  },
+  "hi-vertical": {
+   "lang": "hi",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 54.8,
+   "resolution": "1080x1920",
+   "bytes": 6056897,
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261222-01/MJ-20261222-01-hi-vertical.mp4",
+   "error": "",
+   "made": "2026-12-22T18:16:58+05:30"
+  },
+  "en-vertical": {
+   "lang": "en",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 52.8,
+   "resolution": "1080x1920",
+   "bytes": 5955205,
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261222-01/MJ-20261222-01-en-vertical.mp4",
+   "error": "",
+   "made": "2026-12-22T18:18:44+05:30"
+  }
+ },
+ "errors": [],
+ "rating": {
+  "scores": {
+   "originality": 4.0,
+   "emotion": 5.0,
+   "story": 4.0,
+   "characters": 4.0,
+   "cinematic": 6.0,
+   "engagement": 5.0
+  },
+  "overall": 4.7,
+  "reason_bn": "গল্পটি অত্যন্ত সাধারণ এবং প্রচলিত চমত্কার প্রকৃতির উপর আধারিত, যেখানে কোনো নতুনত্ব বা গভীরতা নেই। এর প্লট খুবই predictable এবং চরিত্রগুলোর বিকাশ ঘটেনি, তবে অ্যানিমেশনের জন্য দৃশ্যপট বেশ মানানসই।",
+  "by": "AI-এর নিজের মূল্যায়ন (দর্শকের রেটিং নয়)"
+ }
+}
