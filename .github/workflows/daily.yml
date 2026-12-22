@@ -1,0 +1,68 @@
+name: "🎬 মমতার জাল"
+on:
+  schedule:
+    - cron: "30 1 * * *"   # সকাল ৭:০০ IST
+    - cron: "30 3 * * *"   # ব্যাকআপ ৯:০০ IST (আজকের গল্প থাকলে শুধু বাকি কাজ করে)
+  workflow_dispatch:
+    inputs:
+      mode: {description: "new / retry / daily / site", default: "new"}
+      story_id: {description: "retry-র গল্প ID", default: ""}
+  push:
+    branches: [main]
+    paths: ["docs/**", "studio/**", "tests/**", ".github/workflows/daily.yml"]
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: momotar-jaal
+  cancel-in-progress: false
+env:
+  PYTHONUNBUFFERED: "1"
+jobs:
+  make:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12", cache: pip}
+      - name: যন্ত্রপাতি
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg librsvg2-bin fonts-noto-core libraqm0 libfribidi0 > /dev/null
+          pip install -q -r requirements.txt
+      - name: পরীক্ষা (কোড বদলালে)
+        if: github.event_name == 'push'
+        run: python tests/test_offline.py
+      - name: গল্প ও ভিডিও
+        if: github.event_name != 'push' && inputs.mode != 'site'
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GH_TOKEN: ${{ github.token }}
+          MODE: ${{ inputs.mode || 'daily' }}
+          STORY_ID: ${{ inputs.story_id }}
+        run: python -m studio.pipeline "$MODE" "$STORY_ID"
+      - name: হিসাব সংরক্ষণ
+        if: always()
+        run: |
+          git config user.name "momotar-jaal-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -A state
+          git diff --cached --quiet || git commit -qm "state: $(TZ=Asia/Kolkata date '+%F %H:%M')"
+          for i in 1 2 3; do git pull -q --rebase -X theirs && git push -q && break; sleep 5; done
+      - name: ড্যাশবোর্ড বানানো
+        if: always()
+        run: python -m studio.site
+      - uses: actions/configure-pages@v5
+        if: always()
+      - uses: actions/upload-pages-artifact@v3
+        if: always()
+        with: {path: _site}
+      - uses: actions/deploy-pages@v4
+        if: always()
+        id: deploy

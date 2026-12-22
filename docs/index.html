@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="bn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>মমতার জাল — স্টুডিও</title>
+<style>
+:root{--bg:#f6f5f8;--card:#fff;--ink:#1d1a26;--mute:#6b6678;--line:#e6e3ec;--acc:#7a2e8e;--ok:#17803d;--bad:#b3261e;--wait:#96690a}
+@media(prefers-color-scheme:dark){:root{--bg:#121017;--card:#1c1923;--ink:#f0eef5;--mute:#a49eb3;--line:#322d3d;--acc:#c77ddb;--ok:#5fd38a;--bad:#ff8a80;--wait:#e8bd5a}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+header,main,nav{max-width:760px;margin:auto;padding:12px}h1{font-size:22px;margin:4px 0}small,.mute{color:var(--mute)}
+nav{display:flex;gap:6px;position:sticky;top:0;background:var(--bg);z-index:2}
+button,select,input{font:inherit;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink);min-height:44px}
+button{cursor:pointer}button.on,button.main{background:var(--acc);border-color:var(--acc);color:var(--card)}nav button{flex:1}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.box,.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.box b{display:block;font-size:24px}.card{margin:10px 0}.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.filters>*{width:100%;min-width:0}
+.vid{border-top:1px solid var(--line);padding:10px 0}video{width:100%;max-height:70vh;background:#000;border-radius:10px}
+.done{color:var(--ok)}.failed{color:var(--bad)}.pending,.processing{color:var(--wait)}a{color:var(--acc)}
+label{display:block;margin:10px 0}label>select,label>input[type=number],label>input[type=password]{width:100%}
+</style>
+</head>
+<body>
+<header><h1>মমতার জাল</h1><small id="upd">লোড হচ্ছে…</small></header>
+<nav><button data-tab="home" class="on">ড্যাশবোর্ড</button><button data-tab="lib">লাইব্রেরি</button><button data-tab="ctl">নিয়ন্ত্রণ</button></nav>
+<main id="main"></main>
+<script>
+const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const LANG={bn:'বাংলা',hi:'হিন্দি',en:'ইংরেজি'}, FMT={vertical:'খাড়া ৯:১৬',landscape:'চওড়া ১৬:৯'}, ST={done:'তৈরি',failed:'ব্যর্থ',processing:'চলছে',pending:'বাকি'};
+const GEN={mixed:'মিশ্র',family:'পারিবারিক',mystery:'রহস্য',love:'ভালোবাসা',humanity:'মানবিকতা',drama:'নাটক',kids:'ছোটদের'};
+let D={stories:[],settings:{formats:[]},repo:''}, tab='home', F={q:'',date:'',lang:'',rating:'',status:'',format:''}, KEY='';
+try{KEY=localStorage.getItem('mj-key')||''}catch(e){}
+const repo=()=>D.repo||(location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]);
+async function gh(path,opt={}){const r=await fetch('https://api.github.com/repos/'+repo()+path,{...opt,cache:'no-store',headers:{Accept:'application/vnd.github+json',...(KEY?{Authorization:'Bearer '+KEY}:{})}});if(!r.ok)throw new Error('GitHub '+r.status);return r.status===204?null:r.json()}
+const videos=()=>D.stories.flatMap(s=>Object.entries(s.videos).map(([k,v])=>({...v,key:k,story:s})));
+function vcard(v){return `<div class="vid"><b>${LANG[v.lang]} · ${FMT[v.format]}</b> — <span class="${esc(v.status)}">${ST[v.status]||esc(v.status)}</span>
+${v.status==='done'?`<div class="mute">${v.duration} সেকেন্ড · ${esc(v.resolution)} · ${(v.bytes/1048576).toFixed(1)} MB</div>
+${v.play?`<video controls playsinline preload="metadata" src="${esc(v.play)}"></video>`:'<div class="mute">পুরোনো ভিডিও — ডাউনলোড করে দেখুন</div>'}
+<a href="${esc(v.url)}">⬇️ ডাউনলোড</a>`:v.error?`<div class="failed">কারণ: ${esc(v.error)} (চেষ্টা ${v.tries})</div>`:''}</div>`}
+function scard(s,vs){const r=s.rating;return `<div class="card"><b>${esc(s.script.title.bn)}</b><div class="mute">${esc(s.id)} · ${esc(s.date)}${r?` · AI রেটিং ${r.overall}/১০`:''}</div>
+<details><summary>বিস্তারিত ও ভিডিও</summary><p>${esc(s.script.synopsis_bn||s.script.synopsis_en)}</p>
+${r?`<p><b>${esc(r.by)}</b><br>${Object.entries(r.scores).map(([k,v])=>`${({originality:'মৌলিকতা',emotion:'আবেগ',story:'গল্পের মান',characters:'চরিত্র',cinematic:'সিনেমা-গুণ',engagement:'দর্শক টানা'})[k]}: ${v}`).join(' · ')}<br>${esc(r.reason_bn)}</p>`:'<p class="mute">রেটিং বাকি</p>'}
+${['bn','hi','en'].map(l=>`<details><summary>${LANG[l]} গল্প</summary><p>${s.script.scenes.map(x=>esc(x.line[l])).join('<br>')}</p></details>`).join('')}
+${vs.map(vcard).join('')}</details></div>`}
+function home(){const v=videos(),n=x=>v.filter(y=>y.status===x).length,r=D.stories.filter(s=>s.rating);
+const t=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'}),td=D.stories.filter(s=>s.date===t),tv=v.filter(x=>x.story.date===t);
+return `<div class="grid">${[['গল্প',D.stories.length],['মোট ভিডিও',v.length],['তৈরি',n('done')],['চলছে',n('processing')],['ব্যর্থ',n('failed')],['গড় AI রেটিং',r.length?(r.reduce((a,s)=>a+s.rating.overall,0)/r.length).toFixed(1):'—']].map(([a,b])=>`<div class="box"><b>${b}</b><small>${a}</small></div>`).join('')}</div>
+<div class="card"><b>আজকের রিপোর্ট</b><br>গল্প: ${td.length} · ভিডিও তৈরি: ${tv.filter(x=>x.status==='done').length}/${tv.length} · ব্যর্থ: ${tv.filter(x=>x.status==='failed').length}
+${D.last_error?`<div class="failed">শেষ সমস্যা (${esc(D.last_error.at)}): ${esc(D.last_error.error)}</div>`:''}</div>
+<div id="run" class="card mute">উৎপাদনের অবস্থা দেখা হচ্ছে…</div>${D.stories.slice(0,3).map(s=>scard(s,videos().filter(x=>x.story===s))).join('')||'<p class="mute">এখনও কোনও গল্প তৈরি হয়নি।</p>'}`}
+function list(){const out=D.stories.map(s=>{if(F.date&&s.date!==F.date)return'';if(F.rating&&!(s.rating&&s.rating.overall>=+F.rating))return'';
+if(F.q&&!JSON.stringify([s.id,s.script.title,s.script.synopsis_en,s.script.synopsis_bn]).toLowerCase().includes(F.q.toLowerCase()))return'';
+const vs=videos().filter(x=>x.story===s&&(!F.lang||x.lang===F.lang)&&(!F.status||x.status===F.status)&&(!F.format||x.format===F.format));
+return vs.length?scard(s,vs):''}).join('');$('#list').innerHTML=out||'<p class="mute">কিছু পাওয়া যায়নি।</p>'}
+const opts=(o,sel)=>Object.entries(o).map(([k,v])=>`<option value="${k}"${k===String(sel)?' selected':''}>${v}</option>`).join('');
+function lib(){return `<div class="filters"><input id="q" placeholder="খুঁজুন" value="${esc(F.q)}"><input id="date" type="date" value="${esc(F.date)}">
+<select id="lang">${opts({'':'সব ভাষা',...LANG},F.lang)}</select><select id="rating">${opts({'':'সব রেটিং',6:'৬+',7:'৭+',8:'৮+',9:'৯+'},F.rating)}</select>
+<select id="status">${opts({'':'সব অবস্থা',...ST},F.status)}</select><select id="format">${opts({'':'সব ফরম্যাট',...FMT},F.format)}</select></div><div id="list"></div>`}
+function ctl(){if(!KEY)return `<div class="card"><b>লগইন</b><p>শুধু মালিক বদলাতে পারবেন। আপনার GitHub টোকেন দিন।</p><label><input type="password" id="key" autocomplete="off"></label><button class="main" id="login">ঢুকুন</button><p id="msg"></p></div>`;
+const s=D.settings,d=[30,60,90,120,300];return `<div class="card">
+<label><input type="checkbox" id="auto"${s.automation?' checked':''}> রোজ সকাল ৭টার অটোমেশন চালু</label>
+<label>ভিডিও ফরম্যাট<select id="fm">${opts({vertical:FMT.vertical,landscape:FMT.landscape,both:'দুটোই'},s.formats.length>1?'both':s.formats[0])}</select></label>
+<label>দৈর্ঘ্য<select id="dur">${opts({30:'৩০ সেকেন্ড',60:'৬০ সেকেন্ড',90:'৯০ সেকেন্ড',120:'২ মিনিট',300:'৫ মিনিট',0:'নিজের মতো'},d.includes(s.duration)?s.duration:0)}</select></label>
+<label>নিজের মতো (২০–৬০০ সেকেন্ড)<input type="number" id="cus" min="20" max="600" value="${+s.duration}"></label>
+<label>গল্পের ধরন<select id="gen">${opts(GEN,s.genre)}</select></label>
+<button class="main" id="save">সংরক্ষণ</button></div>
+<div class="card"><button class="main" id="new">এখনই নতুন গল্প বানান</button> <button id="retry">ব্যর্থ কাজ আবার করুন</button> <button id="out">লগআউট</button><p id="msg"></p></div><div id="run" class="card mute">অবস্থা দেখা হচ্ছে…</div>`}
+const say=t=>{const m=$('#msg');if(m)m.textContent=t};
+async function runs(){const el=$('#run');if(!el)return;try{const r=await gh('/actions/workflows/daily.yml/runs?per_page=5');
+el.innerHTML='<b>সাম্প্রতিক কাজ</b><br>'+(r.workflow_runs.map(x=>`${new Date(x.run_started_at).toLocaleString('bn-IN')} — ${x.status!=='completed'?'⏳ চলছে':x.conclusion==='success'?'✅ সফল':'❌ ব্যর্থ'} <a href="${esc(x.html_url)}">লগ</a>`).join('<br>')||'এখনও কিছু চলেনি')}catch(e){el.textContent='অবস্থা আনা গেল না: '+e.message}}
+const dispatch=async mode=>{try{await gh('/actions/workflows/daily.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main',inputs:{mode}})});say('কাজ শুরু হয়েছে। শেষ হতে কিছু সময় লাগবে।');setTimeout(runs,4000)}catch(e){say('হলো না: '+e.message)}};
+async function save(){const fm=$('#fm').value,dur=+$('#dur').value||+$('#cus').value;if(!(dur>=20&&dur<=600))return say('দৈর্ঘ্য ২০ থেকে ৬০০ সেকেন্ডের মধ্যে দিন');
+const s={automation:$('#auto').checked,formats:fm==='both'?['vertical','landscape']:[fm],duration:dur,genre:$('#gen').value};
+try{const old=await gh('/contents/state/settings.json?ref=main');await gh('/contents/state/settings.json',{method:'PUT',body:JSON.stringify({message:'সেটিংস বদল',sha:old.sha,content:btoa(JSON.stringify(s)),branch:'main'})});D.settings=s;say('সংরক্ষিত হয়েছে ✓')}catch(e){say('সংরক্ষণ হলো না: '+e.message)}}
+async function login(){KEY=$('#key').value.trim();try{const r=await gh('');if(!r.permissions?.push)throw new Error('এই টোকেনে লেখার অনুমতি নেই');try{localStorage.setItem('mj-key',KEY)}catch(e){}await live();render()}catch(e){KEY='';say('লগইন হলো না: '+e.message)}}
+async function live(){try{const f=await gh('/contents/state/settings.json?ref=main');D.settings=JSON.parse(atob(f.content.replace(/\n/g,'')))}catch(e){}}
+function render(){$('#main').innerHTML=({home,lib,ctl})[tab]();if(tab==='lib'){list();document.querySelectorAll('.filters>*').forEach(e=>e.oninput=()=>{F[e.id]=e.value;list()})}runs();
+const on=(id,f)=>{const e=$('#'+id);if(e)e.onclick=f};on('login',login);on('save',save);on('new',()=>dispatch('new'));on('retry',()=>dispatch('retry'));on('out',()=>{KEY='';try{localStorage.removeItem('mj-key')}catch(e){}render()})}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));render()});
+fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(async d=>{D=d;if(KEY)await live();$('#upd').textContent='শেষ হালনাগাদ: '+new Date(d.updated).toLocaleString('bn-IN');render()}).catch(()=>{$('#upd').textContent='তথ্য আনা গেল না';render()});
+</script>
+</body>
+</html>
