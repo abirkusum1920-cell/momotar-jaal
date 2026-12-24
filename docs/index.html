@@ -15,7 +15,8 @@ button{cursor:pointer}button.on,button.main{background:var(--acc);border-color:v
 .box b{display:block;font-size:24px}.card{margin:10px 0}.filters{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.filters>*{width:100%;min-width:0}
 .vid{border-top:1px solid var(--line);padding:10px 0}video{width:100%;max-height:70vh;background:#000;border-radius:10px}
 .done{color:var(--ok)}.failed{color:var(--bad)}.pending,.processing{color:var(--wait)}a{color:var(--acc)}
-label{display:block;margin:10px 0}label>select,label>input[type=number],label>input[type=password]{width:100%}
+label{display:block;margin:10px 0}textarea{font:inherit;width:100%;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+label>select,label>input[type=number],label>input[type=password]{width:100%}
 </style>
 </head>
 <body>
@@ -25,7 +26,6 @@ label{display:block;margin:10px 0}label>select,label>input[type=number],label>in
 <script>
 const $=s=>document.querySelector(s), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const LANG={bn:'বাংলা',hi:'হিন্দি',en:'ইংরেজি'}, FMT={vertical:'খাড়া ৯:১৬',landscape:'চওড়া ১৬:৯'}, ST={done:'তৈরি',failed:'ব্যর্থ',processing:'চলছে',pending:'বাকি'};
-const GEN={mixed:'মিশ্র',family:'পারিবারিক',mystery:'রহস্য',love:'ভালোবাসা',humanity:'মানবিকতা',drama:'নাটক',kids:'ছোটদের'};
 let D={stories:[],settings:{formats:[]},repo:''}, tab='home', F={q:'',date:'',lang:'',rating:'',status:'',format:''}, KEY='';
 try{KEY=localStorage.getItem('mj-key')||''}catch(e){}
 const repo=()=>D.repo||(location.hostname.split('.')[0]+'/'+location.pathname.split('/')[1]);
@@ -60,20 +60,22 @@ const s=D.settings,d=[30,60,90,120,300];return `<div class="card">
 <label>ভিডিও ফরম্যাট<select id="fm">${opts({vertical:FMT.vertical,landscape:FMT.landscape,both:'দুটোই'},s.formats.length>1?'both':s.formats[0])}</select></label>
 <label>দৈর্ঘ্য<select id="dur">${opts({30:'৩০ সেকেন্ড',60:'৬০ সেকেন্ড',90:'৯০ সেকেন্ড',120:'২ মিনিট',300:'৫ মিনিট',0:'নিজের মতো'},d.includes(s.duration)?s.duration:0)}</select></label>
 <label>নিজের মতো (২০–৬০০ সেকেন্ড)<input type="number" id="cus" min="20" max="600" value="${+s.duration}"></label>
-<label>গল্পের ধরন<select id="gen">${opts(GEN,s.genre)}</select></label>
+<label>আপনার গল্পের ভাবনা (ইচ্ছে হলে)<textarea id="idea" rows="3" maxlength="600" placeholder="যেমন: রিকশাচালক বাবা আর তার মেয়ের পরীক্ষার ফি">${esc(s.idea||'')}</textarea></label>
+<small>শুধু পরের একটা গল্পে লাগবে। ফাঁকা রাখলে AI নিজে ভেবে লিখবে।</small><br><br>
 <button class="main" id="save">সংরক্ষণ</button></div>
 <div class="card"><button class="main" id="new">এখনই নতুন গল্প বানান</button> <button id="retry">ব্যর্থ কাজ আবার করুন</button> <button id="out">লগআউট</button><p id="msg"></p></div><div id="run" class="card mute">অবস্থা দেখা হচ্ছে…</div>`}
 const say=t=>{const m=$('#msg');if(m)m.textContent=t};
 async function runs(){const el=$('#run');if(!el)return;try{const r=await gh('/actions/workflows/daily.yml/runs?per_page=5');
 el.innerHTML='<b>সাম্প্রতিক কাজ</b><br>'+(r.workflow_runs.map(x=>`${new Date(x.run_started_at).toLocaleString('bn-IN')} — ${x.status!=='completed'?'⏳ চলছে':x.conclusion==='success'?'✅ সফল':'❌ ব্যর্থ'} <a href="${esc(x.html_url)}">লগ</a>`).join('<br>')||'এখনও কিছু চলেনি')}catch(e){el.textContent='অবস্থা আনা গেল না: '+e.message}}
 const dispatch=async mode=>{try{await gh('/actions/workflows/daily.yml/dispatches',{method:'POST',body:JSON.stringify({ref:'main',inputs:{mode}})});say('কাজ শুরু হয়েছে। শেষ হতে কিছু সময় লাগবে।');setTimeout(runs,4000)}catch(e){say('হলো না: '+e.message)}};
+const b64=t=>btoa(String.fromCharCode(...new TextEncoder().encode(t))), unb64=t=>new TextDecoder().decode(Uint8Array.from(atob(t.replace(/\n/g,'')),c=>c.charCodeAt(0)));
 async function save(){const fm=$('#fm').value,dur=+$('#dur').value||+$('#cus').value;if(!(dur>=20&&dur<=600))return say('দৈর্ঘ্য ২০ থেকে ৬০০ সেকেন্ডের মধ্যে দিন');
-const s={automation:$('#auto').checked,formats:fm==='both'?['vertical','landscape']:[fm],duration:dur,genre:$('#gen').value};
-try{const old=await gh('/contents/state/settings.json?ref=main');await gh('/contents/state/settings.json',{method:'PUT',body:JSON.stringify({message:'সেটিংস বদল',sha:old.sha,content:btoa(JSON.stringify(s)),branch:'main'})});D.settings=s;say('সংরক্ষিত হয়েছে ✓')}catch(e){say('সংরক্ষণ হলো না: '+e.message)}}
+const s={automation:$('#auto').checked,formats:fm==='both'?['vertical','landscape']:[fm],duration:dur,idea:$('#idea').value.trim()};
+try{const old=await gh('/contents/state/settings.json?ref=main');await gh('/contents/state/settings.json',{method:'PUT',body:JSON.stringify({message:'সেটিংস বদল',sha:old.sha,content:b64(JSON.stringify(s)),branch:'main'})});D.settings=s;say('সংরক্ষিত হয়েছে ✓');return true}catch(e){say('সংরক্ষণ হলো না: '+e.message)}}
 async function login(){KEY=$('#key').value.trim();try{const r=await gh('');if(!r.permissions?.push)throw new Error('এই টোকেনে লেখার অনুমতি নেই');try{localStorage.setItem('mj-key',KEY)}catch(e){}await live();render()}catch(e){KEY='';say('লগইন হলো না: '+e.message)}}
-async function live(){try{const f=await gh('/contents/state/settings.json?ref=main');D.settings=JSON.parse(atob(f.content.replace(/\n/g,'')))}catch(e){}}
+async function live(){try{const f=await gh('/contents/state/settings.json?ref=main');D.settings=JSON.parse(unb64(f.content))}catch(e){}}
 function render(){$('#main').innerHTML=({home,lib,ctl})[tab]();if(tab==='lib'){list();document.querySelectorAll('.filters>*').forEach(e=>e.oninput=()=>{F[e.id]=e.value;list()})}runs();
-const on=(id,f)=>{const e=$('#'+id);if(e)e.onclick=f};on('login',login);on('save',save);on('new',()=>dispatch('new'));on('retry',()=>dispatch('retry'));on('out',()=>{KEY='';try{localStorage.removeItem('mj-key')}catch(e){}render()})}
+const on=(id,f)=>{const e=$('#'+id);if(e)e.onclick=f};on('login',login);on('save',save);on('new',async()=>{if(await save())dispatch('new')});on('retry',()=>dispatch('retry'));on('out',()=>{KEY='';try{localStorage.removeItem('mj-key')}catch(e){}render()})}
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));render()});
 fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(async d=>{D=d;if(KEY)await live();$('#upd').textContent='শেষ হালনাগাদ: '+new Date(d.updated).toLocaleString('bn-IN');render()}).catch(()=>{$('#upd').textContent='তথ্য আনা গেল না';render()});
 </script>

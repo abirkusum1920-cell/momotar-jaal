@@ -52,6 +52,14 @@ def main():
         new["synopsis_en"] = "A porter's mother writes to a son who never opens the envelopes until winter."
         return json.dumps(new, ensure_ascii=False), "test"
 
+    assert story.next_relation([]) == story.RELATIONS[0]
+    assert story.next_relation([{"settings": {"relation": story.RELATIONS[0]}}]) == story.RELATIONS[1]
+    asked = story.prompt({"duration": 60, "idea": "রিকশাচালক বাবা"}, [])
+    assert "রিকশাচালক বাবা" in asked
+    config.STATE.mkdir(parents=True, exist_ok=True)
+    (config.STATE / "settings.json").write_text(json.dumps({"idea": "ক"}), encoding="utf-8")
+    pipeline.clear_idea("ক")
+    assert config.settings()["idea"] == ""
     gemini.generate = fake_ai
     made, sid, rating = story.create({"duration": 60, "genre": "mixed"})
     assert rating["overall"] == 8.0 and sid != "MJ-TEST-01" and made["scenes"]

@@ -13,6 +13,16 @@ CRITERIA = ["originality", "emotion", "story", "characters", "cinematic", "engag
 SFX = ["doorbell", "doorbell_many", "phone", "footsteps", "running", "thud", "sob", "wind", "rain", "plane", "train", "crickets", "birds"]
 MIN_RATING = 7.0  # এর নিচের গল্প বাতিল করে আবার লেখা হয়
 SAMPLE = config.ROOT / "studio" / "drama" / "maa.json"
+# নিজে থেকে লেখা গল্পে সম্পর্ক ঘুরে ঘুরে আসে — সব মা-ছেলে নয়
+RELATIONS = ["father and daughter", "grandfather and grandson", "brother and sister", "old husband and wife",
+             "two childhood friends", "mother and son", "grandmother and granddaughter", "father and son",
+             "mother and daughter", "a teacher and a poor student"]
+
+
+def next_relation(existing):
+    """যে সম্পর্ক সবচেয়ে বেশি দিন আসেনি (পুরোনো গল্পে লেখা না থাকলে সেটা মা-ছেলে)"""
+    used = [(s.get("settings") or {}).get("relation", "mother and son") for s in existing]
+    return min(RELATIONS, key=lambda r: len(used) - 1 - used[::-1].index(r) if r in used else -1)
 
 
 def now():
@@ -64,9 +74,14 @@ def prompt(st, existing):
     shape = {"title": example["title"], "synopsis_en": "2-3 sentences", "synopsis_bn": "২-৩ বাক্য",
              "cast": {k: example["cast"][k] for k in ("maa", "chhoto")},
              "scenes": [example["scenes"][i] for i in (0, 2, 7, 15)]}
-    return f"""You write heart-breaking short films about a mother and her son, in the style of popular Indian emotional 2D animation reels:
+    idea = str(st.get("idea") or "").strip()[:600]
+    topic = (f"The studio owner gave this story idea (it may be in Bengali). Build the whole story on it, keeping the people and relationship it names:\n{idea}"
+             if idea else f"This story is about {st['relation']}. Do not turn it into a mother-son story unless that is the relationship just named.")
+    return f"""You write heart-breaking short films about people who love each other, in the style of popular Indian emotional 2D animation reels:
 quiet longing, sacrifice, distance, memory, a single object that carries the love, and a final image that makes the viewer cry.
-Write ONE completely new story. Do NOT reuse the doorbell / abroad / dementia plot of the example below, and never repeat these:
+Write ONE completely new story.
+{topic}
+The example at the end only shows the JSON shape: do NOT reuse its people or its doorbell / abroad / dementia plot. Never repeat these:
 {used or '- (none yet)'}
 Invent a different situation every time (poverty, sacrifice, hospital, train station, letters, old age, a promise, misunderstanding...).
 Respect both characters; no suicide, no gore, no abuse.
@@ -178,6 +193,10 @@ def rate(script):
 def create(st):
     """সেরা গল্প বেছে নেয়: MIN_RATING না পেলে আবার লেখে (সর্বোচ্চ ৩ বার)। ফেরত: (গল্প, ID, রেটিং)"""
     existing = all_stories()
+    if not str(st.get("idea") or "").strip():
+        st["relation"] = next_relation(existing)
+    else:
+        st["relation"] = "owner idea"
     best, last = None, None
     for attempt in range(3):
         try:

@@ -24,7 +24,7 @@ VOICES = {
 }
 PITCH = {"narrator": "+0Hz", "man": "-3Hz", "woman": "+2Hz", "elder": "-14Hz", "child": "+28Hz"}
 
-DEFAULTS = {"automation": True, "formats": ["vertical"], "duration": 60, "genre": "mixed"}
+DEFAULTS = {"automation": True, "formats": ["vertical"], "duration": 60, "genre": "mixed", "idea": ""}
 GENRES = {"mixed": "any mix, choose what was not used recently", "family": "family relationships",
           "mystery": "mystery", "love": "love", "humanity": "humanity and kindness", "drama": "intense drama",
           "kids": "gentle children's adventure"}

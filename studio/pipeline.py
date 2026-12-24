@@ -32,6 +32,18 @@ def log_error(st, where, err):
     st["errors"] = st["errors"][-20:]
 
 
+def clear_idea(used):
+    """মালিকের ভাবনা একবারই ব্যবহার হয় — নইলে রোজ একই গল্প হত"""
+    p = config.STATE / "settings.json"
+    try:
+        s = json.loads(p.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return
+    if s.get("idea") == used:
+        s["idea"] = ""
+        p.write_text(json.dumps(s, ensure_ascii=False), encoding="utf-8")
+
+
 def jobs_for(st):
     for fmt in st["settings"]["formats"]:
         for lang in config.LANGS:
@@ -113,6 +125,8 @@ def main(argv):
             json.dumps({"at": story.now().isoformat(timespec="seconds"), "error": str(e)[:500]}, ensure_ascii=False))
         return 1
     (config.STATE / "last_error.json").unlink(missing_ok=True)
+    if st_set.get("idea"):
+        clear_idea(st_set["idea"])
     st = {"id": sid, "date": story.now().date().isoformat(), "settings": st_set, "script": script, "videos": {}, "errors": []}
     if rating:
         st["rating"] = rating
