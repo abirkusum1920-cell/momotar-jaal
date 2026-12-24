@@ -145,8 +145,17 @@ def validate(script):
         if len(actors) == 2 and abs(actors[0]["x"] - actors[1]["x"]) < 0.28 and not {a["pose"] for a in actors} & {"hug", "kneel_hug", "bow"}:
             left, right = sorted(actors, key=lambda a: a["x"])
             left["x"], right["x"] = 0.34, 0.68
+        if len(actors) == 2 and {a["pose"] for a in actors} & {"hug", "kneel_hug"}:  # আলিঙ্গনে কেউ যেন ঢাকা না পড়ে
+            actors.sort(key=lambda a: cast[a["who"]]["age"] == "child")
+            actors[0].update(x=0.40, flip=False, move=0)
+            actors[1].update(x=0.63, flip=True, move=0)
+            if cast[actors[1]["who"]]["age"] == "child":
+                actors[0]["pose"], actors[1]["pose"] = "kneel_hug", "hug"
         sc["actors"] = actors
         sc["props"] = [dict(p, x=_num(p.get("x"), 0.05, 0.95, 0.5), y=None) for p in sc.get("props") or [] if p.get("what") in sets.PROPS]
+        for p in sc["props"]:  # টেবিল-ফোন যেন দাঁড়ানো মানুষকে না ঢাকে
+            if p["what"] in ("table", "phone") and any(abs(a["x"] - p["x"]) < 0.25 for a in actors):
+                p["x"] = 0.12 if all(a["x"] > 0.35 for a in actors) else 0.88
         cam = sc.get("camera") if isinstance(sc.get("camera"), dict) else {}
         sc["camera"] = {"shot": cam.get("shot", "medium"), "on": cam.get("on"), "move": cam.get("move", "in")}
         if len(actors) == 2:
