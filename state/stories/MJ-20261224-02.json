@@ -1,0 +1,634 @@
+{
+ "id": "MJ-20261224-02",
+ "date": "2026-12-24",
+ "settings": {
+  "automation": true,
+  "formats": [
+   "vertical"
+  ],
+  "duration": 60,
+  "genre": "mixed"
+ },
+ "script": {
+  "title": {
+   "bn": "সেলাইয়ের জুতো",
+   "hi": "सिलाई की जूतियाँ",
+   "en": "The Stitched Shoes"
+  },
+  "synopsis_en": "A loving mother spends long nights stitching her young son's torn shoes so he can run in a school race. Decades later, the successful adult son sends her expensive store-bought shoes so she stops walking to the station waiting for him.",
+  "synopsis_bn": "ছোটবেলায় ছেলের ছেঁড়া জুতো রাতে জেগে সেলাই করে দিতেন মা, যাতে ছেলে স্কুলে দৌড়াতে পারে। বহুবছর পর সফল ছেলে মাকে দামী নতুন জুতো পাঠায়, যাতে মা আর তার জন্য স্টেশনে হেঁটে হেঁটে অপেক্ষা না করে।",
+  "cast": {
+   "maa": {
+    "name": {
+     "bn": "মা",
+     "hi": "माँ",
+     "en": "Mother"
+    },
+    "age": "old",
+    "gender": "f",
+    "color": "#7a6b61",
+    "cloth": "saree"
+   },
+   "maa_young": {
+    "name": {
+     "bn": "মা (তরুণী)",
+     "hi": "माँ (युवा)",
+     "en": "Young Mother"
+    },
+    "age": "adult",
+    "gender": "f",
+    "color": "#b85c37",
+    "cloth": "saree"
+   },
+   "khoka": {
+    "name": {
+     "bn": "খোকন",
+     "hi": "खोकोन",
+     "en": "Khokon"
+    },
+    "age": "child",
+    "gender": "m",
+    "color": "#3b6b52",
+    "cloth": "uniform"
+   },
+   "bubu": {
+    "name": {
+     "bn": "খোকন (বড়)",
+     "hi": "खोकोन (बड़ा)",
+     "en": "Adult Khokon"
+    },
+    "age": "adult",
+    "gender": "m",
+    "color": "#2c4a6f",
+    "cloth": "shirt"
+   }
+  },
+  "scenes": [
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "জীর্ণ এক জোড়া ছেঁড়া জুতো আঁকড়ে বসে থাকেন এক মা।",
+     "hi": "पुरानी सिली जूतियों को सीने से लगाए बैठी है माँ।",
+     "en": "An old mother sits alone, holding worn childhood shoes."
+    },
+    "emotion": "sad",
+    "set": "bedroom",
+    "time": "night",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "sit_floor",
+      "face": "sad",
+      "x": 0.45,
+      "prop": "shoes",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.2,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "maa",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "maa_young",
+    "line": {
+     "bn": "আর একটুখানি সোনা... কাল রেসে তোর জুতো ছিঁড়বে না।",
+     "hi": "बस थोड़ा सा और... कल रेस में जूते नहीं टूटेंगे।",
+     "en": "Just a few more stitches... your shoes won't break tomorrow."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "maa_young",
+      "pose": "sit_floor",
+      "face": "calm",
+      "x": 0.4,
+      "prop": "shoes",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.22,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "maa_young",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 1.2,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "happy",
+    "set": "field",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "khoka",
+      "pose": "run",
+      "face": "happy",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": "khoka",
+     "move": "right"
+    },
+    "sfx": [
+     "running"
+    ],
+    "lead": 0.8,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "khoka",
+    "line": {
+     "bn": "মা দেখো! সেলাই খসনি... আমি ফার্স্ট হয়েছি!",
+     "hi": "माँ देखो! सिलाई नहीं टूटी... मैं जीत गया!",
+     "en": "Look Ma! Stitches didn't break... I won!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "khoka",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.48,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "maa_young",
+      "pose": "kneel_hug",
+      "face": "happy",
+      "x": 0.52,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "khoka",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "বছর কাটে। ছেলের শহর বাড়ে, মায়ের জগৎ ছোট হয়।",
+     "hi": "साल बीते। बेटे का शहर बढ़ा, माँ की दुनिया सिमटी।",
+     "en": "Years pass. His city grows while her world shrinks."
+    },
+    "emotion": "sad",
+    "set": "office",
+    "time": "day",
+    "actors": [
+     {
+      "who": "bubu",
+      "pose": "stand",
+      "face": "tired",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.45,
+      "y": null
+     },
+     {
+      "what": "phone",
+      "x": 0.48,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": "bubu",
+     "move": "out"
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "maa",
+    "line": {
+     "bn": "হ্যালো খোকন? এবার পুজোতেও বাড়ি আসবি না?",
+     "hi": "हैलो बेटा? इस बार भी घर नहीं आओगे?",
+     "en": "Hello son? Won't you come home this time?"
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "phone",
+      "face": "sad",
+      "x": 0.5,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.18,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "maa",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bubu",
+    "line": {
+     "bn": "খুব ব্যস্ত মা... টিকিট পাইনি। টাকা পাঠালাম, রাখো।",
+     "hi": "बहुत काम है माँ... टिकट नहीं मिला। पैसे भेजे हैं।",
+     "en": "Too busy Ma... no tickets available. Sent you money."
+    },
+    "emotion": "tired",
+    "set": "city_abroad",
+    "time": "day",
+    "actors": [
+     {
+      "who": "bubu",
+      "pose": "phone",
+      "face": "tired",
+      "x": 0.55,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "bubu",
+     "move": "left"
+    },
+    "sfx": [
+     "wind"
+    ],
+    "lead": 1.0,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "স্টেশনের রাস্তায় রোজ মায়ের একা হেঁটে চলা।",
+     "hi": "स्टेशन की राह पर माँ हर शाम अकेले चलती।",
+     "en": "Every evening, the mother walks alone toward the station."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "walk",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": "maa",
+     "move": "right"
+    },
+    "sfx": [
+     "train"
+    ],
+    "lead": 1.2,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "surprised",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "reach",
+      "face": "surprised",
+      "x": 0.45,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "maa",
+     "move": "in"
+    },
+    "sfx": [
+     "thud"
+    ],
+    "lead": 0.8,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "maa",
+    "line": {
+     "bn": "নতুন জুতো? আমি তো শুধু তোকে চেয়েছিলাম...",
+     "hi": "नये जूते? मैं तो बस तुम्हें देखना चाहती थी...",
+     "en": "New shoes? But I only wished to see you..."
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "sit_floor",
+      "face": "cry",
+      "x": 0.42,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "shoes",
+      "x": 0.58,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "maa",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 1.2,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bubu",
+    "line": {
+     "bn": "স্টেশনে গিয়ে রোজ দাঁড়িয়ে থেকো না... শরীর খারাপ করবে।",
+     "hi": "स्टेशन जाकर रोज़ इंतज़ार मत करो... तबीयत बिगड़ेगी।",
+     "en": "Don't go to the station waiting... you will get sick."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "hold",
+      "face": "sad",
+      "x": 0.45,
+      "prop": "letter",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "letter",
+      "x": 0.45,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "maa",
+     "move": "in"
+    },
+    "sfx": [],
+    "off_screen": true,
+    "lead": 1.0,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "maa",
+    "line": {
+     "bn": "তোর জীর্ণ ছোট জুতোটাই আমার সেরা উপহার রে...",
+     "hi": "तेरे बचपन के जूते ही मेरा सबसे बड़ा तोहफ़ा हैं...",
+     "en": "Your old stitched shoes remain my greatest treasure..."
+    },
+    "emotion": "cry",
+    "set": "bedroom",
+    "time": "night",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "hug",
+      "face": "cry",
+      "x": 0.5,
+      "prop": "shoes",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.15,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "maa",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 1.2,
+    "pause": 1.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "sad",
+    "set": "bedroom",
+    "time": "night",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "lie",
+      "face": "tired",
+      "x": 0.55,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "shoes",
+      "x": 0.35,
+      "y": null
+     },
+     {
+      "what": "diya",
+      "x": 0.15,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "out"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.5,
+    "pause": 2.0,
+    "door_open": 0,
+    "min": 3.0
+   }
+  ]
+ },
+ "videos": {
+  "bn-vertical": {
+   "lang": "bn",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 76.6,
+   "resolution": "1080x1920",
+   "bytes": 17625571,
+   "voice": "Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261224-02/MJ-20261224-02-bn-vertical.mp4",
+   "error": "",
+   "made": "2026-12-24T08:17:51+05:30"
+  },
+  "hi-vertical": {
+   "lang": "hi",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 90.3,
+   "resolution": "1080x1920",
+   "bytes": 19747175,
+   "voice": "Edge",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261224-02/MJ-20261224-02-hi-vertical.mp4",
+   "error": "",
+   "made": "2026-12-24T08:19:33+05:30"
+  },
+  "en-vertical": {
+   "lang": "en",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 85.9,
+   "resolution": "1080x1920",
+   "bytes": 19249581,
+   "voice": "Edge",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261224-02/MJ-20261224-02-en-vertical.mp4",
+   "error": "",
+   "made": "2026-12-24T08:21:09+05:30"
+  }
+ },
+ "errors": [],
+ "rating": {
+  "scores": {
+   "originality": 4.0,
+   "emotion": 6.0,
+   "story": 5.0,
+   "characters": 4.0,
+   "cinematic": 7.0,
+   "engagement": 6.0
+  },
+  "overall": 5.3,
+  "reason_bn": "গল্পটির মূল ভাবনা অত্যন্ত পরিচিত ও পুরোনো, যা বহুবার দেখা গিয়েছে। তবে পুরনো সেলাই করা জুতোর প্রতীকী ব্যবহার এবং দৃশ্যগত আবহ কিছুটা আবেগ তৈরি করতে পেরেছে। সার্বিকভাবে প্লটে বিশেষ কোনো নতুনত্ব না থাকলেও ভিজ্যুয়ালের দিক থেকে এটি কাজ করে।",
+  "by": "AI-এর নিজের মূল্যায়ন (দর্শকের রেটিং নয়)"
+ }
+}
