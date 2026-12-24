@@ -1,0 +1,1938 @@
+{
+ "id": "MJ-20261225-01",
+ "date": "2026-12-25",
+ "settings": {
+  "automation": true,
+  "formats": [
+   "landscape"
+  ],
+  "duration": 240,
+  "genre": "mixed",
+  "idea": "",
+  "relation": "father and daughter"
+ },
+ "script": {
+  "title": {
+   "bn": "দেয়াল ঘড়ি",
+   "hi": "दीवार घड़ी",
+   "en": "The Wall Clock"
+  },
+  "synopsis_en": "An old clockmaker father spends his life mending time for everyone else while watching his beloved daughter grow distant. Years after leaving for a fast city life, she returns to his quiet room to discover the secret warmth hidden inside the clock's steady beat.",
+  "synopsis_bn": "এক বৃদ্ধ ঘড়ি-মেরামতকারী বাবা সারাজীবন অন্যের সময় ঠিক করে যান, অথচ চোখের সামনে নিজের মেয়েকে দূরে চলে যেতে দেখেন। শহরের ব্যস্ত জীবনে চলে যাওয়ার বহু বছর পর মেয়ে ফিরে এসে আবিষ্কার করে ঘড়ির টিক-টিক শব্দের মাঝে লুকিয়ে থাকা বাবার নীরব ভালোবাসা।",
+  "cast": {
+   "baba": {
+    "name": {
+     "bn": "সমর",
+     "hi": "समर",
+     "en": "Samar"
+    },
+    "age": "old",
+    "gender": "m",
+    "color": "#4a5568",
+    "cloth": "kurta",
+    "glasses": true,
+    "seed": 12
+   },
+   "baba_young": {
+    "name": {
+     "bn": "সমর",
+     "hi": "समर",
+     "en": "Samar"
+    },
+    "age": "adult",
+    "gender": "m",
+    "color": "#2b6cb0",
+    "cloth": "shirt",
+    "glasses": false,
+    "seed": 14
+   },
+   "piu_child": {
+    "name": {
+     "bn": "পিউ",
+     "hi": "पीयू",
+     "en": "Piu"
+    },
+    "age": "child",
+    "gender": "f",
+    "color": "#ed64a6",
+    "cloth": "frock",
+    "glasses": false,
+    "seed": 21
+   },
+   "piu_adult": {
+    "name": {
+     "bn": "পিউ",
+     "hi": "पीयू",
+     "en": "Piu"
+    },
+    "age": "adult",
+    "gender": "f",
+    "color": "#2c7a7b",
+    "cloth": "coat",
+    "glasses": true,
+    "seed": 25
+   }
+  },
+  "scenes": [
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "পুরোনো ঘরের নিস্তব্ধতায় শুধু একটা পুরোনো দেয়াল ঘড়ি ডেকে চলে...",
+     "hi": "पुराने कमरे की ख़ामोशी में बस एक पुरानी दीवार घड़ी टिक-टिक करती है...",
+     "en": "In the silence of an old room, only an ancient wall clock keeps ticking..."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "sit_chair",
+      "face": "tired",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.35,
+      "front": false,
+      "y": null
+     },
+     {
+      "what": "clock",
+      "x": 0.72,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "আজও সময়মতো ঘড়িতে চাবিটা দেওয়া হয়নি... রাত যে কটা বাজল...",
+     "hi": "आज फिर घड़ी में चाबी देना भूल गया... न जाने रात के कितने बज गए...",
+     "en": "Forgot to wind the clock again today... wonder how late it has gotten..."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "reach",
+      "face": "sad",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "clock",
+      "x": 0.72,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "baba",
+     "move": "in"
+    },
+    "sfx": [
+     "wind"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "স্মৃতিগুলো আজও সেই বৃষ্টির রাতের মতোই স্পষ্ট...",
+     "hi": "यादें आज भी उस बारिश वाली रात की तरह ताज़ा हैं...",
+     "en": "Memories remain as vivid as that rainy storm long ago..."
+    },
+    "emotion": "calm",
+    "set": "bedroom",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "piu_child",
+      "pose": "lie",
+      "face": "worried",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "out"
+    },
+    "sfx": [
+     "rain"
+    ],
+    "lead": 0.5,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_child",
+    "line": {
+     "bn": "বাবা! খুব ভয় করছে... বাইরে এত জোরে বিদ্যুৎ চমকাচ্ছে!",
+     "hi": "बाबा! मुझे बहुत डर लग रहा है... बाहर बिजली चमक रही है!",
+     "en": "Baba! I'm scared... the thunder outside is so loud!"
+    },
+    "emotion": "worried",
+    "set": "bedroom",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "baba_young",
+      "pose": "kneel_hug",
+      "face": "calm",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "piu_child",
+      "pose": "hug",
+      "face": "cry",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "piu_child",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [
+     "rain"
+    ],
+    "lead": 0.6,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba_young",
+    "line": {
+     "bn": "ভয় পাবি না রে খুকি... ঘড়ির টিক-টিক শব্দটা শুনছিস? ওটা আসলে বলছে—আমি আছি...",
+     "hi": "डर मत मेरी बच्ची... दीवार घड़ी की टिक-टिक सुन रही हो? वो कह रही है—मैं हूँ...",
+     "en": "Don't fear, my little one... hear the clock ticking? It's saying—I am right here..."
+    },
+    "emotion": "happy",
+    "set": "bedroom",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "baba_young",
+      "pose": "kneel_hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "piu_child",
+      "pose": "hug",
+      "face": "calm",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "baba_young",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_child",
+    "line": {
+     "bn": "ঘড়িটাও কি সত্যি তোমার মতো আমার কাছে থাকবে বাবা?",
+     "hi": "क्या घड़ी भी सच में तुम्हारी तरह मेरे पास रहेगी बाबा?",
+     "en": "Will the clock really stay with me just like you, Baba?"
+    },
+    "emotion": "happy",
+    "set": "bedroom",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "piu_child",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "baba_young",
+      "pose": "sit_chair",
+      "face": "happy",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.65,
+      "front": false,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "piu_child",
+     "move": "left",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba_young",
+    "line": {
+     "bn": "যতদিন এই ঘড়িটা জ্বলবে... জানবি তোর বাবা তোকে পাহারা দিচ্ছে...",
+     "hi": "जब तक ये घड़ी चलेगी... समझ लेना तुम्हारा बाबा तुम्हारी हिफ़ाज़त कर रहा है...",
+     "en": "As long as this clock ticks... know that your father is keeping watch over you..."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "baba_young",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "clock",
+      "x": 0.5,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "baba_young",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "বাবার হাত ধরে ছোট খুকি বড় হতে লাগল...",
+     "hi": "बाबा का हाथ थामे नन्हीं पीयू बड़ी होने लगी...",
+     "en": "Holding her father's hand, little Piu grew up..."
+    },
+    "emotion": "calm",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "baba_young",
+      "pose": "walk",
+      "face": "happy",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "piu_child",
+      "pose": "run",
+      "face": "happy",
+      "x": 0.6,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "schoolbag",
+      "x": 0.65,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "right",
+     "x": 0.44999999999999996,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 0.8,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_child",
+    "line": {
+     "bn": "বাবা দেখো! প্রথম পুরষ্কার পেয়েছি স্কুলে!",
+     "hi": "बाबा देखो! मुझे स्कूल में पहला इनाम मिला!",
+     "en": "Baba look! I won the first prize in school!"
+    },
+    "emotion": "happy",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_child",
+      "pose": "open_arms",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "baba_young",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.72,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "piu_child",
+     "move": "in",
+     "x": 0.56,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 0.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba_young",
+    "line": {
+     "bn": "আমার সোনামা তো একদিন অনেক বড় অফিসার হবে...",
+     "hi": "मेरी बेटी तो एक दिन बहुत बड़ी अफ़सर बनेगी...",
+     "en": "My brave girl will become a grand officer one day..."
+    },
+    "emotion": "happy",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "baba_young",
+      "pose": "wipe",
+      "face": "happy",
+      "x": 0.72,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "piu_child",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "baba_young",
+     "move": "in",
+     "x": 0.56,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 0.9,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "বড় হওয়ার স্বপ্নগুলো আস্তে আস্তে ঘরটা ছোট করে দিল...",
+     "hi": "बड़े सपनों ने धीरे-धीरे इस छोटे घर को और छोटा बना दिया...",
+     "en": "Growing dreams slowly made the humble home feel too small..."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "day",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "piu_adult",
+      "pose": "pull_bag",
+      "face": "calm",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "suitcase",
+      "x": 0.68,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "out",
+     "x": 0.475,
+     "y": 950
+    },
+    "sfx": [
+     "train"
+    ],
+    "lead": 1.0,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_adult",
+    "line": {
+     "bn": "বাবা, ট্রেন চলে এসেছে। বড় শহরে কাজের সুযোগ হাতছাড়া করা যায় না...",
+     "hi": "बाबा, ट्रेन आ गई है। बड़े शहर में काम का इतना बड़ा मौका छोड़ नहीं सकती...",
+     "en": "Baba, the train is here. I can't miss this opportunity in the big city..."
+    },
+    "emotion": "calm",
+    "set": "station",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "stand",
+      "face": "calm",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "baba",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "suitcase",
+      "x": 0.68,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "piu_adult",
+     "move": "in",
+     "x": 0.475,
+     "y": 950
+    },
+    "sfx": [
+     "train"
+    ],
+    "lead": 0.5,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "নিজের যত্ন নিবি মা... বেশি রাত করিস না... একটু খাস সময়মতো...",
+     "hi": "अपना ख़याल रखना बेटा... ज़्यादा देर मत जागना... वक़्त पर खा लेना...",
+     "en": "Take care of yourself, child... don't stay up late... eat on time..."
+    },
+    "emotion": "worried",
+    "set": "station",
+    "time": "day",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "reach",
+      "face": "sad",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "piu_adult",
+      "pose": "stand",
+      "face": "calm",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "baba",
+     "move": "in",
+     "x": 0.475,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.7,
+    "pause": 1.1,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "রেলগাড়িটা চলে গেল... আর রেখে গেল দীর্ঘ নীরবতা।",
+     "hi": "ट्रेन चली गई... और पीछे छोड़ गई एक लंबी ख़ामोशी।",
+     "en": "The train departed... leaving behind a lingering silence."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "day",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "stand",
+      "face": "tired",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "out"
+    },
+    "sfx": [
+     "wind"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "উঁচু উঁচু কাঁচের বিল্ডিংয়ের ভিড়ে সময় দ্রুত ছুটতে লাগল...",
+     "hi": "काँच की ऊँची इमारतों के बीच वक़्त तेज़ी से भागने लगा...",
+     "en": "Time raced ahead amidst high-rise glass towers..."
+    },
+    "emotion": "calm",
+    "set": "office",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "sit_chair",
+      "face": "tired",
+      "x": 0.45,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.45,
+      "front": false,
+      "y": null
+     },
+     {
+      "what": "phone",
+      "x": 0.12,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "হ্যালো পিউ? ভালো আছিস মা? একটু কথা বলবি?",
+     "hi": "हैलो पीयू? कैसी हो बेटा? थोड़ी बात करोगी?",
+     "en": "Hello Piu? Are you okay child? Can you talk for a bit?"
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "phone",
+      "face": "sad",
+      "x": 0.4,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "clock",
+      "x": 0.75,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "baba",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.7,
+    "pause": 0.9,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_adult",
+    "line": {
+     "bn": "বাবা আমি এখন মিটিংয়ে আছি... পরে ফোন করছি তোমাকে...",
+     "hi": "बाबा मैं अभी मीटिंग में हूँ... बाद में फोन करती हूँ तुम्हें...",
+     "en": "Baba I'm in a meeting right now... I'll call you later..."
+    },
+    "emotion": "worried",
+    "set": "office",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "phone",
+      "face": "worried",
+      "x": 0.5,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "সেই 'পরে' আর সহজে আসত না...",
+     "hi": "वो 'बाद में' फिर कभी जल्दी नहीं आता था...",
+     "en": "That 'later' rarely ever came..."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "hold",
+      "face": "sad",
+      "x": 0.5,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.12,
+      "front": false,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "out"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "মেয়েটা খুব ব্যস্ত... কাজের কত চাপ নিশ্চয়ই...",
+     "hi": "बच्ची बहुत व्यस्त है... काम का कितना तनाव होगा उस पर...",
+     "en": "She is so busy... must be under so much work pressure..."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "sit_chair",
+      "face": "tired",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.35,
+      "front": false,
+      "y": null
+     },
+     {
+      "what": "diya",
+      "x": 0.15,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "baba",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "বছরের পর বছর ধরে বৃদ্ধ বাবা প্রতিদিন ঘড়িটায় চাবি দিতেন...",
+     "hi": "सालों-साल बूढ़े बाबा रोज़ उस घड़ी में चाबी भरते रहे...",
+     "en": "Year after year, the old father wound the wall clock every single day..."
+    },
+    "emotion": "calm",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "reach",
+      "face": "calm",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "clock",
+      "x": 0.72,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "baba",
+     "move": "right"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "তোর টিক-টিক যেন কখনো না থামে... পিউ যদি কোনোদিন ফেরে, যেন শুনতে পায়...",
+     "hi": "तेरी टिक-टिक कभी रुकनी नहीं चाहिए... पीयू कभी लौटे तो सुन सके...",
+     "en": "May your ticking never stop... so if Piu returns one day, she can hear it..."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "clock",
+      "x": 0.72,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "baba",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "পুজোর ছুটি আসল, কিন্তু মেয়ে বাড়ি ফিরল না...",
+     "hi": "त्योहारों की छुट्टियाँ आईं, पर बेटी घर नहीं लौटी...",
+     "en": "The festive holidays arrived, but his daughter did not return home..."
+    },
+    "emotion": "sad",
+    "set": "doorstep",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "sit_floor",
+      "face": "tired",
+      "x": 0.67,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "in"
+    },
+    "sfx": [
+     "wind"
+    ],
+    "lead": 1.0,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "আজও দরজার দিকে চেয়ে রইলাম... টিকিট পায়নি হয়তো...",
+     "hi": "आज भी दरवाज़े की तरफ़ देखता रहा... शायद टिकट नहीं मिली होगी...",
+     "en": "Kept staring at the door today too... maybe she couldn't get a train ticket..."
+    },
+    "emotion": "sad",
+    "set": "doorstep",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "wipe",
+      "face": "sad",
+      "x": 0.67,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "baba",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.1,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "একদিন শহরের অফিসে একটা ফোন এল...",
+     "hi": "एक दिन शहर के दफ़्तर में एक फोन आया...",
+     "en": "One day, a phone call arrived at the city office..."
+    },
+    "emotion": "worried",
+    "set": "office",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "phone",
+      "face": "surprised",
+      "x": 0.5,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [
+     "phone"
+    ],
+    "lead": 0.6,
+    "pause": 0.9,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_adult",
+    "line": {
+     "bn": "কী বলছছেন? বাবার শরীর খুব খারাপ? হাসপাতালে রাখা হয়েছে?",
+     "hi": "क्या कह रहे हैं आप? बाबा की तबीयत बहुत ख़राब है? अस्पताल में भर्ती हैं?",
+     "en": "What are you saying? Baba is very ill? Admitted to the hospital?"
+    },
+    "emotion": "cry",
+    "set": "office",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "দ্রুত গতিতে ছুটল ট্যাক্সি... কিন্তু সময়ের গতি থামানো যায় না।",
+     "hi": "तेज़ रफ़्तार से टैक्सी भागी... पर वक़्त की रफ़्तार को कोई रोक नहीं सकता।",
+     "en": "The taxi rushed through traffic... but time's steady march cannot be stopped."
+    },
+    "emotion": "sad",
+    "set": "street",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "run",
+      "face": "cry",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "left"
+    },
+    "sfx": [
+     "rain",
+     "running"
+    ],
+    "lead": 0.8,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_adult",
+    "line": {
+     "bn": "বাবা! আমি আসছি বাবা! আর একটু সময় দাও...",
+     "hi": "बाबा! मैं आ रही हूँ बाबा! बस थोड़ा वक़्त और दे दो...",
+     "en": "Baba! I'm coming Baba! Please give me just a little more time..."
+    },
+    "emotion": "cry",
+    "set": "hospital",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "run",
+      "face": "cry",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "lead": 0.5,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "কিন্তু হাসপাতালের ঘরটা তখন একদম চুপচাপ...",
+     "hi": "लेकिन अस्पताल का वो कमरा तब तक बिलकुल ख़ामोश हो चुका था...",
+     "en": "But the hospital room had already fallen deathly quiet..."
+    },
+    "emotion": "sad",
+    "set": "hospital",
+    "time": "day",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "lie",
+      "face": "calm",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "piu_adult",
+      "pose": "kneel_hug",
+      "face": "cry",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_adult",
+    "line": {
+     "bn": "বাবা... একবার চোখ খোলো... আমি এসেছি তো... কথা বলো না আমার সাথে...",
+     "hi": "बाबा... एक बार आँखें खोलो... मैं आ गई हूँ ना... बात करो न मुझसे...",
+     "en": "Baba... open your eyes just once... I'm here now... please talk to me..."
+    },
+    "emotion": "cry",
+    "set": "hospital",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "hug",
+      "face": "cry",
+      "x": 0.58,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "কয়েকদিন পর... ধূলো জমে থাকা পুরোনো ঘরে একা মেয়ে ফিরে এল।",
+     "hi": "कुछ दिनों बाद... धूल से भरे पुराने घर में बेटी अकेली लौटी।",
+     "en": "A few days later... the daughter returned alone to the dusty old home."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "walk",
+      "face": "sad",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "front": true,
+      "y": null
+     },
+     {
+      "what": "clock",
+      "x": 0.75,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "in"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "lead": 1.0,
+    "pause": 0.9,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_adult",
+    "line": {
+     "bn": "ঘরটা কত ফাঁকা... বাবার কোনো স্মৃতিও যেন আর আগের মতো শব্দ করছে না...",
+     "hi": "कमरा कितना ख़ाली है... बाबा की कोई याद भी अब पहले जैसी आवाज़ नहीं कर रही...",
+     "en": "How empty this room feels... even Baba's memories seem quiet now..."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.45,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "হঠাৎ নজর গেল সেই দেয়াল ঘড়িটার দিকে...",
+     "hi": "अचानक नज़र उस दीवार घड़ी पर गई...",
+     "en": "Suddenly her eyes fell upon that old wall clock..."
+    },
+    "emotion": "surprised",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "reach",
+      "face": "confused",
+      "x": 0.7,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "clock",
+      "x": 0.75,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_adult",
+    "line": {
+     "bn": "ঘড়িটা বন্ধ হয়ে গেছে... চাবি শেষ...",
+     "hi": "घड़ी बंद हो चुकी है... चाबी ख़त्म हो गई...",
+     "en": "The clock has stopped... the winding has run out..."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "hold",
+      "face": "sad",
+      "x": 0.73,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "clock",
+      "x": 0.75,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "ঘড়িটা দেয়াল থেকে নামাতেই তার পেছন থেকে ঝরে পড়ল একগুচ্ছ চিঠি...",
+     "hi": "दीवार से घड़ी उतारते ही उसके पीछे से कुछ ख़त नीचे गिर पड़े...",
+     "en": "As she took the clock off the wall, a stack of letters slipped from behind it..."
+    },
+    "emotion": "surprised",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "hold",
+      "face": "surprised",
+      "x": 0.75,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "letter",
+      "x": 0.65,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "in"
+    },
+    "sfx": [
+     "thud"
+    ],
+    "lead": 0.7,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_adult",
+    "line": {
+     "bn": "এগুলো কী? বাবার হাতের লেখা চিঠি... যেগুলো আমাকে কোনোদিন পাঠানো হয়নি?",
+     "hi": "ये क्या है? बाबा के हाथ से लिखे ख़त... जो मुझे कभी भेजे ही नहीं गए?",
+     "en": "What are these? Letters in Baba's handwriting... that were never sent to me?"
+    },
+    "emotion": "confused",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "sit_floor",
+      "face": "confused",
+      "x": 0.6,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "letter",
+      "x": 0.62,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "পিউ রে... প্রতিবার ঘড়িতে চাবি দেওয়ার সময় তোকে একটা চিঠি লিখি। তোর ব্যস্ততায় ডিস্টার্ব করতে ইচ্ছে করে না...",
+     "hi": "पीयू बेटा... हर बार घड़ी में चाबी भरते हुए तुम्हें एक ख़त लिखता हूँ। तुम्हारी व्यस्तता में तुम्हें परेशान नहीं करना चाहता...",
+     "en": "Piu my child... every time I wind this clock, I write you a letter. I didn't want to disturb your busy life..."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "front": false,
+      "y": null
+     },
+     {
+      "what": "letter",
+      "x": 0.52,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "baba",
+     "move": "in"
+    },
+    "sfx": [],
+    "off_screen": true,
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "আমি জানি তুই অনেক বড় হয়েছিস... কিন্তু এই ঘড়ির প্রতিটা টিক-টিক শব্দ এখনও বলে—তোর বাবা তোকে খুব ভালোবাসে...",
+     "hi": "मैं जानता हूँ तुम बहुत बड़ी हो गई हो... पर इस घड़ी की हर टिक-टिक आज भी कहती है—तुम्हारा बाबा तुमसे बहुत प्यार करता है...",
+     "en": "I know you've grown up so big... but every tick of this clock still says—your father loves you so very much..."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.72,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "clock",
+      "x": 0.75,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "baba",
+     "move": "in"
+    },
+    "sfx": [],
+    "off_screen": true,
+    "lead": 0.7,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_adult",
+    "line": {
+     "bn": "বাবা... তুমি এই ঘড়ির আড়ালে এতটা নীরব ভালোবাসা জমিয়ে রেখেছিলে?",
+     "hi": "बाबा... तुमने इस घड़ी के पीछे इतना ख़ामोश प्यार छुपा कर रखा था?",
+     "en": "Baba... you hid so much silent love behind this clock?"
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "sit_floor",
+      "face": "cry",
+      "x": 0.6,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "letter",
+      "x": 0.62,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.6,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_adult",
+    "line": {
+     "bn": "আমি কত ভুল করেছি বাবা... সময়টা একটুও ফিরিয়ে আনা যায় না?",
+     "hi": "मैंने कितनी बड़ी भूल कर दी बाबा... क्या वो वक़्त थोड़ा सा भी वापस नहीं आ सकता?",
+     "en": "I made such a terrible mistake Baba... can't that time be brought back even a little?"
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "wipe",
+      "face": "cry",
+      "x": 0.6,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.8,
+    "pause": 1.1,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "মেয়ে কাপটি থরথর করে তুলে ঘড়িতে নতুন করে চাবি দিল...",
+     "hi": "बेटी ने काँपते हाथों से घड़ी उठाई और उसमें फिर से चाबी भरी...",
+     "en": "With trembling hands, the daughter picked up the clock and wound it anew..."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "reach",
+      "face": "cry",
+      "x": 0.72,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "clock",
+      "x": 0.75,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.9,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_adult",
+    "line": {
+     "bn": "আমি আর কখনও এই টিক-টিক শব্দটা থামতে দেব না বাবা...",
+     "hi": "मैं अब इस टिक-टिक को कभी रुकने नहीं दूँगी बाबा...",
+     "en": "I will never let this tick-tock sound stop ever again, Baba..."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "hold",
+      "face": "sad",
+      "x": 0.72,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "clock",
+      "x": 0.75,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "বন্ধ হয়ে যাওয়া ঘড়িটা আবার জীবন্ত হয়ে উঠল...",
+     "hi": "रुकी हुई घड़ी एक बार फिर ज़िंदा हो उठी...",
+     "en": "The stopped clock came back to life once again..."
+    },
+    "emotion": "calm",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "sit_chair",
+      "face": "calm",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.4,
+      "front": false,
+      "y": null
+     },
+     {
+      "what": "clock",
+      "x": 0.75,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "out"
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba_young",
+    "line": {
+     "bn": "শুনছিস তো খুকি? ওটা আসলে বলছি—আমি আছি...",
+     "hi": "सुन रही हो ना बेटा? वो कह रही है—मैं हूँ...",
+     "en": "Do you hear it, little one? It's saying—I am right here..."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "baba_young",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "baba_young",
+     "move": "in"
+    },
+    "sfx": [],
+    "off_screen": true,
+    "lead": 0.7,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "piu_adult",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "piu_adult",
+      "pose": "hold",
+      "face": "cry",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "clock",
+      "x": 0.5,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "piu_adult",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 1.2,
+    "pause": 2.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "calm",
+    "set": "home",
+    "time": "night",
+    "actors": [],
+    "props": [
+     {
+      "what": "clock",
+      "x": 0.5,
+      "front": true,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": null,
+     "move": "out"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.5,
+    "pause": 2.5,
+    "door_open": 0,
+    "min": 3.0
+   }
+  ]
+ },
+ "videos": {
+  "bn-landscape": {
+   "lang": "bn",
+   "format": "landscape",
+   "status": "done",
+   "tries": 1,
+   "duration": 322.2,
+   "resolution": "1920x1080",
+   "bytes": 62804837,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261225-01/MJ-20261225-01-bn-landscape.mp4",
+   "error": "",
+   "made": "2026-12-25T04:59:29+05:30"
+  },
+  "hi-landscape": {
+   "lang": "hi",
+   "format": "landscape",
+   "status": "done",
+   "tries": 1,
+   "duration": 361.0,
+   "resolution": "1920x1080",
+   "bytes": 68723980,
+   "voice": "Edge",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261225-01/MJ-20261225-01-hi-landscape.mp4",
+   "error": "",
+   "made": "2026-12-25T05:07:28+05:30"
+  },
+  "en-landscape": {
+   "lang": "en",
+   "format": "landscape",
+   "status": "done",
+   "tries": 1,
+   "duration": 344.3,
+   "resolution": "1920x1080",
+   "bytes": 66322931,
+   "voice": "Edge",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261225-01/MJ-20261225-01-en-landscape.mp4",
+   "error": "",
+   "made": "2026-12-25T05:15:04+05:30"
+  }
+ },
+ "errors": [],
+ "rating": {
+  "scores": {
+   "originality": 4.0,
+   "emotion": 6.0,
+   "story": 5.0,
+   "characters": 4.0,
+   "cinematic": 7.0,
+   "engagement": 6.0
+  },
+  "overall": 5.3,
+  "reason_bn": "গল্পটি অত্যন্ত পরিচিত এবং মেলোড্রামাটিক ফর্মুলার ওপর ভিত্তি করে তৈরি, যেখানে ব্যস্ত সন্তানের অনুশোচনা ও বাবার মেকি ত্যাগ দেখানো হয়েছে। দৃশ্যপট ও আবোহ সঙ্গীত নির্ভর হওয়ায় এটি কিছুটা আবেগ ছুঁতে পারে, তবে প্লটটি খুবই পূর্বাভাসযোগ্য। সামগ্রিকভাবে এটি একটি গড়পড়তা এবং অতি-ব্যবহৃত আবেগের গল্প।",
+  "by": "AI-এর নিজের মূল্যায়ন (দর্শকের রেটিং নয়)"
+ }
+}
