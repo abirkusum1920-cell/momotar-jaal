@@ -1,0 +1,1510 @@
+{
+ "id": "MJ-20261224-03",
+ "date": "2026-12-24",
+ "settings": {
+  "automation": true,
+  "formats": [
+   "landscape"
+  ],
+  "duration": 240,
+  "genre": "mixed",
+  "idea": "ভিডিও করলে ১৮০ সেকেন্ডের হবে, এমন একটি করুণা দায়ক গল্প লিখে দিন, যেখানে অন্ধ মা আর তার ৯ বছরের পুত্র সন্তানের ও কিছু মানুষ তাদের পরিবারকে ছোট করার কথোপকথন থাকবে, গল্পটি হবে আবেগ ভরা ও মিষ্টি সমাপ্তি।",
+  "relation": "owner idea"
+ },
+ "script": {
+  "title": {
+   "bn": "আকাশ দেখার চোখ",
+   "hi": "आसमान देखने वाली आँखें",
+   "en": "Eyes That See the Sky"
+  },
+  "synopsis_en": "A blind mother suffers silently when neighbours mock her inability to raise her nine-year-old son properly. Determined to restore her pride, the little boy creates a touch-based tactile portrait for a school contest to show the world how grandly his mother sees.",
+  "synopsis_bn": "অন্ধ হওয়ার কারণে পাড়াপড়শীর কটূকথা নিরবে সহ্য করেন এক মা। মায়ের অপমান সইতে না পেরে ৯ বছরের ছেলে নিজের ভালোবাসাকে এমন এক স্পর্শের ছবিতে রূপ দেয়, যা সমাজকে ভালোবাসার আসল মানে শেখায়।",
+  "cast": {
+   "maa": {
+    "name": {
+     "bn": "কল্যাণী",
+     "hi": "कल्याणी",
+     "en": "Kalyani"
+    },
+    "age": "adult",
+    "gender": "f",
+    "color": "#8b5a42",
+    "cloth": "saree",
+    "glasses": false,
+    "seed": 10
+   },
+   "mithu": {
+    "name": {
+     "bn": "মিঠু",
+     "hi": "मिट्ठू",
+     "en": "Mithu"
+    },
+    "age": "child",
+    "gender": "m",
+    "color": "#3b7a57",
+    "cloth": "uniform",
+    "seed": 12
+   },
+   "kaku": {
+    "name": {
+     "bn": "রমেশ কাকা",
+     "hi": "रमेश काका",
+     "en": "Ramesh Kaku"
+    },
+    "age": "adult",
+    "gender": "m",
+    "color": "#722f37",
+    "cloth": "kurta",
+    "seed": 15
+   },
+   "teacher": {
+    "name": {
+     "bn": "শিক্ষিকা",
+     "hi": "शिक्षिका",
+     "en": "Teacher"
+    },
+    "age": "adult",
+    "gender": "f",
+    "color": "#2c4d63",
+    "cloth": "saree",
+    "seed": 18
+   }
+  },
+  "scenes": [
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "একটি ছোট মাটির ঘর... যেখানে আলোর অভাব ছিল, কিন্তু ভালোবাসার কমতি ছিল না।",
+     "hi": "एक छोटा सा मिट्टी का घर... जहाँ रौशनी की कमी थी, पर प्यार बेहिसाब था।",
+     "en": "A small mud house... dim in light, but filled with boundless love."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "kneel_hug",
+      "face": "calm",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "mithu",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.15,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "mithu",
+    "line": {
+     "bn": "মা... চোখ বন্ধ করো তো! দেখো তো আমার হাতে কী আছে?",
+     "hi": "माँ... आँखें बंद करो ना! बताओ मेरे हाथ में क्या है?",
+     "en": "Ma... close your eyes! Guess what's in my hand?"
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "mithu",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "maa",
+      "pose": "sit_floor",
+      "face": "happy",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "mithu",
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "maa",
+    "line": {
+     "bn": "গন্ধেই বুঝতে পারছি রে... শিউলি ফুল! তাই না মিঠু?",
+     "hi": "ख़ुशबू से ही समझ गई... हरसिंगार के फूल! है ना मिट्ठू?",
+     "en": "I can tell by the smell... night-jasmine flowers! Right, Mithu?"
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "maa",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "mithu",
+    "line": {
+     "bn": "একদম ঠিক! তুমি না না দেখেও সব জেনে যাও!",
+     "hi": "बिल्कुल सही! तुम बिना देखे भी सब जान जाती हो!",
+     "en": "Exactly right! You know everything without even seeing!"
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "mithu",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "mithu",
+     "move": "out"
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "কিন্তু অন্ধকারের বাইরে যে দুনিয়া... তা বড় নিষ্ঠুর ছিল।",
+     "hi": "लेकिन इस अंधेरे के बाहर की दुनिया... बहुत बेरहम थी।",
+     "en": "But the world outside their little darkness... was cruel."
+    },
+    "emotion": "sad",
+    "set": "street",
+    "time": "day",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "walk",
+      "face": "sad",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "mithu",
+      "pose": "walk",
+      "face": "worried",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "left",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "kaku",
+    "line": {
+     "bn": "আরে রমেশ দেখ, অন্ধ মা ছেলেকে নিয়ে চলেছে! কী শেখাবে ও ছেলেকে?",
+     "hi": "अरे देखो, अंधियारी माँ बच्चे को खींच रही है! क्या सिखाएगी इसे?",
+     "en": "Look, the blind mother leading her son! What can she ever teach him?"
+    },
+    "emotion": "sad",
+    "set": "street",
+    "time": "day",
+    "actors": [
+     {
+      "who": "kaku",
+      "pose": "stand",
+      "face": "confused",
+      "x": 0.75,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "kaku",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "kaku",
+    "line": {
+     "bn": "যে নিজে দুনিয়া দেখে না, সে ছেলের ভবিষ্যৎ কী গড়বে? ভিক্ষা করেই দিন কাটবে!",
+     "hi": "जिसने खुद दुनिया नहीं देखी, वो बच्चे का भविष्य क्या बनाएगी? बस भीख माँगेगा!",
+     "en": "Someone who can't see the world, how will she build his future? He'll end up begging!"
+    },
+    "emotion": "sad",
+    "set": "street",
+    "time": "day",
+    "actors": [
+     {
+      "who": "kaku",
+      "pose": "stand",
+      "face": "confused",
+      "x": 0.75,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "kaku",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "maa",
+    "line": {
+     "bn": "চল মিঠু... তাড়াতাড়ি চল বাবা...",
+     "hi": "चलो मिट्ठू... जल्दी चलो बेटा...",
+     "en": "Come, Mithu... let's walk faster, son..."
+    },
+    "emotion": "sad",
+    "set": "street",
+    "time": "day",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "walk",
+      "face": "sad",
+      "x": 0.34,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "mithu",
+      "pose": "walk",
+      "face": "sad",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "maa",
+     "move": "left",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "mithu",
+    "line": {
+     "bn": "মা... তুমি কাঁদছ কেন? ওরা ভুল বলছে!",
+     "hi": "माँ... तुम रो क्यों रही हो? वो ग़लत बोल रहे हैं!",
+     "en": "Ma... why are you crying? They are wrong!"
+    },
+    "emotion": "cry",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "mithu",
+      "pose": "reach",
+      "face": "cry",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "maa",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.34,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "mithu",
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "maa",
+    "line": {
+     "bn": "ওরা মিথ্যে বলেনি মিঠু... তোকে আমি একটা সুন্দর জামাও দিতে পারি না...",
+     "hi": "वो झूठ नहीं कह रहे मिट्ठू... मैं तुम्हें एक अच्छी कमीज़ तक नहीं दे सकती...",
+     "en": "They aren't lying, Mithu... I can't even give you nice clothes..."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "sit_floor",
+      "face": "cry",
+      "x": 0.4,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "maa",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "maa",
+    "line": {
+     "bn": "তোর মুখের হাসিটাও তো আমি দেখতে পাই না রে...",
+     "hi": "तुम्हारी हँसी भी तो मैं देख नहीं पाती बेटा...",
+     "en": "I can't even see the smile on your face, my child..."
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "wipe",
+      "face": "cry",
+      "x": 0.4,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "maa",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.4,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "mithu",
+    "line": {
+     "bn": "তুমি দেখতে পাও মা! আমার মনের কষ্টও তুমি দেখতে পাও!",
+     "hi": "तुम देखती हो माँ! मेरे दिल का दर्द भी तुम्हें दिखता है!",
+     "en": "You do see, Ma! You can even see the pain in my heart!"
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "kneel_hug",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "mithu",
+      "pose": "hug",
+      "face": "cry",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "mithu",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "মিঠুর মনে পড়ে যেত সেইসব শীতের রাত... যখন মা তাকে আগলে রাখত।",
+     "hi": "मिट्ठू को याद आतीं वो सर्द रातें... जब माँ उसे सीने से लगाए रखती थी।",
+     "en": "Mithu remembered those cold winter nights... when Ma kept him warm."
+    },
+    "emotion": "happy",
+    "set": "bedroom",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "lie",
+      "face": "calm",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "mithu",
+      "pose": "lie",
+      "face": "happy",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [
+     "wind"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "maa",
+    "line": {
+     "bn": "শোন মিঠু... চোখ না থাকলেও ভালোবাসায় আলো থাকে, বুঝলি?",
+     "hi": "सुनो मिट्ठू... आँखें ना हों फिर भी प्यार में उजाला होता है, समझे?",
+     "en": "Listen Mithu... even without eyes, love carries light, understand?"
+    },
+    "emotion": "happy",
+    "set": "bedroom",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "lie",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "maa",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.3,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "mithu",
+    "line": {
+     "bn": "আমি সেই আলো সবাইকে দেখিয়ে দেব মা...",
+     "hi": "मैं वो उजाला सबको दिखाऊँगा माँ...",
+     "en": "I will show that light to everyone, Ma..."
+    },
+    "emotion": "happy",
+    "set": "bedroom",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "mithu",
+      "pose": "lie",
+      "face": "happy",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "mithu",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "teacher",
+    "line": {
+     "bn": "বাচ্চারা! আগামী সপ্তাহে স্কুলে 'আমার সেরা মা' ছবি আঁকার প্রতিযোগিতা!",
+     "hi": "बच्चों! अगले हफ़्ते स्कूल में 'मेरी प्यारी माँ' चित्रकला प्रतियोगिता है!",
+     "en": "Children! Next week is the 'My Beloved Mother' drawing contest!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "teacher",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "mithu",
+      "pose": "stand",
+      "face": "surprised",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.475,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "kaku",
+    "line": {
+     "bn": "তুমিও ছবি আঁকবি মিঠু? তোর মা তো নিজের ছবিটাই দেখতে পাবে না!",
+     "hi": "तुम भी पेंटिंग बनाओगे मिट्ठू? तुम्हारी माँ तो खुद अपनी तस्वीर नहीं देख पाएगी!",
+     "en": "You'll draw too, Mithu? Your mother won't even be able to see her own picture!"
+    },
+    "emotion": "sad",
+    "set": "street",
+    "time": "day",
+    "actors": [
+     {
+      "who": "kaku",
+      "pose": "stand",
+      "face": "confused",
+      "x": 0.7,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "mithu",
+      "pose": "stand",
+      "face": "worried",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "kaku",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "mithu",
+    "line": {
+     "bn": "আমার মা দেখতে পাবে! আমি এমন ছবি আঁকব যা অনুভব করা যায়!",
+     "hi": "मेरी माँ देखेगी! मैं ऐसी तस्वीर बनाऊँगा जिसे महसूस किया जा सके!",
+     "en": "My mother will see it! I will make a picture that can be felt!"
+    },
+    "emotion": "sad",
+    "set": "street",
+    "time": "day",
+    "actors": [
+     {
+      "who": "mithu",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "mithu",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "পরের সাত দিন মিঠু রাত জেগে কিছু একটা তৈরি করতে লাগল...",
+     "hi": "अगले सात दिनों तक मिट्ठू रातों को जागकर कुछ बनाने में जुट गया...",
+     "en": "For the next seven days, Mithu stayed up late creating something..."
+    },
+    "emotion": "calm",
+    "set": "bedroom",
+    "time": "night",
+    "actors": [
+     {
+      "who": "mithu",
+      "pose": "sit_floor",
+      "face": "calm",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.2,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "mithu",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "শুকনো ফুল, সুতো, আর মাটির দানা দিয়ে সে বুনতে লাগল এক অদ্ভুত সৃষ্টি।",
+     "hi": "सूखे फूल, धागे और मिट्टी के कणों से वो एक अनोखी कला उकेरने लगा।",
+     "en": "With dried flowers, threads, and clay grains, he wove a unique creation."
+    },
+    "emotion": "happy",
+    "set": "bedroom",
+    "time": "night",
+    "actors": [
+     {
+      "who": "mithu",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "mithu",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "calm",
+    "set": "bedroom",
+    "time": "night",
+    "actors": [
+     {
+      "who": "mithu",
+      "pose": "sit_floor",
+      "face": "tired",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "mithu",
+     "move": "out"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "প্রতিযোগিতার দিন এসে পৌঁছাল...",
+     "hi": "प्रतियोगिता का दिन आ ही गया...",
+     "en": "The day of the contest finally arrived..."
+    },
+    "emotion": "calm",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "teacher",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "teacher",
+    "line": {
+     "bn": "আজকের প্রথম পুরস্কার বিজয়ী... মিঠু দাস!",
+     "hi": "आज के प्रथम पुरस्कार के विजेता हैं... मिट्ठू दास!",
+     "en": "The first prize winner today is... Mithu Das!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "teacher",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "mithu",
+      "pose": "stand",
+      "face": "surprised",
+      "x": 0.7,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "teacher",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "kaku",
+    "line": {
+     "bn": "কী? কাগজের ওপর সব ফুল আর সুতো আটকানো? এ আবার কেমন ছবি?",
+     "hi": "क्या? कागज़ पर सारे फूल और धागे चिपकाए हैं? ये कैसी पेंटिंग है?",
+     "en": "What? Flowers and thread glued on paper? What kind of painting is this?"
+    },
+    "emotion": "sad",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "kaku",
+      "pose": "stand",
+      "face": "confused",
+      "x": 0.8,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "kaku",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "teacher",
+    "line": {
+     "bn": "রমেশবাবু, এটা শুধু ছবি নয়... এটা একজন অন্ধ মায়ের স্পর্শের প্রতিকৃতি!",
+     "hi": "रमेश बाबू, ये सिर्फ़ तस्वीर नहीं... ये एक अंधी माँ के स्पर्श का चित्र है!",
+     "en": "Ramesh-babu, this isn't just a painting... it's a touch portrait for a sightless mother!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "teacher",
+      "pose": "stand",
+      "face": "calm",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "teacher",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.3,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "mithu",
+    "line": {
+     "bn": "আমি আমার মাকে এখানে ডেকেছি...",
+     "hi": "मैंने अपनी माँ को यहाँ बुलाया है...",
+     "en": "I have invited my mother here..."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "mithu",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.6,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "mithu",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "লাঠি হাতে মা উঠানে এসে দাঁড়াল। সবার চোখ তখন মায়ের দিকে।",
+     "hi": "छड़ी थामे माँ आँगने में आ खड़ी हुई। सबकी निगाहें माँ पर थीं।",
+     "en": "Holding her stick, the mother walked into the courtyard. All eyes turned to her."
+    },
+    "emotion": "calm",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "stand",
+      "face": "confused",
+      "x": 0.2,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": "maa",
+     "move": "in"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "mithu",
+    "line": {
+     "bn": "এসো মা... তোমার হাতটা দাও।",
+     "hi": "आओ माँ... अपना हाथ दो।",
+     "en": "Come, Ma... give me your hand."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "mithu",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "maa",
+      "pose": "stand",
+      "face": "calm",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "mithu",
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "মিঠু মায়ের হাত দুটো তুলে সেই উঁচু-নিচু ছবির ওপর রাখল।",
+     "hi": "मिट्ठू ने माँ के हाथों को उस उभरे हुए चित्र पर रख दिया।",
+     "en": "Mithu gently placed his mother's hands on the textured artwork."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "mithu",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "maa",
+      "pose": "reach",
+      "face": "surprised",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "maa",
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "mithu",
+    "line": {
+     "bn": "হাত দিয়ে অনুভব করো মা... এই যে নরম সুতো, এটা তোমার ভালোবাসার হাত।",
+     "hi": "महसूस करो माँ... ये जो रेशमी धागे हैं, ये तुम्हारे प्यार भरे हाथ हैं।",
+     "en": "Feel it with your hands, Ma... these soft threads are your loving arms."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "mithu",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.45,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "mithu",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "mithu",
+    "line": {
+     "bn": "আর এই ফুলগুলো তোমার হাসি... যা আমি প্রতিদিন দেখি!",
+     "hi": "और ये फूल तुम्हारी हँसी हैं... जो मैं हर रोज़ देखता हूँ!",
+     "en": "And these flowers are your smile... which I see every single day!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "mithu",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.45,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "mithu",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "maa",
+    "line": {
+     "bn": "মিঠু... তুই... তুই এটা আমার জন্য বানিয়েছিস?",
+     "hi": "मिट्ठू... तूने... तूने ये मेरे लिए बनाया है?",
+     "en": "Mithu... did you... did you make this for me?"
+    },
+    "emotion": "cry",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "hold",
+      "face": "cry",
+      "x": 0.3,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "maa",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.6,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "maa",
+    "line": {
+     "bn": "আজ আমি প্রথমবার নিজের চোখে কিছু দেখতে পেলাম রে... তোর ভালোবাসা!",
+     "hi": "आज पहली बार मुझे कुछ दिखाई दिया बेटा... तुम्हारा प्यार!",
+     "en": "Today for the first time I can see something with my eyes, son... your love!"
+    },
+    "emotion": "cry",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "wipe",
+      "face": "cry",
+      "x": 0.3,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "maa",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "উপস্থিত মানুষের চোখ জলে ভেসে গেল... রমেশ কাকা লজ্জিত হয়ে মাথা নিচু করলেন।",
+     "hi": "वहाँ मौजूद लोगों की आँखें भर आई... रमेश काका शर्म से झुक गए।",
+     "en": "Tears welled up in everyone's eyes... Ramesh Kaku bowed his head in shame."
+    },
+    "emotion": "sad",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "kaku",
+      "pose": "bow",
+      "face": "sad",
+      "x": 0.8,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "kaku",
+     "move": "out"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "mithu",
+    "line": {
+     "bn": "মা... আমার চোখ দুটো তোমারই তো আলো!",
+     "hi": "माँ... मेरी आँखें तुम्हारी ही तो रौशनी हैं!",
+     "en": "Ma... my eyes are just your light after all!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "kneel_hug",
+      "face": "cry",
+      "x": 0.4,
+      "tear": true,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "mithu",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "mithu",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "kneel_hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "mithu",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "out",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "চোখ না থাকলেও, পৃথিবীর সবচেয়ে সুন্দর দৃশ্যটি সেদিন মা দেখতে পেয়েছিলেন।",
+     "hi": "आँखें ना होने पर भी, दुनिया का सबसे खूबसूरत नज़ारा उस दिन माँ ने देख लिया था।",
+     "en": "Even without sight, the mother had seen the most beautiful scene in the world that day."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "maa",
+      "pose": "kneel_hug",
+      "face": "calm",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "mithu",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "out",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 1.0,
+    "pause": 2.0,
+    "door_open": 0,
+    "min": 3.0
+   }
+  ]
+ },
+ "videos": {
+  "bn-landscape": {
+   "lang": "bn",
+   "format": "landscape",
+   "status": "done",
+   "tries": 1,
+   "duration": 268.7,
+   "resolution": "1920x1080",
+   "bytes": 52661813,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261224-03/MJ-20261224-03-bn-landscape.mp4",
+   "error": "",
+   "made": "2026-12-24T21:06:38+05:30"
+  },
+  "hi-landscape": {
+   "lang": "hi",
+   "format": "landscape",
+   "status": "done",
+   "tries": 1,
+   "duration": 242.8,
+   "resolution": "1920x1080",
+   "bytes": 49263047,
+   "voice": "Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261224-03/MJ-20261224-03-hi-landscape.mp4",
+   "error": "",
+   "made": "2026-12-24T21:13:53+05:30"
+  },
+  "en-landscape": {
+   "lang": "en",
+   "format": "landscape",
+   "status": "done",
+   "tries": 1,
+   "duration": 259.1,
+   "resolution": "1920x1080",
+   "bytes": 51380339,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261224-03/MJ-20261224-03-en-landscape.mp4",
+   "error": "",
+   "made": "2026-12-24T21:23:54+05:30"
+  }
+ },
+ "errors": [],
+ "rating": {
+  "scores": {
+   "originality": 5.0,
+   "emotion": 7.0,
+   "story": 6.0,
+   "characters": 5.0,
+   "cinematic": 7.0,
+   "engagement": 6.0
+  },
+  "overall": 6.0,
+  "reason_bn": "গল্পটিতে অন্ধ মায়ের প্রতি ছেলের ভালোবাসার অনুভূতি বেশ আবেগময় হলেও মূল কাহিনীটি বেশ পুরানো এবং অনুমানযোগ্য। চরিত্রগুলো কিছুটা সাধারণ এবং মেলোড্রামাটিক হলেও স্পর্শভিত্তিক ছবির ভাবনাটি সুন্দর ছিল। অ্যানিমেশনের জন্য এটি একটি সাধারণ কিন্তু হৃদয়স্পর্শী গল্প।",
+  "by": "AI-এর নিজের মূল্যায়ন (দর্শকের রেটিং নয়)"
+ }
+}
