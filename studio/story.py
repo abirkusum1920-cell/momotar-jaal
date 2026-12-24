@@ -1,16 +1,18 @@
 """গল্প লেখা → যাচাই → ডুপ্লিকেট আটকানো → ৩ ভাষা → রেটিং। একটা গল্প = একটা দৃশ্য-তালিকা, ৩ ভাষার সংলাপ।"""
 import difflib
 import json
+import re
 from datetime import datetime
 from zoneinfo import ZoneInfo
 
 from . import config, gemini
-from .draw2d import kit, people
+from .drama import art, sets
 
 IST = ZoneInfo("Asia/Kolkata")
 CRITERIA = ["originality", "emotion", "story", "characters", "cinematic", "engagement"]
-MOODS = ["calm", "happy", "tense", "sad", "hopeful", "mystery"]
-SFX = ["none", "rain", "wind", "thunder", "water", "birds", "night", "heartbeat", "bell"]
+SFX = ["doorbell", "doorbell_many", "phone", "footsteps", "running", "thud", "sob", "wind", "rain", "plane", "train", "crickets", "birds"]
+MIN_RATING = 7.0  # এর নিচের গল্প বাতিল করে আবার লেখা হয়
+SAMPLE = config.ROOT / "studio" / "drama" / "maa.json"
 
 
 def now():
@@ -54,62 +56,108 @@ def is_duplicate(script, existing):
 
 
 def prompt(st, existing):
-    words = int(st["duration"] * 2.1)
-    scenes = max(5, min(60, round(st["duration"] / 7)))
+    dur = st["duration"]
+    scenes = max(7, min(60, round(dur / 4.5)))
+    words = int(dur * 1.3)
     used = "\n".join(f"- {s['script']['title']['en']}: {s['script']['synopsis_en']}" for s in existing[-60:] if s.get("script"))
-    bgs, items = kit.catalog()
-    return f"""You are an award-winning screenwriter for short animated films. Write ONE completely original story.
-Genre: {config.GENRES.get(st['genre'], st['genre'])}. It needs a clear beginning, middle, climax and ending, real emotion, and must stay family-friendly.
-Never retell an existing story, film, folk tale or any of these earlier ones:
+    example = json.loads(SAMPLE.read_text(encoding="utf-8"))
+    shape = {"title": example["title"], "synopsis_en": "2-3 sentences", "synopsis_bn": "২-৩ বাক্য",
+             "cast": {k: example["cast"][k] for k in ("maa", "chhoto")},
+             "scenes": [example["scenes"][i] for i in (0, 2, 7, 15)]}
+    return f"""You write heart-breaking short films about a mother and her son, in the style of popular Indian emotional 2D animation reels:
+quiet longing, sacrifice, distance, memory, a single object that carries the love, and a final image that makes the viewer cry.
+Write ONE completely new story. Do NOT reuse the doorbell / abroad / dementia plot of the example below, and never repeat these:
 {used or '- (none yet)'}
+Invent a different situation every time (poverty, sacrifice, hospital, train station, letters, old age, a promise, misunderstanding...).
+Respect both characters; no suicide, no gore, no abuse.
 
-Length: about {st['duration']} seconds. Use about {scenes} scenes and about {words} spoken words per language in total.
-Each scene has exactly one spoken line (narrator or one character). Write every line in all three languages:
-bn = {config.LANGS['bn']}; hi = {config.LANGS['hi']}; en = {config.LANGS['en']}. Adapt naturally, do not translate word by word.
+Story arc: a striking opening image, a warm flashback, growing distance, loneliness and false hope, a climax, a silent final shot.
+Length about {dur} seconds: exactly about {scenes} shots, about {words} spoken words per language in total. A few shots are silent (all three lines "").
+Lines: short, spoken, natural, with pauses "...". Write bn = {config.LANGS['bn']}; hi = {config.LANGS['hi']}; en = {config.LANGS['en']}.
 
-Characters (1-4): ids c1..c4. type: man|woman|child|elder. gender: m|f. top and bottom are hex colors that make each one easy to recognise.
+cast: keys are short english ids. age: child|young|adult|old. gender: m|f. color: hex clothing colour. cloth: saree|frock|shirt|kurta|coat|uniform.
+The same person at another age is a separate cast entry with the same name. speaker is a cast id or "narrator"; set "off_screen": true if the speaker is not drawn.
+set: {"; ".join(f"{k} = {v}" for k, v in sets.SETS.items())}
+time: {"|".join(sets.TIMES)} (use "memory" for flashbacks)
+props ("what"): {"; ".join(f"{k} = {v}" for k, v in sets.PROPS.items())}
+actor pose: {"|".join(art.POSES)}   face: {"|".join(art.FACES)}
+actor prop held: shoes|photo|phone ("photo_of": cast id). "bruise": true, "tear": true optional. "move": walking distance in screen widths.
+x is 0..1. At most 2 actors, at least 0.28 apart (except hugging). In set doorway the door is at x=0.82, in doorstep at x=0.67.
+camera: {{"shot":"wide|medium|close","on":cast id,"move":"in|out|left|right"}}. Use close shots for the strongest feelings.
+sfx: {"|".join(SFX)}. door_open 0 or 1. lead/pause = silent seconds before/after the line.
 
-Visual of each scene uses only these:
-backgrounds:
-{bgs}
-items: {items}
-poses: {', '.join(people.POSE_NAMES)}
-faces: {', '.join(people.FACES)}
-To put a hand-held item (umbrella, phone, torch...) in a character's hand set "in_hand": true.
-marks (use rarely, never text): cross, tick, warn, pulse
-x is 0..1 left to right. camera: wide|medium|close. The speaking character must be visible. Change background/pose/camera so it feels like a film.
+Return only JSON shaped like this example:
+{json.dumps(shape, ensure_ascii=False)}"""
 
-Return only JSON:
-{{"title":{{"bn":"","hi":"","en":""}},"synopsis_en":"2-3 sentences","synopsis_bn":"",
-"characters":[{{"id":"c1","name":{{"bn":"","hi":"","en":""}},"type":"woman","gender":"f","top":"#7b3fa0","bottom":"#e9d7b5"}}],
-"scenes":[{{"speaker":"narrator or c1","line":{{"bn":"","hi":"","en":""}},"mood":"{'|'.join(MOODS)}","sfx":"{'|'.join(SFX)}",
-"visual":{{"bg":"village","night":false,"camera":"medium","focus":[0.5,0.6],
-"people":[{{"who":"c1","pose":"walk","face":"happy","x":0.3,"size":"big","flip":false,"move":[0.2,0]}}],
-"items":[{{"what":"tree","x":0.8,"y":"ground","size":"big"}}],"marks":[]}}}}]}}"""
+
+def _num(v, lo, hi, default):
+    try:
+        return max(lo, min(hi, float(v)))
+    except (TypeError, ValueError):
+        return default
 
 
 def validate(script):
-    """অসম্পূর্ণ গল্প বাতিল — আধা-তৈরি জিনিস কখনো ভিডিও হবে না"""
-    for k in ("title", "synopsis_en", "characters", "scenes"):
+    """অসম্পূর্ণ গল্প বাতিল; আঁকার বাইরের মান ঠিক করে নেওয়া হয়"""
+    for k in ("title", "synopsis_en", "cast", "scenes"):
         if not script.get(k):
             raise ValueError(f"গল্পে '{k}' নেই")
-    ids = {c.get("id") for c in script["characters"]} | {"narrator"}
-    if len(script["scenes"]) < 4:
+    cast, scenes = script["cast"], script["scenes"]
+    for k, c in cast.items():
+        c["age"] = c.get("age") if c.get("age") in art.AGES else "adult"
+        c["gender"] = c.get("gender") if c.get("gender") in ("m", "f") else "f"
+        for f in ("color", "blouse", "hair", "low", "skin"):
+            if f in c and not re.fullmatch(r"#[0-9a-fA-F]{6}", str(c[f])):
+                del c[f]
+        if c.get("cloth") not in ("saree", "frock", "shirt", "kurta", "coat", "uniform"):
+            c.pop("cloth", None)
+    if len(scenes) < 6:
         raise ValueError("দৃশ্য খুব কম")
-    for lang in config.LANGS:
-        if not script["title"].get(lang):
-            raise ValueError(f"শিরোনাম নেই: {lang}")
-        for i, sc in enumerate(script["scenes"]):
-            if not str(sc.get("line", {}).get(lang, "")).strip():
-                raise ValueError(f"দৃশ্য {i + 1}-এ {lang} সংলাপ নেই")
-    for sc in script["scenes"]:
-        if sc.get("speaker") not in ids:
-            sc["speaker"] = "narrator"
+    if not all(str(script["title"].get(l, "")).strip() for l in config.LANGS):
+        raise ValueError("তিন ভাষার শিরোনাম নেই")
+    spoken = 0
+    for i, sc in enumerate(scenes):
+        line = sc.get("line") or {}
+        line = {l: str(line.get(l) or "").strip() for l in config.LANGS}
+        if any(line.values()) and not all(line.values()):
+            raise ValueError(f"দৃশ্য {i + 1}-এ কোনো ভাষার সংলাপ নেই")
+        spoken += bool(line["en"])
+        sc["line"] = line
+        sc["speaker"] = sc.get("speaker") if sc.get("speaker") in cast else "narrator"
+        sc["set"] = sc.get("set") if sc.get("set") in sets.SETS else "home"
+        sc["time"] = sc.get("time") if sc.get("time") in sets.TIMES else "evening"
+        sc["emotion"] = sc.get("emotion") if sc.get("emotion") in art.FACES else "calm"
+        sc["sfx"] = [x for x in sc.get("sfx") or [] if x in SFX]
+        sc["door_open"] = _num(sc.get("door_open"), 0, 1, 0)
+        sc["lead"] = _num(sc.get("lead"), 0.2, 2.0, 0.6)
+        sc["pause"] = _num(sc.get("pause"), 0.3, 3.0, 1.0)
+        sc["min"] = _num(sc.get("min"), 2.5, 6.0, 3.0)
+        actors = [a for a in sc.get("actors") or [] if a.get("who") in cast][:2]
+        for a in actors:
+            a["pose"] = a.get("pose") if a.get("pose") in art.POSES else "stand"
+            a["face"] = a.get("face") if a.get("face") in art.FACES else sc["emotion"]
+            a["x"] = _num(a.get("x"), 0.15, 0.85, 0.5)
+            a["move"] = _num(a.get("move"), -0.6, 0.6, 0)
+            a["size"] = 1.0
+            if a["pose"] == "ring":
+                sc["set"] = "doorstep"
+                a["x"] = 0.32 if cast[a["who"]]["age"] == "child" else 0.22
+        if len(actors) == 2 and abs(actors[0]["x"] - actors[1]["x"]) < 0.28 and not {a["pose"] for a in actors} & {"hug", "kneel_hug", "bow"}:
+            left, right = sorted(actors, key=lambda a: a["x"])
+            left["x"], right["x"] = 0.34, 0.68
+        sc["actors"] = actors
+        sc["props"] = [dict(p, x=_num(p.get("x"), 0.05, 0.95, 0.5), y=None) for p in sc.get("props") or [] if p.get("what") in sets.PROPS]
+        cam = sc.get("camera") if isinstance(sc.get("camera"), dict) else {}
+        sc["camera"] = {"shot": cam.get("shot", "medium"), "on": cam.get("on"), "move": cam.get("move", "in")}
+        if len(actors) == 2:
+            sc["camera"].update(shot="medium", x=sum(a["x"] for a in actors) / 2, y=950)
+    if spoken < 5:
+        raise ValueError("সংলাপ খুব কম")
 
 
 def rate(script):
-    text = "\n".join(s["line"]["en"] for s in script["scenes"])
-    p = (f"You are a strict story critic. Rate this short animated story. Be honest; an ordinary story is 5-6.\n"
+    text = "\n".join(s["line"]["en"] for s in script["scenes"] if s["line"]["en"])
+    p = (f"You are a strict story critic. Rate this short emotional animated story (the pictures and music carry much of it). Be honest; an ordinary story is 5-6.\n"
          f"Title: {script['title']['en']}\n{text}\n\nReturn only JSON: {{" +
          ", ".join(f'"{c}": 0' for c in CRITERIA) + ', "reason_bn": "কারণ, সহজ বাংলায় ২-৩ বাক্য"}')
     out = gemini.parse_json(gemini.generate(p, json_mode=True, temperature=0.2)[0])
@@ -119,18 +167,31 @@ def rate(script):
 
 
 def create(st):
+    """সেরা গল্প বেছে নেয়: MIN_RATING না পেলে আবার লেখে (সর্বোচ্চ ৩ বার)। ফেরত: (গল্প, ID, রেটিং)"""
     existing = all_stories()
-    last = None
+    best, last = None, None
     for attempt in range(3):
         try:
-            raw = gemini.generate(prompt(st, existing), json_mode=True, temperature=1.0)[0]
-            script = gemini.parse_json(raw)
+            script = gemini.parse_json(gemini.generate(prompt(st, existing), json_mode=True, temperature=1.0)[0])
             validate(script)
             dup = is_duplicate(script, existing)
             if dup:
                 raise ValueError(f"{dup}-এর সঙ্গে মিল — নতুন করে লিখতে হবে")
-            return script, new_id(existing)
-        except (ValueError, KeyError, TypeError, AttributeError) as e:
+        except (ValueError, KeyError, TypeError, AttributeError, RuntimeError) as e:
             last = e
             print(f"  [গল্প] চেষ্টা {attempt + 1} বাতিল: {e}")
-    raise RuntimeError(f"গল্প তৈরি হলো না: {last}")
+            continue
+        try:
+            rating = rate(script)
+        except Exception as e:  # রেটিং না হলেও ভিডিও আটকাবে না
+            print(f"  [রেটিং] হলো না: {e}")
+            rating = None
+        score = rating["overall"] if rating else 0
+        if not best or score > best[0]:
+            best = (score, script, rating)
+        if not rating or score >= MIN_RATING:
+            break
+        print(f"  [গল্প] রেটিং {score} — আরও ভালো লেখার চেষ্টা")
+    if not best:
+        raise RuntimeError(f"গল্প তৈরি হলো না: {last}")
+    return best[1], new_id(existing), best[2]

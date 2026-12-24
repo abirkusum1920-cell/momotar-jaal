@@ -2,7 +2,9 @@
   python -m studio.pipeline daily           নতুন গল্প + সব ভাষার ভিডিও (অটোমেশন বন্ধ থাকলে কিছু করে না)
   python -m studio.pipeline new             হাতে চালানো নতুন গল্প
   python -m studio.pipeline retry [ID]      ব্যর্থ/বাকি ভিডিও আবার
+  python -m studio.pipeline sample          হাতে লেখা মা-ছেলের নমুনা গল্পের ভিডিও
 একটা ভিডিও ব্যর্থ হলে বাকিগুলো চলতে থাকে।"""
+import json
 import os
 import subprocess
 import sys
@@ -70,7 +72,7 @@ def main(argv):
     over = {"duration": int(os.environ.get("DURATION") or 0), "genre": os.environ.get("GENRE"),
             "formats": [x for x in (os.environ.get("FORMATS") or "").split(",") if x]}
     st_set = config.settings(over)
-    pool = video.render.make_pool()
+    pool = video.make_pool()
     if mode == "retry":
         wanted = argv[1] if len(argv) > 1 and argv[1] else None
         todo = [s for s in story.all_stories() if (s["id"] == wanted if wanted else any(
@@ -84,21 +86,36 @@ def main(argv):
             print("অটোমেশন বন্ধ আছে")
             return 0
         today = story.now().date().isoformat()
-        if any(s["date"] == today for s in story.all_stories()):
+        if any(s["date"] == today and not s.get("sample") for s in story.all_stories()):
             print("আজকের গল্প আগেই আছে — বাকি ভিডিও থাকলে করা হচ্ছে")
             for st in story.all_stories():
-                if st["date"] == today:
+                if st["date"] == today and not st.get("sample"):
                     produce(st, pool=pool)
             return 0
+    if mode == "sample":
+        old = [s for s in story.all_stories() if s.get("sample")]
+        if old:
+            st = old[-1]
+        else:
+            script = json.loads(story.SAMPLE.read_text(encoding="utf-8"))
+            st = {"id": story.new_id(story.all_stories()), "date": story.now().date().isoformat(), "sample": True,
+                  "settings": dict(st_set, formats=["vertical"], duration=60), "script": script, "videos": {}, "errors": []}
+        jobs_for(st)
+        story.save(st)
+        rate(st)
+        produce(st, pool=pool)
+        return 0 if all(v["status"] == "done" for v in st["videos"].values()) else 1
     try:
-        script, sid = story.create(st_set)
+        script, sid, rating = story.create(st_set)
     except Exception as e:
         traceback.print_exc()
         (config.STATE / "last_error.json").write_text(
-            __import__("json").dumps({"at": story.now().isoformat(timespec="seconds"), "error": str(e)[:500]}, ensure_ascii=False))
+            json.dumps({"at": story.now().isoformat(timespec="seconds"), "error": str(e)[:500]}, ensure_ascii=False))
         return 1
     (config.STATE / "last_error.json").unlink(missing_ok=True)
     st = {"id": sid, "date": story.now().date().isoformat(), "settings": st_set, "script": script, "videos": {}, "errors": []}
+    if rating:
+        st["rating"] = rating
     jobs_for(st)
     story.save(st)
     rate(st)

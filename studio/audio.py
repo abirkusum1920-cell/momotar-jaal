@@ -1,9 +1,11 @@
-"""কণ্ঠ (edge-tts), আর কোড দিয়ে বানানো আবহসঙ্গীত ও শব্দ-প্রভাব (কোনো কপিরাইট নেই)।"""
-import asyncio
+"""শব্দ: করুণ পিয়ানো-বেহালা আর শব্দ-প্রভাব — সব কোড দিয়ে বানানো (কপিরাইট নেই)। মেশানোও এখানে।"""
 import subprocess
-import time
+import wave
 
-from . import config
+import numpy as np
+
+SR = 44100
+rng = np.random.default_rng(7)
 
 
 def run(*args):
@@ -12,54 +14,167 @@ def run(*args):
         raise RuntimeError("ffmpeg: " + p.stderr[-600:])
 
 
+def load(path):
+    p = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(path), "-f", "f32le", "-ac", "1", "-ar", str(SR), "-"],
+                       capture_output=True, check=True)
+    return np.frombuffer(p.stdout, np.float32).copy()
+
+
 def duration(path):
-    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(path)],
-                         capture_output=True, text=True).stdout.strip()
-    return float(out or 0)
+    return len(load(path)) / SR
 
 
-def speak(text, lang, gender, kind, path, retries=4):
-    import edge_tts
-    voice = config.VOICES[lang]["f" if gender == "f" else "m"]
-    last = None
-    for i in range(retries):
-        try:
-            com = edge_tts.Communicate(text, voice, pitch=config.PITCH.get(kind, "+0Hz"),
-                                       rate="-4%" if kind in ("narrator", "elder") else "+0%")
-            asyncio.run(asyncio.wait_for(com.save(str(path)), 60))
-            d = duration(path)
-            if d > 0.3:
-                return d
-            last = "খালি শব্দ"
-        except Exception as e:
-            last = e
-        time.sleep(5 * (i + 1))  # সীমা/নেটওয়ার্ক সমস্যা — একটু থেমে আবার
-    raise RuntimeError(f"কণ্ঠ তৈরি হলো না ({lang}): {last}")
+def save(path, x):
+    x = np.tanh(x * 1.1) / np.tanh(1.1)
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes((np.clip(x, -1, 1) * 32000).astype(np.int16).tobytes())
 
 
-# মেজাজ → কর্ডের কম্পাঙ্ক
-CHORDS = {"calm": (220, 277.2, 329.6), "happy": (261.6, 329.6, 392), "tense": (146.8, 155.6, 220),
-          "sad": (220, 261.6, 329.6), "hopeful": (293.7, 370, 440), "mystery": (164.8, 196, 233.1)}
-NOISE = {"rain": "anoisesrc=c=white:a=0.25,highpass=f=1500", "wind": "anoisesrc=c=brown:a=0.6,lowpass=f=500,tremolo=f=0.3:d=0.8",
-         "thunder": "anoisesrc=c=brown:a=0.9,lowpass=f=150,tremolo=f=0.4:d=0.9", "water": "anoisesrc=c=pink:a=0.3,lowpass=f=900,tremolo=f=2:d=0.5",
-         "birds": "aevalsrc='0.2*sin(2*PI*(3000+600*sin(2*PI*9*t))*t)*gt(sin(2*PI*1.3*t),0.85)'",
-         "night": "aevalsrc='0.08*sin(2*PI*4200*t)*gt(sin(2*PI*14*t),0.3)*gt(sin(2*PI*0.8*t),0)'",
-         "heartbeat": "aevalsrc='0.8*sin(2*PI*55*t)*(exp(-18*mod(t,1))+exp(-18*mod(t+0.75,1)))'",
-         "bell": "aevalsrc='0.3*sin(2*PI*880*t)*exp(-2.5*t)'"}
+def tt(d):
+    return np.arange(int(d * SR)) / SR
 
 
-def bed(mood, sfx, dur, path):
-    """এক দৃশ্যের আবহ: নরম প্যাড + শব্দ-প্রভাব"""
-    a, b, c = CHORDS.get(mood, CHORDS["calm"])
-    expr = f"aevalsrc='0.05*(sin(2*PI*{a}*t)+sin(2*PI*{b}*t)+sin(2*PI*{c}*t))*(0.7+0.3*sin(2*PI*0.25*t))'"
-    inputs = ["-f", "lavfi", "-i", f"{expr}:s=44100:d={dur:.3f}"]
-    filt = f"[0]lowpass=f=1200,afade=t=in:d=0.4,afade=t=out:st={max(0, dur - 0.4):.3f}:d=0.4[m]"
-    if sfx in NOISE:
-        src = NOISE[sfx] if NOISE[sfx].startswith("aevalsrc") else NOISE[sfx]
-        first, _, chain = src.partition(",") if src.startswith("anoisesrc") else (src, "", "")
-        first += (":s=44100" if first.startswith("aevalsrc") else ":r=44100") + f":d={dur:.3f}"
-        inputs += ["-f", "lavfi", "-i", first]
-        filt += f";[1]{chain + ',' if chain else ''}volume=0.3,afade=t=out:st={max(0, dur - 0.4):.3f}:d=0.4[s];[m][s]amix=inputs=2:normalize=0"
-    else:
-        filt += ";[m]anull"
-    run(*inputs, "-filter_complex", filt, "-ac", "1", "-ar", "44100", path)
+def hz(m):
+    return 440 * 2 ** ((m - 69) / 12)
+
+
+def smooth_noise(d, cut):
+    """লো-পাস করা নয়েজ (FFT দিয়ে)"""
+    n = int(d * SR)
+    f = np.fft.rfft(rng.standard_normal(n))
+    f[np.fft.rfftfreq(n, 1 / SR) > cut] = 0
+    x = np.fft.irfft(f, n)
+    return x / (np.abs(x).max() + 1e-9)
+
+
+def piano(m, d=2.6):
+    t = tt(d)
+    x = sum(a * np.sin(2 * np.pi * hz(m) * k * t * (1 + 0.0004 * k * k)) * np.exp(-t * (1.3 + 0.9 * k)) for k, a in enumerate((1, .45, .22, .12, .06), 1))
+    return x * np.minimum(1, t / 0.006) * np.minimum(1, (d - t) / 0.2)
+
+
+def violin(m, d):
+    t = tt(d)
+    vib = 1 + 0.006 * np.sin(2 * np.pi * 5.4 * t) * np.minimum(1, t / 0.7)
+    ph = 2 * np.pi * np.cumsum(hz(m) * vib) / SR
+    x = sum(np.sin(k * ph) / k ** 1.5 for k in range(1, 9))
+    return x * np.minimum(1, t / 0.55) * np.minimum(1, (d - t) / 0.6)
+
+
+def add(buf, x, at, gain=1.0):
+    i = max(0, int(at * SR))
+    n = min(len(x), len(buf) - i)
+    if n > 0:
+        buf[i:i + n] += x[:n] * gain
+
+
+def music(total):
+    """A মাইনর: Am – F – Dm – E, ধীর আরপেজিও আর বেহালার সুর"""
+    buf = np.zeros(int(total * SR) + SR)
+    chords = [(45, 57, 60, 64), (41, 57, 60, 65), (38, 57, 62, 65), (40, 56, 59, 64)]
+    lines = [(76, 72), (77, 76), (74, 77), (76, 71), (72, 69), (69, 65), (65, 69), (68, 64)]
+    bar, at, i = 4.0, 0.0, 0
+    while at < total:
+        ch = chords[i % 4]
+        add(buf, piano(ch[0], 3.8), at, 0.55)
+        for k, m in enumerate((ch[1], ch[2], ch[3], ch[2])):
+            add(buf, piano(m), at + 0.5 + k * 0.85, 0.30)
+        if i >= 2:
+            a, b = lines[i % 8]
+            add(buf, violin(a - 12 if i % 16 < 8 else a, 2.3), at, 0.085)
+            add(buf, violin(b - 12 if i % 16 < 8 else b, 2.0), at + 2.0, 0.085)
+        at += bar
+        i += 1
+    buf = buf[:int(total * SR)]
+    # প্রতিধ্বনি (রিভার্ব)
+    ir = rng.standard_normal(int(1.8 * SR)) * np.exp(-tt(1.8) * 3.6)
+    ir /= np.sqrt((ir ** 2).sum())
+    n = len(buf) + len(ir)
+    wet = np.fft.irfft(np.fft.rfft(buf, n) * np.fft.rfft(ir, n), n)[:len(buf)]
+    out = buf + wet * 0.35
+    return out / (np.abs(out).max() + 1e-9)
+
+
+def _bell(f, d):
+    t = tt(d)
+    return sum(a * np.sin(2 * np.pi * f * k * t) * np.exp(-t * (2.2 * k)) for k, a in ((1, 1), (2.76, .35), (5.4, .12))) * np.minimum(1, t / 0.004)
+
+
+def sfx(name, d):
+    """শব্দ-প্রভাব; d = দৃশ্যের দৈর্ঘ্য। ফেরত: (শব্দ, জোর) বা None"""
+    out = np.zeros(int(d * SR))
+    if name in ("doorbell", "doorbell_many"):
+        for k in range(3 if name == "doorbell_many" else 1):
+            add(out, _bell(659, 1.5), k * 0.75)
+            add(out, _bell(523, 2.0), k * 0.75 + 0.34)
+        return out, 0.42
+    if name == "phone":
+        t = tt(0.9)
+        burst = (np.sin(2 * np.pi * 440 * t) + np.sin(2 * np.pi * 480 * t)) * (np.sin(2 * np.pi * 22 * t) > 0) * np.minimum(1, (0.9 - t) / .05)
+        for k in range(int(d / 1.6) + 1):
+            add(out, burst, k * 1.6)
+        return out, 0.12
+    if name in ("footsteps", "running"):
+        gap = 0.3 if name == "running" else 0.62
+        step = smooth_noise(0.16, 420) * np.exp(-tt(0.16) * 30)
+        for k in range(int(d / gap)):
+            add(out, step, k * gap + 0.05, 0.8 + 0.2 * (k % 2))
+        return out, 0.5
+    if name == "thud":
+        t = tt(0.6)
+        add(out, np.sin(2 * np.pi * 70 * t) * np.exp(-t * 9) + smooth_noise(0.6, 900) * np.exp(-t * 18), 0.3)
+        return out, 0.55
+    if name == "sob":  # চাপা ফোঁপানি: কাঁপা শ্বাস আর নিচু গোঙানি
+        at = 0.3
+        while at < d - 0.6:
+            for k in range(3):
+                t = tt(0.17)
+                env = np.sin(np.pi * t / 0.17) ** 2
+                voiced = np.sin(2 * np.pi * np.cumsum(330 - 260 * t) / SR) * 0.5
+                add(out, (smooth_noise(0.17, 1500) * 0.6 + voiced) * env, at + k * 0.24, 1 - k * 0.25)
+            add(out, smooth_noise(0.5, 2600) * np.sin(np.pi * tt(0.5) / 0.5) ** 2, at + 0.85, 0.35)
+            at += 2.1
+        return out, 0.11
+    if name in ("wind", "rain", "plane", "train", "crickets", "birds"):
+        t = tt(d)
+        if name == "wind":
+            x = smooth_noise(d, 600) * (0.6 + 0.4 * np.sin(2 * np.pi * 0.23 * t))
+        elif name == "rain":
+            x = smooth_noise(d, 6000) * 0.5
+        elif name == "plane":
+            x = smooth_noise(d, 260) * np.minimum(1, t / 1.5)
+        elif name == "train":
+            x = smooth_noise(d, 300) * (0.5 + 0.5 * (np.sin(2 * np.pi * 3.2 * t) > 0.6))
+        elif name == "crickets":
+            x = np.sin(2 * np.pi * 4300 * t) * (np.sin(2 * np.pi * 15 * t) > 0.2) * (np.sin(2 * np.pi * 0.9 * t) > 0) * 0.3
+        else:
+            x = np.sin(2 * np.pi * (3000 * t + 40 * np.sin(2 * np.pi * 9 * t))) * (np.sin(2 * np.pi * 1.3 * t) > 0.9) * 0.4
+        return x * np.minimum(1, np.minimum(t / 0.4, (d - t) / 0.4)).clip(0), 0.16
+    return None
+
+
+def mix(total, voices, effects, out):
+    """voices: [(শব্দ, কখন)], effects: [(নাম, কখন, দৈর্ঘ্য)]। কথা চলার সময় মিউজিক ও শব্দ নিচু হয়।"""
+    n = int(total * SR)
+    speech, fx = np.zeros(n), np.zeros(n)
+    duck = np.ones(n)
+    for x, at in voices:
+        x = x / (np.sqrt((x ** 2).mean()) + 1e-9) * 0.13  # সব কণ্ঠ সমান জোরে
+        add(speech, x, at)
+        a, b = max(0, int((at - 0.25) * SR)), min(n, int((at + len(x) / SR + 0.3) * SR))
+        duck[a:b] = 0.0
+    win = int(0.35 * SR)
+    c = np.cumsum(np.concatenate([np.full(win // 2, duck[0]), duck, np.full(win - win // 2, duck[-1])]))
+    duck = (c[win:] - c[:-win])[:n] / win
+    for name, at, d in effects:
+        r = sfx(name, d)
+        if r:
+            add(fx, r[0], at, r[1])
+    mus = music(total)
+    mus = np.pad(mus, (0, n - len(mus)))[:n]
+    fade = np.minimum(1, np.minimum(tt(total)[:n] / 1.0, (total - tt(total)[:n]) / 2.0)).clip(0)
+    out_buf = speech + mus * (0.11 + 0.17 * duck) * fade + fx * (0.55 + 0.45 * duck)
+    save(out, out_buf)

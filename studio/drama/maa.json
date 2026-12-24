@@ -1,0 +1,780 @@
+{
+ "title": {
+  "bn": "দরজার বেল",
+  "hi": "दरवाज़े की घंटी",
+  "en": "The Doorbell"
+ },
+ "synopsis_en": "An old mother waits by her door for the son who moved abroad; when he finally returns grey-haired, dementia keeps her waiting for the little boy she remembers.",
+ "synopsis_bn": "বিদেশে চলে যাওয়া ছেলের জন্য দরজায় অপেক্ষা করেন এক বুড়ি মা। ছেলে যখন পাকা চুলে ফেরে, মা আর তাকে চিনতে পারেন না।",
+ "cast": {
+  "maa": {
+   "name": {
+    "bn": "মা",
+    "hi": "माँ",
+    "en": "Mother"
+   },
+   "age": "old",
+   "gender": "f",
+   "color": "#8b7f9e",
+   "blouse": "#5d5170",
+   "glasses": false,
+   "seed": 1
+  },
+  "maa_young": {
+   "name": {
+    "bn": "মা",
+    "hi": "माँ",
+    "en": "Mother"
+   },
+   "age": "adult",
+   "gender": "f",
+   "color": "#b5455a",
+   "blouse": "#7d2b3c",
+   "seed": 2
+  },
+  "chhoto": {
+   "name": {
+    "bn": "সৌরভ",
+    "hi": "सौरभ",
+    "en": "Saurabh"
+   },
+   "age": "child",
+   "gender": "m",
+   "color": "#e9e4d8",
+   "cloth": "uniform",
+   "low": "#2f4568",
+   "seed": 3
+  },
+  "jubok": {
+   "name": {
+    "bn": "সৌরভ",
+    "hi": "सौरभ",
+    "en": "Saurabh"
+   },
+   "age": "young",
+   "gender": "m",
+   "color": "#35628a",
+   "cloth": "shirt",
+   "seed": 4
+  },
+  "saurabh": {
+   "name": {
+    "bn": "সৌরভ",
+    "hi": "सौरभ",
+    "en": "Saurabh"
+   },
+   "age": "adult",
+   "gender": "m",
+   "color": "#4a5568",
+   "cloth": "coat",
+   "hair": "#8f8b88",
+   "glasses": true,
+   "seed": 5
+  },
+  "bachcha1": {
+   "name": {
+    "bn": "বাচ্চা",
+    "hi": "बच्चा",
+    "en": "Kid"
+   },
+   "age": "child",
+   "gender": "m",
+   "color": "#d9822b",
+   "seed": 6
+  },
+  "bachcha2": {
+   "name": {
+    "bn": "বাচ্চা",
+    "hi": "बच्ची",
+    "en": "Kid"
+   },
+   "age": "child",
+   "gender": "f",
+   "color": "#3f8f6b",
+   "seed": 7
+  }
+ },
+ "scenes": [
+  {
+   "speaker": "narrator",
+   "line": {
+    "bn": "প্রতি সন্ধ্যায় দরজার পাশে শুয়ে থাকেন এক বুড়ি মা। কান পাতা থাকে দরজার বেলের দিকে।",
+    "hi": "हर शाम एक बूढ़ी माँ दरवाज़े के पास लेटी रहती है। कान बस घंटी पर लगे रहते हैं।",
+    "en": "Every evening, an old mother lies beside her door, listening for the bell."
+   },
+   "emotion": "sad",
+   "set": "doorway",
+   "time": "night",
+   "actors": [
+    {
+     "who": "maa",
+     "pose": "lie",
+     "face": "tired",
+     "x": 0.66
+    }
+   ],
+   "props": [
+    {
+     "what": "diya",
+     "x": 0.12,
+     "front": true
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "on": null,
+    "move": "in"
+   },
+   "sfx": [
+    "crickets"
+   ],
+   "lead": 1.2
+  },
+  {
+   "speaker": "narrator",
+   "line": {
+    "bn": "",
+    "hi": "",
+    "en": ""
+   },
+   "emotion": "sad",
+   "set": "doorway",
+   "time": "night",
+   "actors": [
+    {
+     "who": "maa",
+     "pose": "lie",
+     "face": "sad",
+     "x": 0.66,
+     "tear": true
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "close",
+    "on": "maa",
+    "move": "in"
+   },
+   "sfx": [
+    "doorbell"
+   ],
+   "lead": 0.2,
+   "pause": 0.4,
+   "min": 3.2
+  },
+  {
+   "speaker": "maa_young",
+   "line": {
+    "bn": "আসছি রে আসছি... বেলটা ভাঙবি নাকি? আঙুল সরা!",
+    "hi": "आ रही हूँ... बेल तोड़ देगा क्या? उँगली हटाओ!",
+    "en": "Coming, coming... will you break that bell? Take your finger off!"
+   },
+   "emotion": "happy",
+   "set": "doorstep",
+   "time": "memory",
+   "actors": [
+    {
+     "who": "chhoto",
+     "pose": "ring",
+     "face": "happy",
+     "x": 0.32
+    }
+   ],
+   "props": [
+    {
+     "what": "schoolbag",
+     "x": 0.14
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "on": "chhoto",
+    "move": "in"
+   },
+   "sfx": [
+    "doorbell_many"
+   ],
+   "off_screen": true,
+   "lead": 1.6,
+   "pause": 0.6
+  },
+  {
+   "speaker": "chhoto",
+   "line": {
+    "bn": "মা! আজ আমি সবার আগে দৌড়ে এসেছি!",
+    "hi": "माँ! आज मैं सबसे पहले दौड़कर आया हूँ!",
+    "en": "Ma! I ran home before everyone today!"
+   },
+   "emotion": "happy",
+   "set": "doorway",
+   "time": "memory",
+   "actors": [
+    {
+     "who": "maa_young",
+     "pose": "kneel_hug",
+     "face": "happy",
+     "x": 0.4
+    },
+    {
+     "who": "chhoto",
+     "pose": "hug",
+     "face": "happy",
+     "x": 0.63,
+     "flip": true
+    }
+   ],
+   "props": [
+    {
+     "what": "schoolbag",
+     "x": 0.2
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "on": null,
+    "move": "in",
+    "x": 0.52,
+    "y": 980
+   },
+   "sfx": [
+    "birds"
+   ],
+   "door_open": 1.0
+  },
+  {
+   "speaker": "narrator",
+   "line": {
+    "bn": "সেই ছোট্ট ছেলে একদিন বড় হল। স্যুটকেস গুছিয়ে পাড়ি দিল অনেক দূরের দেশে।",
+    "hi": "वो नन्हा बेटा एक दिन बड़ा हो गया। सूटकेस बाँधा और चला गया बहुत दूर, परदेस।",
+    "en": "The little boy grew up. One day he packed his suitcase for a faraway land."
+   },
+   "emotion": "sad",
+   "set": "doorway",
+   "time": "evening",
+   "actors": [
+    {
+     "who": "maa",
+     "pose": "stand",
+     "face": "sad",
+     "x": 0.3
+    },
+    {
+     "who": "jubok",
+     "pose": "pull_bag",
+     "face": "sad",
+     "x": 0.58,
+     "move": 0.14
+    }
+   ],
+   "props": [
+    {
+     "what": "suitcase",
+     "x": 0.74,
+     "front": true
+    }
+   ],
+   "camera": {
+    "shot": "wide",
+    "on": null,
+    "move": "out"
+   },
+   "sfx": [
+    "footsteps"
+   ],
+   "door_open": 1.0
+  },
+  {
+   "speaker": "narrator",
+   "line": {
+    "bn": "",
+    "hi": "",
+    "en": ""
+   },
+   "emotion": "sad",
+   "set": "airport",
+   "time": "snow",
+   "actors": [
+    {
+     "who": "jubok",
+     "pose": "walk",
+     "face": "calm",
+     "x": 0.25,
+     "move": 0.45
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "medium",
+    "on": "jubok",
+    "move": "right"
+   },
+   "sfx": [
+    "plane",
+    "wind"
+   ],
+   "min": 3.8
+  },
+  {
+   "speaker": "jubok",
+   "line": {
+    "bn": "মা, পৌঁছে গেছি... মিটিং শুরু হচ্ছে। কাল কথা বলব।",
+    "hi": "माँ, पहुँच गया... मीटिंग शुरू हो रही है, कल बात करते हैं।",
+    "en": "Ma, I've reached... a meeting is starting. We'll talk tomorrow."
+   },
+   "emotion": "calm",
+   "set": "city_abroad",
+   "time": "snow",
+   "actors": [
+    {
+     "who": "jubok",
+     "pose": "phone",
+     "face": "worried",
+     "x": 0.5,
+     "prop": "phone"
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "medium",
+    "on": "jubok",
+    "move": "in"
+   },
+   "sfx": [
+    "wind"
+   ],
+   "lead": 1.0
+  },
+  {
+   "speaker": "maa",
+   "line": {
+    "bn": "হ্যালো... বাবা? খেয়েছিস তো? হ্যালো...",
+    "hi": "हैलो... बेटा? खाना खाया ना? हैलो...",
+    "en": "Hello... son? Have you eaten? Hello..."
+   },
+   "emotion": "sad",
+   "set": "home",
+   "time": "night",
+   "actors": [
+    {
+     "who": "maa",
+     "pose": "phone",
+     "face": "sad",
+     "x": 0.5,
+     "prop": "phone"
+    }
+   ],
+   "props": [
+    {
+     "what": "diya",
+     "x": 0.15
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "on": "maa",
+    "move": "in"
+   },
+   "sfx": [
+    "crickets"
+   ],
+   "lead": 1.0,
+   "pause": 1.8
+  },
+  {
+   "speaker": "narrator",
+   "line": {
+    "bn": "তারপর পাড়ার দুষ্টু বাচ্চারা বেল বাজিয়ে পালায়।",
+    "hi": "फिर मोहल्ले के शरारती बच्चे घंटी बजाकर भाग जाते हैं।",
+    "en": "Then the neighbourhood children ring her bell and run away."
+   },
+   "emotion": "calm",
+   "set": "doorstep",
+   "time": "day",
+   "actors": [
+    {
+     "who": "bachcha1",
+     "pose": "ring",
+     "face": "happy",
+     "x": 0.32
+    },
+    {
+     "who": "bachcha2",
+     "pose": "run",
+     "face": "happy",
+     "x": 0.34,
+     "move": -0.3,
+     "flip": true
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "wide",
+    "on": null,
+    "move": "in"
+   },
+   "sfx": [
+    "doorbell_many",
+    "running"
+   ]
+  },
+  {
+   "speaker": "maa",
+   "line": {
+    "bn": "সৌরভ? আসছি বাবা, আসছি...",
+    "hi": "सौरभ? आ रही हूँ बेटा, आ रही हूँ...",
+    "en": "Saurabh? I'm coming, my son, I'm coming..."
+   },
+   "emotion": "surprised",
+   "set": "doorway",
+   "time": "evening",
+   "actors": [
+    {
+     "who": "maa",
+     "pose": "run",
+     "face": "surprised",
+     "x": 0.22,
+     "move": 0.45
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "wide",
+    "on": null,
+    "move": "in"
+   },
+   "sfx": [
+    "doorbell",
+    "running",
+    "thud"
+   ],
+   "lead": 1.0
+  },
+  {
+   "speaker": "narrator",
+   "line": {
+    "bn": "দরজা খুলে দেখে, কেউ নেই। কপালে কালশিটে পড়েছে, সে টেরও পায়নি।",
+    "hi": "दरवाज़ा खोला तो कोई नहीं था। माथे पर चोट लग गई, उसे पता भी न चला।",
+    "en": "She opens the door to nobody. She hasn't even noticed the bruise on her forehead."
+   },
+   "emotion": "sad",
+   "set": "doorway",
+   "time": "evening",
+   "actors": [
+    {
+     "who": "maa",
+     "pose": "stand",
+     "face": "sad",
+     "x": 0.56,
+     "bruise": true
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "close",
+    "on": "maa",
+    "move": "in"
+   },
+   "sfx": [
+    "wind"
+   ],
+   "door_open": 1.0
+  },
+  {
+   "speaker": "maa",
+   "line": {
+    "bn": "এই জুতো পরে তুই প্রথম স্কুলে গিয়েছিলি...",
+    "hi": "ये जूते पहनकर तू पहली बार स्कूल गया था...",
+    "en": "You wore these shoes on your very first day of school..."
+   },
+   "emotion": "cry",
+   "set": "home",
+   "time": "night",
+   "actors": [
+    {
+     "who": "maa",
+     "pose": "hold",
+     "face": "cry",
+     "x": 0.5,
+     "prop": "shoes",
+     "bruise": true
+    }
+   ],
+   "props": [
+    {
+     "what": "diya",
+     "x": 0.16
+    }
+   ],
+   "camera": {
+    "shot": "close",
+    "on": "maa",
+    "move": "in"
+   },
+   "sfx": [
+    "sob"
+   ],
+   "lead": 1.4,
+   "pause": 1.6
+  },
+  {
+   "speaker": "narrator",
+   "line": {
+    "bn": "একদিন খবর এল, ছেলে ফিরছে।",
+    "hi": "फिर एक दिन ख़बर आई, बेटा लौट रहा है।",
+    "en": "Then one day the news came: her son was coming home."
+   },
+   "emotion": "happy",
+   "set": "home",
+   "time": "day",
+   "actors": [
+    {
+     "who": "maa",
+     "pose": "hold",
+     "face": "happy",
+     "x": 0.5
+    }
+   ],
+   "props": [
+    {
+     "what": "letter",
+     "x": 0.8
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "on": "maa",
+    "move": "in"
+   },
+   "sfx": [
+    "birds"
+   ]
+  },
+  {
+   "speaker": "narrator",
+   "line": {
+    "bn": "বহু বছর পর আবার সেই বেল বাজল।",
+    "hi": "बरसों बाद वही घंटी फिर बजी।",
+    "en": "After so many years, that bell rang again."
+   },
+   "emotion": "happy",
+   "set": "doorstep",
+   "time": "evening",
+   "actors": [
+    {
+     "who": "saurabh",
+     "pose": "ring",
+     "face": "happy",
+     "x": 0.22
+    }
+   ],
+   "props": [
+    {
+     "what": "suitcase",
+     "x": 0.06
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "on": null,
+    "move": "in",
+    "x": 0.36,
+    "y": 800
+   },
+   "sfx": [
+    "doorbell"
+   ],
+   "lead": 1.4
+  },
+  {
+   "speaker": "maa",
+   "line": {
+    "bn": "কে আপনি? আমার ছেলে তো এইটুকু... ছোট্ট...",
+    "hi": "कौन हो आप? मेरा बेटा तो बहुत छोटा है...",
+    "en": "Who are you? My son is so small..."
+   },
+   "emotion": "confused",
+   "set": "doorway",
+   "time": "evening",
+   "actors": [
+    {
+     "who": "maa",
+     "pose": "stand",
+     "face": "confused",
+     "x": 0.36
+    },
+    {
+     "who": "saurabh",
+     "pose": "stand",
+     "face": "happy",
+     "x": 0.67,
+     "flip": true
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "medium",
+    "on": null,
+    "move": "in",
+    "x": 0.51,
+    "y": 850
+   },
+   "sfx": [],
+   "door_open": 1.0,
+   "lead": 1.6,
+   "pause": 1.8
+  },
+  {
+   "speaker": "saurabh",
+   "line": {
+    "bn": "মা... আমি সৌরভ। তোমার ছেলে।",
+    "hi": "सौरभ... तुम्हारा बेटा, माँ।",
+    "en": "It's Saurabh, Ma... your son."
+   },
+   "emotion": "cry",
+   "set": "doorway",
+   "time": "evening",
+   "actors": [
+    {
+     "who": "saurabh",
+     "pose": "stand",
+     "face": "cry",
+     "x": 0.6,
+     "flip": true
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "close",
+    "on": "saurabh",
+    "move": "in"
+   },
+   "sfx": [
+    "sob"
+   ],
+   "door_open": 1.0,
+   "lead": 1.4,
+   "pause": 1.6
+  },
+  {
+   "speaker": "narrator",
+   "line": {
+    "bn": "",
+    "hi": "",
+    "en": ""
+   },
+   "emotion": "cry",
+   "set": "home",
+   "time": "evening",
+   "actors": [
+    {
+     "who": "maa",
+     "pose": "sit_chair",
+     "face": "worried",
+     "x": 0.38
+    },
+    {
+     "who": "saurabh",
+     "pose": "bow",
+     "face": "cry",
+     "x": 0.58
+    }
+   ],
+   "props": [
+    {
+     "what": "chair",
+     "x": 0.38
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "on": null,
+    "move": "in",
+    "x": 0.48,
+    "y": 1050
+   },
+   "sfx": [
+    "sob"
+   ],
+   "min": 4.5
+  },
+  {
+   "speaker": "maa",
+   "line": {
+    "bn": "কাঁদছ কেন বাবা? কাঁদে না...",
+    "hi": "रोते क्यों हो बेटा? रोते नहीं...",
+    "en": "Why are you crying, dear? Don't cry..."
+   },
+   "emotion": "sad",
+   "set": "home",
+   "time": "evening",
+   "actors": [
+    {
+     "who": "saurabh",
+     "pose": "sit_floor",
+     "face": "cry",
+     "x": 0.64,
+     "flip": true
+    },
+    {
+     "who": "maa",
+     "pose": "wipe",
+     "face": "sad",
+     "x": 0.36
+    }
+   ],
+   "props": [],
+   "camera": {
+    "shot": "medium",
+    "on": null,
+    "move": "in",
+    "x": 0.5,
+    "y": 950
+   },
+   "sfx": [],
+   "lead": 1.0,
+   "pause": 1.8
+  },
+  {
+   "speaker": "narrator",
+   "line": {
+    "bn": "ছেলে ফিরেছে। কিন্তু মা আজও অপেক্ষা করে... তার ছোট্ট সৌরভের জন্য।",
+    "hi": "बेटा लौट आया। पर माँ आज भी इंतज़ार करती है... अपने नन्हे सौरभ का।",
+    "en": "Her son is home. Yet she still waits... for her little Saurabh."
+   },
+   "emotion": "sad",
+   "set": "home",
+   "time": "night",
+   "actors": [
+    {
+     "who": "maa",
+     "pose": "sit_chair",
+     "face": "sad",
+     "x": 0.5,
+     "prop": "photo",
+     "photo_of": "chhoto",
+     "tear": true
+    }
+   ],
+   "props": [
+    {
+     "what": "chair",
+     "x": 0.5
+    },
+    {
+     "what": "diya",
+     "x": 0.14
+    }
+   ],
+   "camera": {
+    "shot": "medium",
+    "on": "maa",
+    "move": "out"
+   },
+   "sfx": [
+    "crickets"
+   ],
+   "lead": 1.0,
+   "pause": 3.0
+  }
+ ]
+}

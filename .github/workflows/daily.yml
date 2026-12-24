@@ -5,7 +5,7 @@ on:
     - cron: "30 3 * * *"   # ব্যাকআপ ৯:০০ IST (আজকের গল্প থাকলে শুধু বাকি কাজ করে)
   workflow_dispatch:
     inputs:
-      mode: {description: "new / retry / daily / site", default: "new"}
+      mode: {description: "new / retry / daily / site / sample", default: "new"}
       story_id: {description: "retry-র গল্প ID", default: ""}
   push:
     branches: [main]
