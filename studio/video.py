@@ -15,6 +15,17 @@ from .drama import film
 FONTS = {"bn": ["NotoSansBengali-Bold.ttf", "NotoSansBengali-Regular.ttf", "FreeSerif.ttf"], "hi": ["NotoSansDevanagari-Bold.ttf", "FreeSerifBold.ttf"],
          "en": ["NotoSans-Bold.ttf", "DejaVuSans-Bold.ttf", "FreeSansBold.ttf"]}
 XFADE = 0.5
+LOGO = Path(__file__).parent / "drama" / "logo.png"
+LOGO_OPACITY = 0.13  # হালকা, যাতে ছবি ঢাকা না পড়ে
+
+
+def watermark(W, H):
+    """মাঝখানে বড়, আবছা লোগো — প্রতিটি ফ্রেমে"""
+    side = int(min(W, H) * 0.75)
+    logo = Image.open(LOGO).convert("RGBA")
+    logo.thumbnail((side, side), Image.LANCZOS)
+    logo.putalpha(logo.getchannel("A").point(lambda a: int(a * LOGO_OPACITY)))
+    return logo, ((W - logo.width) // 2, (H - logo.height) // 2)
 
 
 def font(lang, size):
@@ -115,6 +126,7 @@ def make(script, lang, fmt, target, work, out_path, tts=voice.voices, pool=None,
                             "-c:v", "libx264", "-preset", "medium", "-crf", "24", "-pix_fmt", "yuv420p",
                             "-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "44100",
                             "-movflags", "+faststart", "-shortest", str(out_path)], stdin=subprocess.PIPE)
+    mark, spot = watermark(W, H)
     prev = None
     step = 2 / config.FPS
     for i, sc in enumerate(scenes):
@@ -138,13 +150,15 @@ def make(script, lang, fmt, target, work, out_path, tts=voice.voices, pool=None,
                 img = Image.blend(prev, img, t / XFADE)
             if i == 0 and t < 1.0:
                 img = Image.blend(Image.new("RGB", (W, H)), img, t)
-            if parts and speech[0] <= t < speech[1] + 0.4:
+            fade = min(1.0, (t - (d - 1.8)) / 1.6) if i == len(scenes) - 1 and t > d - 1.8 else 0.0
+            if fade:  # শেষে ছবি কালো হয়, লোগো থেকে যায়
+                img = Image.blend(img, Image.new("RGB", (W, H)), fade)
+            img.paste(mark, spot, mark)
+            if parts and speech[0] <= t < speech[1] + 0.4 and fade < 0.5:
                 rows = wrap(ImageDraw.Draw(img), parts[next((j for j, b in enumerate(bounds) if t < b), len(parts) - 1)], f, W * 0.86)
                 film.text(img, rows, f, 0.80 if H > W else 0.87)
             if i == 0 and t < 3.5:
                 film.text(img, wrap(ImageDraw.Draw(img), script["title"][lang], tf, W * 0.86), tf, 0.13, "#ffe3a8")
-            if i == len(scenes) - 1 and t > d - 1.8:
-                img = Image.blend(img, Image.new("RGB", (W, H)), min(1.0, (t - (d - 1.8)) / 1.6))
             enc.stdin.write(img.tobytes())
         prev = last
     enc.stdin.close()
