@@ -15,17 +15,14 @@ from .drama import film
 FONTS = {"bn": ["NotoSansBengali-Bold.ttf", "NotoSansBengali-Regular.ttf", "FreeSerif.ttf"], "hi": ["NotoSansDevanagari-Bold.ttf", "FreeSerifBold.ttf"],
          "en": ["NotoSans-Bold.ttf", "DejaVuSans-Bold.ttf", "FreeSansBold.ttf"]}
 XFADE = 0.5
-LOGO = Path(__file__).parent / "drama" / "logo.png"
-LOGO_OPACITY = 0.13  # হালকা, যাতে ছবি ঢাকা না পড়ে
-
-
-def watermark(W, H):
-    """মাঝখানে বড়, আবছা লোগো — প্রতিটি ফ্রেমে"""
-    side = int(min(W, H) * 0.75)
-    logo = Image.open(LOGO).convert("RGBA")
+def watermark(lang, W, H):
+    """ভাষা অনুযায়ী লোগো — উপরে ডান কোণের দিকে, ছোট আর পরিষ্কার, প্রতিটি ফ্রেমে"""
+    side = int(min(W, H) * 0.22)
+    logo = Image.open(Path(__file__).parent / "drama" / f"logo_{lang}.png").convert("RGBA")
     logo.thumbnail((side, side), Image.LANCZOS)
-    logo.putalpha(logo.getchannel("A").point(lambda a: int(a * LOGO_OPACITY)))
-    return logo, ((W - logo.width) // 2, (H - logo.height) // 2)
+    logo.putalpha(logo.getchannel("A").point(lambda a: int(a * 0.95)))
+    gap = int(min(W, H) * 0.035)
+    return logo, (W - logo.width - gap, gap * 2 if H > W else gap)
 
 
 def font(lang, size):
@@ -126,7 +123,7 @@ def make(script, lang, fmt, target, work, out_path, tts=voice.voices, pool=None,
                             "-c:v", "libx264", "-preset", "medium", "-crf", "24", "-pix_fmt", "yuv420p",
                             "-c:a", "aac", "-b:a", "160k", "-af", "loudnorm=I=-15:TP=-1.5", "-ar", "44100",
                             "-movflags", "+faststart", "-shortest", str(out_path)], stdin=subprocess.PIPE)
-    mark, spot = watermark(W, H)
+    mark, spot = watermark(lang, W, H)
     prev = None
     step = 2 / config.FPS
     for i, sc in enumerate(scenes):
@@ -158,7 +155,7 @@ def make(script, lang, fmt, target, work, out_path, tts=voice.voices, pool=None,
                 rows = wrap(ImageDraw.Draw(img), parts[next((j for j, b in enumerate(bounds) if t < b), len(parts) - 1)], f, W * 0.86)
                 film.text(img, rows, f, 0.80 if H > W else 0.87)
             if i == 0 and t < 3.5:
-                film.text(img, wrap(ImageDraw.Draw(img), script["title"][lang], tf, W * 0.86), tf, 0.13, "#ffe3a8")
+                film.text(img, wrap(ImageDraw.Draw(img), script["title"][lang], tf, W * (0.86 if H > W else 0.68)), tf, 0.22 if H > W else 0.13, "#ffe3a8")
             enc.stdin.write(img.tobytes())
         prev = last
     enc.stdin.close()
