@@ -69,6 +69,24 @@ def timeline(scenes, spoken, lo=62.0, hi=90.0):
     return [math.ceil(d * config.FPS) / config.FPS for d in base], lead
 
 
+def fit(scenes, clips, hi, work):
+    """কথা বেশি লম্বা হলে বিরতি কমায় আর কথা সামান্য দ্রুত করে (সর্বোচ্চ ১.১৮ গুণ)"""
+    spoken = {i: len(x) / audio.SR for i, x in clips.items()}
+    need = sum(max(float(s.get("min", 3.0)), float(s.get("lead", 0.6)) + spoken.get(i, 0) + 0.3) for i, s in enumerate(scenes))
+    if need <= hi or not clips:
+        return scenes, clips
+    scenes = [dict(s, lead=min(float(s.get("lead", 0.6)), 0.5), min=min(float(s.get("min", 3.0)), 3.0)) for s in scenes]
+    total = sum(spoken.values())
+    speed = min(1.18, total / max(1.0, total - (need - hi)))
+    out = {}
+    for i, x in clips.items():
+        src, dst = work / "fit_in.wav", work / "fit_out.wav"
+        audio.save(src, x * 0.8)
+        audio.run("-i", src, "-af", f"atempo={speed:.3f}", dst)
+        out[i] = audio.load(dst)
+    return scenes, out
+
+
 def make(script, lang, fmt, target, work, out_path, tts=voice.voices, pool=None, scale=1.0):
     W, H = (int(v * scale) // 2 * 2 for v in config.SIZES[fmt])
     work = Path(work)
@@ -76,8 +94,10 @@ def make(script, lang, fmt, target, work, out_path, tts=voice.voices, pool=None,
     work.mkdir(parents=True)
     scenes, cast = script["scenes"], script["cast"]
     clips, used = tts(script, lang, work)
+    hi = max(target * 1.5, target + 6)
+    scenes, clips = fit(scenes, clips, hi, work)
     spoken = {i: len(x) / audio.SR for i, x in clips.items()}
-    durs, lead = timeline(scenes, spoken, lo=target + 2, hi=target * 1.5)
+    durs, lead = timeline(scenes, spoken, lo=target + 2, hi=hi)
     starts = [sum(durs[:i]) for i in range(len(durs))]
     total = sum(durs)
     voices = [(clips[i], starts[i] + lead[i]) for i in clips]

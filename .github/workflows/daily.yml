@@ -1,8 +1,10 @@
 name: "🎬 মমতার জাল"
 on:
   schedule:
-    - cron: "30 1 * * *"   # সকাল ৭:০০ IST
-    - cron: "30 3 * * *"   # ব্যাকআপ ৯:০০ IST (আজকের গল্প থাকলে শুধু বাকি কাজ করে)
+    # GitHub-এর ঘড়ি কয়েক ঘণ্টা দেরি করে, তাই রাত থেকেই শুরু — যাতে সকাল ৭টার মধ্যে তৈরি থাকে
+    - cron: "47 18 * * *"  # রাত ১২:১৭ IST
+    - cron: "17 21 * * *"  # ব্যাকআপ ২:৪৭ IST
+    - cron: "37 23 * * *"  # ব্যাকআপ ৫:০৭ IST (আজকের গল্প থাকলে শুধু বাকি কাজ করে)
   workflow_dispatch:
     inputs:
       mode: {description: "new / retry / daily / site / sample", default: "new"}
