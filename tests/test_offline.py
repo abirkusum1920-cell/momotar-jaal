@@ -45,6 +45,8 @@ def main():
     assert story.is_duplicate(script, story.all_stories()) == "MJ-TEST-01"
 
     def fake_ai(prompt, **kw):
+        if "Instagram Reel caption" in prompt:
+            return json.dumps({"bn": "ক", "hi": "ख", "en": "c"}), "test"
         if "strict story critic" in prompt:
             return json.dumps(dict({c: 8 for c in story.CRITERIA}, reason_bn="ভালো")), "test"
         new = json.loads(json.dumps(full))
@@ -63,6 +65,10 @@ def main():
     gemini.generate = fake_ai
     made, sid, rating = story.create({"duration": 60, "genre": "mixed"})
     assert rating["overall"] == 8.0 and sid != "MJ-TEST-01" and made["scenes"]
+    pipeline.captions()
+    assert story.all_stories()[0]["insta"]["en"] == "c"
+    long = "গ" * 5000
+    assert long in story.prompt({"duration": 60, "idea": long}, [])
     print("PASS", st["videos"]["bn-landscape"])
 
 

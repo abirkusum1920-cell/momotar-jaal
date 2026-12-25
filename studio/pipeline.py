@@ -79,7 +79,25 @@ def rate(st):
         log_error(st, "rating", e)
 
 
+def captions(limit=6):
+    """যে গল্পে ইনস্টাগ্রামের লেখা নেই, তাতে যোগ করে (নতুন থেকে পুরোনো)"""
+    for st in [s for s in story.all_stories() if not s.get("insta")][::-1][:limit]:
+        try:
+            st["insta"] = story.instagram(st["script"])
+        except Exception as e:  # লেখা না হলেও ভিডিও আটকাবে না
+            print(f"  [ইনস্টাগ্রাম] {st['id']}: {e}")
+            continue
+        story.save(st)
+
+
 def main(argv):
+    try:
+        return run(argv)
+    finally:
+        captions()
+
+
+def run(argv):
     mode = argv[0] if argv else "daily"
     over = {"duration": int(os.environ.get("DURATION") or 0), "genre": os.environ.get("GENRE"),
             "formats": [x for x in (os.environ.get("FORMATS") or "").split(",") if x]}

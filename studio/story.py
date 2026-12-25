@@ -11,6 +11,7 @@ from .drama import art, sets
 IST = ZoneInfo("Asia/Kolkata")
 CRITERIA = ["originality", "emotion", "story", "characters", "cinematic", "engagement"]
 SFX = ["doorbell", "doorbell_many", "phone", "footsteps", "running", "thud", "sob", "wind", "rain", "plane", "train", "crickets", "birds"]
+IDEA_MAX = 8000  # মালিক পুরো গল্পও লিখে দিতে পারেন
 MIN_RATING = 7.0  # এর নিচের গল্প বাতিল করে আবার লেখা হয়
 SAMPLE = config.ROOT / "studio" / "drama" / "maa.json"
 # নিজে থেকে লেখা গল্পে সম্পর্ক ঘুরে ঘুরে আসে — সব মা-ছেলে নয়
@@ -74,11 +75,14 @@ def prompt(st, existing):
     shape = {"title": example["title"], "synopsis_en": "2-3 sentences", "synopsis_bn": "২-৩ বাক্য",
              "cast": {k: example["cast"][k] for k in ("maa", "chhoto")},
              "scenes": [example["scenes"][i] for i in (0, 2, 7, 15)]}
-    idea = str(st.get("idea") or "").strip()[:600]
-    topic = (f"The studio owner gave this story idea (it may be in Bengali). Build the whole story on it, keeping the people and relationship it names:\n{idea}"
+    idea = str(st.get("idea") or "").strip()[:IDEA_MAX]
+    topic = (f"The studio owner gave this story idea or complete story (it may be in Bengali). Build the film on it, keeping the people and relationship it names. "
+             f"If it is a complete story, follow its events, their order and its important dialogue faithfully; condense to fit the length, never swap it for a different story:\n{idea}"
              if idea else f"This story is about {st['relation']}. Do not turn it into a mother-son story unless that is the relationship just named.")
     return f"""You write heart-breaking short films about people who love each other, in the style of popular Indian emotional 2D animation reels:
-quiet longing, sacrifice, distance, memory, a single object that carries the love, and a final image that makes the viewer cry.
+quiet longing, sacrifice, distance, memory, a single object that carries the love.
+Every film must be deeply moving and full of pathos (করুণ রস), and must ALWAYS end sweetly: love is returned, someone comes back or is understood, hope is restored,
+so the viewer cries and then smiles. Never end in death, loss, rejection or loneliness.
 Write ONE completely new story.
 {topic}
 The example at the end only shows the JSON shape: do NOT reuse its people or its doorbell / abroad / dementia plot. Never repeat these:
@@ -86,7 +90,7 @@ The example at the end only shows the JSON shape: do NOT reuse its people or its
 Invent a different situation every time (poverty, sacrifice, hospital, train station, letters, old age, a promise, misunderstanding...).
 Respect both characters; no suicide, no gore, no abuse.
 
-Story arc: a striking opening image, a warm flashback, growing distance, loneliness and false hope, a climax, a silent final shot.
+Story arc: a striking opening image, a warm flashback, growing hardship, loneliness and false hope, a painful climax, a heart-warming turn, a silent sweet final shot.
 Length about {dur} seconds: exactly about {scenes} shots, about {words} spoken words per language in total. A few shots are silent (all three lines "").
 Lines: short, spoken, natural, with pauses "...". Write bn = {config.LANGS['bn']}; hi = {config.LANGS['hi']}; en = {config.LANGS['en']}.
 
@@ -190,6 +194,20 @@ def rate(script):
             "reason_bn": str(out.get("reason_bn", "")), "by": "AI-এর নিজের মূল্যায়ন (দর্শকের রেটিং নয়)"}
 
 
+def instagram(script):
+    """ইনস্টাগ্রামে দেওয়ার লেখা, তিন ভাষায় (পোস্ট করা হয় না — শুধু লেখা)"""
+    p = ("Write an Instagram Reel caption for this short emotional animated film, once in Bengali (West Bengal), once in Hindi, once in English. "
+         "Each: a hooking first line, 2-3 short emotional lines that do not reveal the ending, a question inviting comments, then 6-10 relevant hashtags on the last line. "
+         "Do not call it a true story.\n"
+         f"Title: {json.dumps(script['title'], ensure_ascii=False)}\nSynopsis: {script['synopsis_en']}\n"
+         'Return only JSON: {"bn": "...", "hi": "...", "en": "..."}')
+    out = gemini.parse_json(gemini.generate(p, json_mode=True, temperature=0.8)[0])
+    cap = {l: str(out.get(l) or "").strip() for l in config.LANGS}
+    if not all(cap.values()):
+        raise ValueError("তিন ভাষার ক্যাপশন পাওয়া গেল না")
+    return cap
+
+
 def create(st):
     """সেরা গল্প বেছে নেয়: MIN_RATING না পেলে আবার লেখে (সর্বোচ্চ ৩ বার)। ফেরত: (গল্প, ID, রেটিং)"""
     existing = all_stories()
@@ -202,7 +220,7 @@ def create(st):
         try:
             script = gemini.parse_json(gemini.generate(prompt(st, existing), json_mode=True, temperature=1.0)[0])
             validate(script)
-            dup = is_duplicate(script, existing)
+            dup = None if st["relation"] == "owner idea" else is_duplicate(script, existing)
             if dup:
                 raise ValueError(f"{dup}-এর সঙ্গে মিল — নতুন করে লিখতে হবে")
         except (ValueError, KeyError, TypeError, AttributeError, RuntimeError) as e:

@@ -39,7 +39,8 @@ function scard(s,vs){const r=s.rating;return `<div class="card"><b>${esc(s.scrip
 <details><summary>বিস্তারিত ও ভিডিও</summary><p>${esc(s.script.synopsis_bn||s.script.synopsis_en)}</p>
 ${r?`<p><b>${esc(r.by)}</b><br>${Object.entries(r.scores).map(([k,v])=>`${({originality:'মৌলিকতা',emotion:'আবেগ',story:'গল্পের মান',characters:'চরিত্র',cinematic:'সিনেমা-গুণ',engagement:'দর্শক টানা'})[k]}: ${v}`).join(' · ')}<br>${esc(r.reason_bn)}</p>`:'<p class="mute">রেটিং বাকি</p>'}
 ${['bn','hi','en'].map(l=>`<details><summary>${LANG[l]} গল্প</summary><p>${s.script.scenes.map(x=>esc(x.line[l])).join('<br>')}</p></details>`).join('')}
-${vs.map(vcard).join('')}</details></div>`}
+${vs.map(vcard).join('')}${icard(s).replace('<summary>','<summary>ইনস্টাগ্রামের লেখা: ')}</details></div>`}
+function icard(s){return `<details><summary>${esc(s.script.title.bn)} <span class="mute">· ${esc(s.date)}</span></summary>${s.insta?['bn','hi','en'].map(l=>`<label>${LANG[l]}<textarea rows="8" readonly>${esc(s.insta[l])}</textarea></label><button class="copy">${LANG[l]} লেখা কপি করুন</button>`).join(''):'<p class="mute">লেখা এখনও তৈরি হয়নি (বাকি)।</p>'}</details>`}
 function home(){const v=videos(),n=x=>v.filter(y=>y.status===x).length,r=D.stories.filter(s=>s.rating);
 const t=new Date().toLocaleDateString('en-CA',{timeZone:'Asia/Kolkata'}),td=D.stories.filter(s=>s.date===t),tv=v.filter(x=>x.story.date===t);
 return `<div class="grid">${[['গল্প',D.stories.length],['মোট ভিডিও',v.length],['তৈরি',n('done')],['চলছে',n('processing')],['ব্যর্থ',n('failed')],['গড় AI রেটিং',r.length?(r.reduce((a,s)=>a+s.rating.overall,0)/r.length).toFixed(1):'—']].map(([a,b])=>`<div class="box"><b>${b}</b><small>${a}</small></div>`).join('')}</div>
@@ -60,10 +61,13 @@ const s=D.settings,d=[30,60,90,120,300];return `<div class="card">
 <label>ভিডিও ফরম্যাট<select id="fm">${opts({vertical:FMT.vertical,landscape:FMT.landscape,both:'দুটোই'},s.formats.length>1?'both':s.formats[0])}</select></label>
 <label>দৈর্ঘ্য<select id="dur">${opts({30:'৩০ সেকেন্ড',60:'৬০ সেকেন্ড',90:'৯০ সেকেন্ড',120:'২ মিনিট',300:'৫ মিনিট',0:'নিজের মতো'},d.includes(s.duration)?s.duration:0)}</select></label>
 <label>নিজের মতো (২০–৬০০ সেকেন্ড)<input type="number" id="cus" min="20" max="600" value="${+s.duration}"></label>
-<label>আপনার গল্পের ভাবনা (ইচ্ছে হলে)<textarea id="idea" rows="3" maxlength="600" placeholder="যেমন: রিকশাচালক বাবা আর তার মেয়ের পরীক্ষার ফি">${esc(s.idea||'')}</textarea></label>
+<label>আপনার গল্পের ভাবনা বা পুরো গল্প (ইচ্ছে হলে)<textarea id="idea" rows="10" maxlength="8000" placeholder="ছোট ভাবনা বা পুরো গল্প এখানে লিখুন">${esc(F.draft??s.idea??'')}</textarea></label>
+<small id="count"></small><br>
 <small>শুধু পরের একটা গল্পে লাগবে। ফাঁকা রাখলে AI নিজে ভেবে লিখবে।</small><br><br>
 <button class="main" id="save">সংরক্ষণ</button></div>
-<div class="card"><button class="main" id="new">এখনই নতুন গল্প বানান</button> <button id="retry">ব্যর্থ কাজ আবার করুন</button> <button id="out">লগআউট</button><p id="msg"></p></div><div id="run" class="card mute">অবস্থা দেখা হচ্ছে…</div>`}
+<div class="card"><button class="main" id="new">এখনই নতুন গল্প বানান</button> <button id="retry">ব্যর্থ কাজ আবার করুন</button> <button id="out">লগআউট</button><p id="msg"></p></div><div id="run" class="card mute">অবস্থা দেখা হচ্ছে…</div>
+<div class="card"><b>ইনস্টাগ্রামে দেওয়ার লেখা</b><br><small>কপি করে নিজে পোস্ট করবেন। এখান থেকে কিছু পোস্ট হয় না।</small>
+${D.stories.map(icard).join('')||'<p class="mute">এখনও কোনও গল্প নেই।</p>'}</div>`}
 const say=t=>{const m=$('#msg');if(m)m.textContent=t};
 async function runs(){const el=$('#run');if(!el)return;try{const r=await gh('/actions/workflows/daily.yml/runs?per_page=5');
 el.innerHTML='<b>সাম্প্রতিক কাজ</b><br>'+(r.workflow_runs.map(x=>`${new Date(x.run_started_at).toLocaleString('bn-IN')} — ${x.status!=='completed'?'⏳ চলছে':x.conclusion==='success'?'✅ সফল':'❌ ব্যর্থ'} <a href="${esc(x.html_url)}">লগ</a>`).join('<br>')||'এখনও কিছু চলেনি')}catch(e){el.textContent='অবস্থা আনা গেল না: '+e.message}}
@@ -71,11 +75,12 @@ const dispatch=async mode=>{try{await gh('/actions/workflows/daily.yml/dispatche
 const b64=t=>btoa(String.fromCharCode(...new TextEncoder().encode(t))), unb64=t=>new TextDecoder().decode(Uint8Array.from(atob(t.replace(/\n/g,'')),c=>c.charCodeAt(0)));
 async function save(){const fm=$('#fm').value,dur=+$('#dur').value||+$('#cus').value;if(!(dur>=20&&dur<=600))return say('দৈর্ঘ্য ২০ থেকে ৬০০ সেকেন্ডের মধ্যে দিন');
 const s={automation:$('#auto').checked,formats:fm==='both'?['vertical','landscape']:[fm],duration:dur,idea:$('#idea').value.trim()};
-try{const old=await gh('/contents/state/settings.json?ref=main');await gh('/contents/state/settings.json',{method:'PUT',body:JSON.stringify({message:'সেটিংস বদল',sha:old.sha,content:b64(JSON.stringify(s)),branch:'main'})});D.settings=s;say('সংরক্ষিত হয়েছে ✓');return true}catch(e){say('সংরক্ষণ হলো না: '+e.message)}}
+try{const old=await gh('/contents/state/settings.json?ref=main');await gh('/contents/state/settings.json',{method:'PUT',body:JSON.stringify({message:'সেটিংস বদল',sha:old.sha,content:b64(JSON.stringify(s)),branch:'main'})});D.settings=s;delete F.draft;say('সংরক্ষিত হয়েছে ✓');return true}catch(e){say('সংরক্ষণ হলো না: '+e.message)}}
 async function login(){KEY=$('#key').value.trim();try{const r=await gh('');if(!r.permissions?.push)throw new Error('এই টোকেনে লেখার অনুমতি নেই');try{localStorage.setItem('mj-key',KEY)}catch(e){}await live();render()}catch(e){KEY='';say('লগইন হলো না: '+e.message)}}
 async function live(){try{const f=await gh('/contents/state/settings.json?ref=main');D.settings=JSON.parse(unb64(f.content))}catch(e){}}
 function render(){$('#main').innerHTML=({home,lib,ctl})[tab]();if(tab==='lib'){list();document.querySelectorAll('.filters>*').forEach(e=>e.oninput=()=>{F[e.id]=e.value;list()})}runs();
-const on=(id,f)=>{const e=$('#'+id);if(e)e.onclick=f};on('login',login);const du=$('#dur'),cu=$('#cus');if(du){cu.oninput=()=>du.value=[30,60,90,120,300].includes(+cu.value)?cu.value:'0';du.onchange=()=>{if(+du.value)cu.value=du.value}}on('save',save);on('new',async()=>{if(await save())dispatch('new')});on('retry',()=>dispatch('retry'));on('out',()=>{KEY='';try{localStorage.removeItem('mj-key')}catch(e){}render()})}
+const on=(id,f)=>{const e=$('#'+id);if(e)e.onclick=f};on('login',login);const idea=$('#idea');if(idea){const c=()=>$('#count').textContent=idea.value.length+' / ৮০০০ অক্ষর';c();idea.oninput=()=>{F.draft=idea.value;c()}}const du=$('#dur'),cu=$('#cus');if(du){cu.oninput=()=>du.value=[30,60,90,120,300].includes(+cu.value)?cu.value:'0';du.onchange=()=>{if(+du.value)cu.value=du.value}}on('save',save);on('new',async()=>{if(await save())dispatch('new')});on('retry',()=>dispatch('retry'));on('out',()=>{KEY='';try{localStorage.removeItem('mj-key')}catch(e){}render()})}
+$('#main').addEventListener('click',async e=>{const b=e.target.closest('.copy');if(!b)return;const t=b.previousElementSibling.querySelector('textarea');try{await navigator.clipboard.writeText(t.value)}catch(x){t.select();document.execCommand('copy')}b.textContent='কপি হয়েছে ✓'});
 document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{tab=b.dataset.tab;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));render()});
 fetch('data.json',{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.json()}).then(async d=>{D=d;if(KEY)await live();$('#upd').textContent='শেষ হালনাগাদ: '+new Date(d.updated).toLocaleString('bn-IN');render()}).catch(()=>{$('#upd').textContent='তথ্য আনা গেল না';render()});
 </script>
