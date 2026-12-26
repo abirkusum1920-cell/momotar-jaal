@@ -1,0 +1,924 @@
+{
+ "id": "MJ-20261227-01",
+ "date": "2026-12-27",
+ "settings": {
+  "automation": true,
+  "formats": [
+   "vertical"
+  ],
+  "duration": 120,
+  "genre": "mixed",
+  "idea": "",
+  "relation": "brother and sister"
+ },
+ "script": {
+  "title": {
+   "bn": "মাটির ভাঁড়",
+   "hi": "माटी की गुल्लक",
+   "en": "The Clay Piggy Bank"
+  },
+  "synopsis_en": "When their family faced ruin years ago, a little sister smashed her precious piggy bank to pay for her older brother's college form. Decades later, after years of silence and exhausting work, the brother returns with the restored clay bank to fulfill her long-forgotten dream.",
+  "synopsis_bn": "বহু বছর আগে অভাবের দিনে দাদার কলেজের ফর্ম কেনার জন্য ছোট বোন তার মাটির ভাঁড় ভেঙে দিয়েছিল। বছরের পর বছর নিঃশব্দ পরিশ্রম শেষে দাদা ফিরে আসে সেই জোড়া দেওয়া মাটির ভাঁড় নিয়ে, বোনের ভুলে যাওয়া স্বপ্ন সত্যি করতে।",
+  "cast": {
+   "bon_young": {
+    "name": {
+     "bn": "রিয়া",
+     "hi": "रिया",
+     "en": "Riya"
+    },
+    "age": "child",
+    "gender": "f",
+    "color": "#e26d5c",
+    "cloth": "frock",
+    "seed": 10
+   },
+   "dada_young": {
+    "name": {
+     "bn": "বিক্রম",
+     "hi": "विक्रम",
+     "en": "Bikram"
+    },
+    "age": "young",
+    "gender": "m",
+    "color": "#386fa4",
+    "cloth": "shirt",
+    "seed": 11
+   },
+   "bon": {
+    "name": {
+     "bn": "রিয়া",
+     "hi": "रिया",
+     "en": "Riya"
+    },
+    "age": "adult",
+    "gender": "f",
+    "color": "#9b5de5",
+    "blouse": "#5c3d75",
+    "seed": 12
+   },
+   "dada": {
+    "name": {
+     "bn": "বিক্রম",
+     "hi": "विक्रम",
+     "en": "Bikram"
+    },
+    "age": "adult",
+    "gender": "m",
+    "color": "#2b2d42",
+    "cloth": "coat",
+    "seed": 13
+   }
+  },
+  "scenes": [
+   {
+    "speaker": "bon",
+    "line": {
+     "bn": "আর কত বছর এভাবে একা রাখবি... দাদা?",
+     "hi": "और कितने साल अकेला छोड़ेगा... दादा?",
+     "en": "How many more years will you leave me alone... brother?"
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "bon",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.4,
+      "y": null
+     },
+     {
+      "what": "diya",
+      "x": 0.7,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "bon",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bon_young",
+    "line": {
+     "bn": "দাদা! একদিন আমি মস্ত বড় চিত্রশিল্পী হব!",
+     "hi": "दादा! एक दिन मैं बहुत बड़ी पेंटर बनूँगी!",
+     "en": "Brother! One day I will become a great artist!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "bon_young",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "dada_young",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "bon_young",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dada_young",
+    "line": {
+     "bn": "তোর তুলি কেনার সব দায়িত্ব এই দাদার... দেখিস!",
+     "hi": "तुम्हारे ब्रश खरीदने की ज़िम्मेदारी मेरी... देखना!",
+     "en": "Buying your brushes will be my responsibility... just wait!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "dada_young",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "bon_young",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "dada_young",
+     "move": "none",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dada_young",
+    "line": {
+     "bn": "কলেজের ফিস দিতে পারছি না... সব শেষ...",
+     "hi": "कॉलेज की फीस नहीं दे पा रहा... सब खत्म...",
+     "en": "I cannot pay my college fees... everything is ruined..."
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "dada_young",
+      "pose": "sit_floor",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "dada_young",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bon_young",
+    "line": {
+     "bn": "এই নে দাদা! আমার মাটির ভাঁড় ভাঙলাম... তুই পড়বি!",
+     "hi": "ये लो दादा! गुल्लक तोड़ दी... तुम पढ़ोगे!",
+     "en": "Take this brother! I broke my piggy bank... you will study!"
+    },
+    "emotion": "worried",
+    "set": "home",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "bon_young",
+      "pose": "reach",
+      "face": "worried",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "dada_young",
+      "pose": "sit_floor",
+      "face": "surprised",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "bon_young",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [
+     "thud"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dada_young",
+    "line": {
+     "bn": "তোর এই মাটির ভাঁড় আমি জুড়ে রাখব... সব ফেরত দেব!",
+     "hi": "तुम्हारा यह गुल्लक जोड़कर रखूँगा... सब लौटाऊँगा!",
+     "en": "I will mend your clay bank... and return everything!"
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "dada_young",
+      "pose": "kneel_hug",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "bon_young",
+      "pose": "hug",
+      "face": "cry",
+      "x": 0.63,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 1.0,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dada_young",
+    "line": {
+     "bn": "আমায় যেতেই হবে রে... শহরের কাজ আমায় ডাকছে।",
+     "hi": "मुझे जाना ही होगा... शहर का काम बुला रहा है।",
+     "en": "I must go... the city job is calling me."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "day",
+    "actors": [
+     {
+      "who": "dada_young",
+      "pose": "pull_bag",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "bon_young",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.7,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "left",
+     "x": 0.55,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bon_young",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "cry",
+    "set": "station",
+    "time": "day",
+    "actors": [
+     {
+      "who": "bon_young",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.6,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "bon_young",
+     "move": "out"
+    },
+    "sfx": [
+     "train"
+    ],
+    "lead": 1.2,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dada",
+    "line": {
+     "bn": "আরও দুটো শিফট কাজ করব... তবু বোনের স্বপ্ন পূরব।",
+     "hi": "दो और शिफ्ट काम करूँगा... बहन का सपना पूरा करूँगा।",
+     "en": "I'll work two more shifts... to fulfill her dream."
+    },
+    "emotion": "tired",
+    "set": "office",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dada",
+      "pose": "sit_chair",
+      "face": "tired",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     },
+     {
+      "what": "table",
+      "x": 0.12,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "dada",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bon",
+    "line": {
+     "bn": "হ্যালো দাদা? এ বছরও পুজোয় বাড়ি আসবি না?",
+     "hi": "हैलो दादा? इस साल भी त्यौहार पर नहीं आओगे?",
+     "en": "Hello brother? Won't you come home even this festival?"
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "bon",
+      "pose": "phone",
+      "face": "sad",
+      "x": 0.4,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.7,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "bon",
+     "move": "in"
+    },
+    "sfx": [
+     "phone"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dada",
+    "line": {
+     "bn": "এখন সময় নেই রে... পরে ফোন করিস...",
+     "hi": "अभी वक्त नहीं है... बाद में फोन करना...",
+     "en": "I don't have time now... call later..."
+    },
+    "emotion": "sad",
+    "set": "office",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dada",
+      "pose": "phone",
+      "face": "sad",
+      "x": 0.5,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "dada",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bon",
+    "line": {
+     "bn": "তুই কি আমায় একেবারেই ভুলে গেলি...?",
+     "hi": "क्या तुम मुझे बिल्कुल भूल गए...?",
+     "en": "Have you completely forgotten about me...?"
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "bon",
+      "pose": "sit_floor",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "bon",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bon",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "bon",
+      "pose": "wipe",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "bon",
+     "move": "none"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 1.0,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bon",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "surprised",
+    "set": "doorstep",
+    "time": "rain",
+    "actors": [],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "in"
+    },
+    "sfx": [
+     "footsteps",
+     "rain"
+    ],
+    "lead": 1.0,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bon",
+    "line": {
+     "bn": "কে... কে দাঁড়িয়ে দরজায়?",
+     "hi": "कौन... कौन खड़ा है दरवाज़े पर?",
+     "en": "Who... who is standing at the door?"
+    },
+    "emotion": "surprised",
+    "set": "doorway",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "bon",
+      "pose": "stand",
+      "face": "surprised",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "bon",
+     "move": "in"
+    },
+    "sfx": [],
+    "door_open": 1,
+    "lead": 0.8,
+    "pause": 1.0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dada",
+    "line": {
+     "bn": "তোর দাদা এসেছে রে... তোর সেই ভাঙা মাটির ভাঁড় নিয়ে।",
+     "hi": "तुम्हारा दादा आया है... तुम्हारी वही टूटी गुल्लक लेकर।",
+     "en": "Your brother is back... with your broken clay bank."
+    },
+    "emotion": "cry",
+    "set": "doorway",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dada",
+      "pose": "hold",
+      "face": "cry",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "dada",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "door_open": 1,
+    "lead": 1.0,
+    "pause": 1.2,
+    "min": 3.0
+   },
+   {
+    "speaker": "dada",
+    "line": {
+     "bn": "তোর আর্ট অ্যাকাডেমির সব ফিস জমা দিয়ে এলাম রে!",
+     "hi": "तुम्हारी आर्ट एकेडमी की पूरी फीस जमा करा आया!",
+     "en": "I paid off your entire art academy fees!"
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dada",
+      "pose": "open_arms",
+      "face": "happy",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "bon",
+      "pose": "stand",
+      "face": "surprised",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "dada",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bon",
+    "line": {
+     "bn": "তুই সব টাকা জড়ো করেছিলিস... আমার স্বপ্নের জন্য?",
+     "hi": "तुमने सारे पैसे जोड़े... मेरे सपने के लिए?",
+     "en": "You saved all this money... for my dream?"
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "bon",
+      "pose": "wipe",
+      "face": "cry",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "dada",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "bon",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dada",
+    "line": {
+     "bn": "তোর মাটির ভাঁড়ের ঋণ আজ শোধ হলো বোন...",
+     "hi": "तुम्हारी गुल्लक का कर्ज़ आज चुकता हुआ बहन...",
+     "en": "The debt of your piggy bank is repaid today, sister..."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dada",
+      "pose": "kneel_hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "bon",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "ভালোবাসা কোনোদিন হারায় না, ত্যাগের সুতোয় বাঁধা থাকে চিরকাল।",
+     "hi": "प्यार कभी नहीं खोता, त्याग के धागे से हमेशा बंधा रहता है।",
+     "en": "Love never fades; it stays woven forever by threads of sacrifice."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dada",
+      "pose": "kneel_hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "bon",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.15,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "out",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 2.0,
+    "door_open": 0,
+    "min": 3.0
+   }
+  ]
+ },
+ "videos": {
+  "bn-vertical": {
+   "lang": "bn",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 126.1,
+   "resolution": "1080x1920",
+   "bytes": 32461644,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261227-01/MJ-20261227-01-bn-vertical.mp4",
+   "error": "",
+   "made": "2026-12-27T04:11:42+05:30"
+  },
+  "hi-vertical": {
+   "lang": "hi",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 118.4,
+   "resolution": "1080x1920",
+   "bytes": 30280029,
+   "voice": "Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261227-01/MJ-20261227-01-hi-vertical.mp4",
+   "error": "",
+   "made": "2026-12-27T04:15:41+05:30"
+  },
+  "en-vertical": {
+   "lang": "en",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 118.4,
+   "resolution": "1080x1920",
+   "bytes": 30293650,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261227-01/MJ-20261227-01-en-vertical.mp4",
+   "error": "",
+   "made": "2026-12-27T04:22:03+05:30"
+  }
+ },
+ "errors": [],
+ "rating": {
+  "scores": {
+   "originality": 4.0,
+   "emotion": 7.0,
+   "story": 5.0,
+   "characters": 5.0,
+   "cinematic": 7.0,
+   "engagement": 6.0
+  },
+  "overall": 5.7,
+  "reason_bn": "গল্পটি ভাই-বোনের আত্মত্যাগের খুব পরিচিত এবং চেনা ছকে তৈরি, যা কিছুটা মেলোড্রামাটিক। তবে মাটির ব্যাংক ভাঙা ও জোড়া লাগানোর রূপকটি দৃশ্যায়ন এবং সংগীতের মাধ্যমে বেশ আবেগময় হয়ে উঠেছে। সামগ্রিকভাবে গল্পটি সাধারণ হলেও এর শেষ মুহূর্তগুলো দর্শকের অনুভূতিকে স্পর্শ করে।",
+  "by": "AI-এর নিজের মূল্যায়ন (দর্শকের রেটিং নয়)"
+ },
+ "insta": {
+  "bn": "ছোটবেলার একটা নিঃস্বার্থ ত্যাগ কি কোনোদিন হারিয়ে যায়? 💔✨\n\nঅনেক বছর আগে, সংসারের চরম বিপদে দাদার পড়ার ফর্ম তোলার জন্য নিজের প্রিয় মাটির ভাঁড়টি ভেঙে ফেলেছিল এক ছোট্ট বোন। সে কখনো নিজের জন্য কিছু চায়নি, কিন্তু ভালোবাসার বাঁধন কি এত সহজে মোছা যায়?\n\nআপনার ভাই বা বোন আপনার জন্য সবচেয়ে বড় কী ত্যাগ করেছে? কমেন্টে জানান! 👇\n\n#মাটিরভাঁড় #BengaliShortFilm #EmotionalAnimation #SiblingBond #BengaliAnimation #Heartwarming #ShortFilm #BrotherSisterLove",
+  "hi": "कुछ कुर्बानियां कभी पुरानी नहीं होतीं... 💔✨\n\nसालों पहले जब परिवार पर दुखों का पहाड़ टूटा था, तब एक छोटी बहन ने अपने भाई के सपनों के लिए अपनी सबसे प्यारी गुल्लक तोड़ दी थी। उसने बदले में कभी कुछ नहीं मांगा, पर क्या प्यार का यह रिश्ता कभी धुंधला पड़ता है?\n\nआपके भाई या बहन ने आपके लिए कौन सा सबसे खास त्याग किया है? कमेंट्स में बताइए! 👇\n\n#माटीकीगुल्लक #HindiAnimation #EmotionalShortFilm #SiblingBond #ShortFilm #Animation #BrotherSisterLove #Heartwarming",
+  "en": "Some sacrifices are written in silence, but remembered forever. 💔✨\n\nYears ago, when their family faced complete ruin, a little sister broke her prized clay piggy bank to give her brother a future. She never asked for anything in return, but true sibling love never forgets.\n\nWhat is the sweetest sacrifice someone in your family has made for you? Share in the comments! 👇\n\n#TheClayPiggyBank #EmotionalAnimation #SiblingBond #ShortFilm #Animation #BrotherSister #Heartwarming #IndianAnimation"
+ }
+}
