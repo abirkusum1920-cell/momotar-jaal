@@ -1,0 +1,2144 @@
+{
+ "id": "MJ-20261226-01",
+ "date": "2026-12-26",
+ "settings": {
+  "automation": true,
+  "formats": [
+   "landscape"
+  ],
+  "duration": 240,
+  "genre": "mixed",
+  "idea": "",
+  "relation": "grandfather and grandson"
+ },
+ "script": {
+  "title": {
+   "bn": "কাঠের খেলনা ট্রেন",
+   "hi": "लकड़ी की खिलौना ट्रेन",
+   "en": "The Wooden Toy Train"
+  },
+  "synopsis_en": "An aging grandfather waits every evening at a lonely village train platform holding a hand-carved wooden toy train, clinging to an old promise made to his grandson. Just as rain breaks his fragile hope and the toy itself, a heartwarming reunion turns tears into joy.",
+  "synopsis_bn": "এক বৃদ্ধ দাদু প্রতিদিন সন্ধ্যায় হাতে খোদাই করা কাঠের খেলনা ট্রেনটি নিয়ে নিঝুম স্টেশনে বসে থাকেন, নাতির কাছে করা এক পুরোনো প্রতিশ্রুতির আশায়। মেঘলা রাতে যখন সাধের খেলাঘর ভেঙে ছারখার হয়, তখনই ফিরে আসে হারানো নাতি, দুঃখের জল মুছে নতুন আলো জ্বলে ওঠে।",
+  "cast": {
+   "dadu_old": {
+    "name": {
+     "bn": "দাদু",
+     "hi": "दादू",
+     "en": "Grandfather"
+    },
+    "age": "old",
+    "gender": "m",
+    "color": "#4a5568",
+    "cloth": "kurta",
+    "glasses": true,
+    "seed": 1
+   },
+   "dadu_young": {
+    "name": {
+     "bn": "দাদু (যুবক)",
+     "hi": "दादू (युवा)",
+     "en": "Young Grandfather"
+    },
+    "age": "adult",
+    "gender": "m",
+    "color": "#2b6cb0",
+    "cloth": "kurta",
+    "glasses": false,
+    "seed": 2
+   },
+   "lintu_child": {
+    "name": {
+     "bn": "লিঙ্কু (ছোট)",
+     "hi": "लिंकू (छोटा)",
+     "en": "Lintu (Child)"
+    },
+    "age": "child",
+    "gender": "m",
+    "color": "#dd6b20",
+    "cloth": "shirt",
+    "seed": 3
+   },
+   "lintu_adult": {
+    "name": {
+     "bn": "লিঙ্কু",
+     "hi": "लिंकू",
+     "en": "Lintu"
+    },
+    "age": "young",
+    "gender": "m",
+    "color": "#2c7a7b",
+    "cloth": "shirt",
+    "seed": 4
+   }
+  },
+  "scenes": [
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "প্রতি সন্ধ্যায় যখন স্টেশনের শেষ বাঁশি বাজে... এক বৃদ্ধ দাদু কাঠের ট্রেনের গায়ে হাত বোলান।",
+     "hi": "हर शाम जब स्टेशन की आख़िरी सीटी बजती है... एक बूढ़े दादू लकड़ी की गाड़ी पर हाथ फेरते हैं।",
+     "en": "Every evening as the station's final whistle blows... an old grandfather strokes a wooden toy train."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [
+     "train"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "চোখের আলো ঝাপসা হয়ে এসেছে... কিন্তু বুকে জড়ানো এক পুরোনো স্মৃতি আজও তাজা।",
+     "hi": "आँखों की रोशनी धुंधली हो चुकी है... पर सीने में लिपटी पुरानी यादें आज भी ताज़ा हैं।",
+     "en": "His eyesight has grown dim... yet an old memory wrapped in his heart remains fresh."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "sit_chair",
+      "face": "tired",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [
+     "wind"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "হাত দুটো কাপে... কিন্তু শক্ত করে ধরে থাকেন হাতের ছোট্ট কাঠের ইঞ্জিনটি।",
+     "hi": "हाथ काँपते हैं... पर कसकर पकड़े रहते हैं हाथों में वो छोटी लकड़ी की इंजन।",
+     "en": "His hands tremble... yet he holds tightly to the tiny wooden engine in his palms."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "hold",
+      "face": "sad",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "none"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "out"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.5,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "কত ট্রেন এলো আর গেলো... কিন্তু যার আসার কথা ছিল সে আজও এল না।",
+     "hi": "कितनी ट्रेनें आईं और गईं... पर जिसका इंतज़ार था वो आज भी नहीं आया।",
+     "en": "So many trains came and went... but the one he awaited never arrived."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "sit_chair",
+      "face": "tired",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [
+     "train"
+    ],
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_young",
+    "line": {
+     "bn": "লিঙ্কু দেখ! তোর জন্য কাঠের ইঞ্জিন বানাচ্ছি... পছন্দ হয়েছে রে?",
+     "hi": "लिंकू देख! तेरे लिए लकड़ी का इंजन बना रहा हूँ... पसंद आया क्या?",
+     "en": "Look Linku! I am carving a wooden engine for you... do you like it?"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "dadu_young",
+      "pose": "sit_floor",
+      "face": "happy",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "dadu_young",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "lintu_child",
+    "line": {
+     "bn": "দাদু! এটা কি আসল ট্রেনের মতো ছুটবে? আমরা কি সমুদ্রে যাব?",
+     "hi": "दादू! क्या ये असली ट्रेन की तरह भागेगी? क्या हम समुद्र जाएँगे?",
+     "en": "Dadu! Will it run like a real train? Will we go to the ocean?"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "lintu_child",
+      "pose": "run",
+      "face": "happy",
+      "x": 0.68,
+      "move": -0.1,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "lintu_child",
+     "move": "in"
+    },
+    "sfx": [
+     "running"
+    ],
+    "lead": 0.8,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_young",
+    "line": {
+     "bn": "হ্যাঁ রে দাদাসোনা... তুই একটু বড় হ, দুজনে একসাথে আসল ট্রেনে চেপে সমুদ্র দেখব!",
+     "hi": "हाँ मेरे पोते... तू बस थोड़ा बड़ा हो जा, दोनों साथ में असली ट्रेन से समुद्र जाएँगे!",
+     "en": "Yes my child... just grow up a little, and together we will ride a real train to see the ocean!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "dadu_young",
+      "pose": "kneel_hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "lintu_child",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "dadu_young",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "ছোট্ট হাতে কাঠের খেলনাটা ধরে বাচ্চাটি সারাদিন উঠোনময় ছুটে বেড়াত।",
+     "hi": "छोटे हाथों में वो खिलौना थामे बच्चा दिन भर आँगन में दौड़ता रहता था।",
+     "en": "Holding the wooden toy in tiny hands, the little boy ran across the courtyard all day."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "lintu_child",
+      "pose": "run",
+      "face": "happy",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": "lintu_child",
+     "move": "out"
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "lintu_child",
+    "line": {
+     "bn": "ঝুক ঝুক ঝুক! দাদু দেখো... আমার ট্রেন সমুদ্রে চলেছে!",
+     "hi": "छुक छुक छुक! दादू देखो... मेरी ट्रेन समुद्र जा रही है!",
+     "en": "Chuku chuku chuku! Look Dadu... my train is going to the sea!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "lintu_child",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "lintu_child",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "সময় গড়িয়ে গেল... পড়াশোনার জন্য লিঙ্কু একদিন বড় শহরে চলে গেল।",
+     "hi": "वक़्त बीतता गया... पढ़ाई के लिए लिंकू एक दिन बड़े शहर चला गया।",
+     "en": "Time passed... and one day Lintu left for the big city for his studies."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "in"
+    },
+    "sfx": [
+     "train"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_old",
+    "line": {
+     "bn": "মন দিয়ে পড়িস ভাই... আর দাদুকে ভুলে যাস না কিন্তু!",
+     "hi": "मन लगाकर पढ़ना बेटा... और दादू को भूल मत जाना!",
+     "en": "Study hard my child... and don't forget your Dadu!"
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "lintu_child",
+    "line": {
+     "bn": "আমি কাজ পেয়েই ফিরে আসব দাদু! তোমায় সমুদ্রে নিয়ে যাব!",
+     "hi": "मैं नौकरी मिलते ही लौटूँगा दादू! तुम्हें समुद्र ले जाऊँगा!",
+     "en": "I'll return as soon as I get a job Dadu! I'll take you to the sea!"
+    },
+    "emotion": "happy",
+    "set": "station",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "lintu_child",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "suitcase",
+      "x": 0.78,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "lintu_child",
+     "move": "out"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [
+     "train"
+    ],
+    "lead": 1.5,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "বছর কেটে গেল... শহরের ব্যস্ততায় চিঠি আসা বন্ধ হয়ে গেল।",
+     "hi": "साल बीतते गए... शहर की भागदौड़ में चिट्ठियाँ आना बंद हो गईं।",
+     "en": "Years passed by... amidst the city hustle, letters stopped coming."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.4,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "খালি ঘরে একা বসে দাদু ছবিটার দিকে চেয়ে থাকেন।",
+     "hi": "खाली कमरे में अकेले बैठे दादू तस्वीर को निहारते रहते हैं।",
+     "en": "Sitting alone in the empty room, Dadu gazes at the picture frame."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "sit_chair",
+      "face": "tired",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.4,
+      "y": null
+     },
+     {
+      "what": "photo",
+      "x": 0.7,
+      "photo_of": "lintu_child",
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_old",
+    "line": {
+     "bn": "তোর কি এখনও সময় হয়নি রে সোনা? দাদু যে বড্ড একা...",
+     "hi": "क्या तेरा अब भी वक़्त नहीं हुआ बेटा? दादू बहुत अकेले हैं...",
+     "en": "Have you still not found time, my child? Dadu is so lonely..."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "hold",
+      "face": "cry",
+      "x": 0.4,
+      "prop": "photo",
+      "photo_of": "lintu_child",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.4,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "ডাকপিয়ন দরজার সামনে দিয়ে যায়... কিন্তু থামে না।",
+     "hi": "डाकिया दरवाज़े के सामने से गुज़रता है... पर रुकता नहीं।",
+     "en": "The mailman passes by the doorstep... but never stops."
+    },
+    "emotion": "sad",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "dadu_old",
+     "move": "none"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_old",
+    "line": {
+     "bn": "আজও কোনো চিঠি নেই? কাল হয়তো নিশ্চয়ই আসবে...",
+     "hi": "आज भी कोई चिट्ठी नहीं? कल शायद ज़रूर आएगी...",
+     "en": "No letter today either? Tomorrow it will surely come..."
+    },
+    "emotion": "sad",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "reach",
+      "face": "sad",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "প্রতিদিন বিকেলে লাঠি হাতে দাদু স্টেশনের দিকে হেঁটে যান।",
+     "hi": "हर दोपहर लाठी थामे दादू स्टेशन की तरफ़ चल पड़ते हैं।",
+     "en": "Every afternoon, leaning on his stick, Dadu walks towards the station."
+    },
+    "emotion": "sad",
+    "set": "street",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "walk",
+      "face": "tired",
+      "x": 0.3,
+      "move": 0.2,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": "dadu_old",
+     "move": "left"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "lead": 1.0,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "ঠান্ডা বেঞ্চে বসে লাইনের দিকে তাকিয়ে থাকেন ঘন্টার পর ঘন্টা।",
+     "hi": "ठंडी बेंच पर बैठकर पटरियों को घंटों तक तकते रहते हैं।",
+     "en": "Sitting on the cold bench, he stares at the tracks for hours."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [
+     "wind"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_old",
+    "line": {
+     "bn": "দশটা বছর হয়ে গেল রে লিঙ্কু... কাঠের ট্রেনটা যে পুরনো হয়ে গেল।",
+     "hi": "दस साल हो गए लिंकू... लकड़ी की ट्रेन भी पुरानी हो गई।",
+     "en": "Ten years have passed Linku... even the wooden train has aged."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "hold",
+      "face": "cry",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "sit_chair",
+      "face": "tired",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "none"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.5,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "দ্রুতগতির এক্সপ্রেস ট্রেন ধোঁয়া উড়িয়ে পাশ দিয়ে চলে যায়।",
+     "hi": "तेज़ रफ़्तार एक्सप्रेस ट्रेन धुआँ उड़ाते हुए पास से गुज़र जाती है।",
+     "en": "The fast express train zooms past blowing thick smoke."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "in"
+    },
+    "sfx": [
+     "train"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_old",
+    "line": {
+     "bn": "একবারও কি থামবি না রে ট্রেন? আমার লিঙ্কুকে এনে দিবি না?",
+     "hi": "एक बार भी नहीं रुकेगी ट्रेन? मेरे लिंकू को नहीं लाएगी?",
+     "en": "Won't you stop even once, train? Won't you bring my Linku back?"
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "reach",
+      "face": "cry",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "রাতে শোয়ার আগে চশমা খুলে খেলনা ট্রেনটিকে কাছে রাখেন।",
+     "hi": "रात को सोने से पहले चश्मा उतारकर खिलौने को पास रखते हैं।",
+     "en": "Before sleeping at night, he takes off his glasses and keeps the toy close."
+    },
+    "emotion": "sad",
+    "set": "bedroom",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "lie",
+      "face": "sad",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.2,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_old",
+    "line": {
+     "bn": "তোর চাকাগুলো এখনও তৈরি রে... কিন্তু তোকে চালানোর মানুষটা কোথায়?",
+     "hi": "तेरे पहिए अभी भी तैयार हैं... पर तुझे चलाने वाला कहाँ है?",
+     "en": "Your wheels are still ready... but where is the one to roll you?"
+    },
+    "emotion": "sad",
+    "set": "bedroom",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "lie",
+      "face": "tired",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.2,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "দাদুর হাতের স্পর্শে কাঠের গায়ের রংও ক্ষয়ে যেতে থাকে।",
+     "hi": "दादू के हाथों के छुअन से लकड़ी का रंग भी घिसने लगा है।",
+     "en": "Under Dadu's gentle touch, the paint on the wood slowly fades."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "hold",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.12,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_old",
+    "line": {
+     "bn": "চোখে আর স্পষ্ট দেখতে পাই না রে... তুই এলে চিনতে পারব তো?",
+     "hi": "आँखों से अब साफ़ दिखता नहीं... तू आएगा तो पहचान पाऊँगा ना?",
+     "en": "I can barely see clearly anymore... will I recognize you when you arrive?"
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "wipe",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.12,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "আবার একটি বিষণ্ণ সন্ধ্যা নেমে আসে স্টেশনে।",
+     "hi": "एक और उदास शाम स्टेशन पर ढल आती है।",
+     "en": "Another melancholy evening settles over the station."
+    },
+    "emotion": "sad",
+    "set": "street",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "walk",
+      "face": "tired",
+      "x": 0.3,
+      "move": 0.2,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": "dadu_old",
+     "move": "left"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "lead": 1.0,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "দূরে একটা প্যাসেঞ্জার ট্রেন এসে আস্তে করে থামে।",
+     "hi": "दूर एक पैसेंजर ट्रेन आकर धीरे से रुकती है।",
+     "en": "In the distance, a local passenger train slows down and stops."
+    },
+    "emotion": "confused",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "stand",
+      "face": "surprised",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "in"
+    },
+    "sfx": [
+     "train"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_old",
+    "line": {
+     "bn": "লিঙ্কু? ও লিঙ্কু... তুই কি এসেছিস রে সোনা?",
+     "hi": "लिंकू? ओ लिंकू... क्या तू आया है बेटा?",
+     "en": "Linku? Oh Linku... have you come, my darling?"
+    },
+    "emotion": "happy",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "reach",
+      "face": "surprised",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "অনেক মানুষ নেমে গেল... চেনা অচেনা মুখের ভিড় খালি হয়ে গেল।",
+     "hi": "कई लोग उतरे... जाने-अनजाने चेहरों की भीड़ ख़ाली हो गई।",
+     "en": "Many people got down... the crowd of familiar and strange faces cleared away."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "stand",
+      "face": "confused",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "out"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "প্ল্যাটফর্ম আবার শূন্য... ভিড়ের মাঝে সেই চেনা মুখটা নেই।",
+     "hi": "प्लेटफ़ॉर्म फिर ख़ाली... भीड़ में वो जाना-पहचाना चेहरा नहीं है।",
+     "en": "The platform is empty again... that familiar face is nowhere in the crowd."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_old",
+    "line": {
+     "bn": "কেউ নেই... শুধু হিমেল হাওয়া বয়ে যাচ্ছে...",
+     "hi": "कोई नहीं है... सिर्फ़ ठंडी हवा बह रही है...",
+     "en": "Nobody is here... only the chilly wind blows..."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "sit_chair",
+      "face": "cry",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [
+     "wind"
+    ],
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "sit_chair",
+      "face": "tired",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "none"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.5,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "হঠাৎ আকাশ কালো করে মুষলধারে বৃষ্টি নামল।",
+     "hi": "अचानक आसमान काला पड़ा और मूसलाधार बारिश शुरू हो गई।",
+     "en": "Suddenly the sky darkened and torrential rain began to fall."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "in"
+    },
+    "sfx": [
+     "rain"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "ভিজে একাকার হয়ে দাদু বেঞ্চের কোণে কাঁপতে থাকেন।",
+     "hi": "भीगकर तर-बतर दादू बेंच के कोने में काँपने लगते हैं।",
+     "en": "Drenched completely, Dadu trembles at the corner of the bench."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "sit_chair",
+      "face": "tired",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [
+     "rain"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_old",
+    "line": {
+     "bn": "আমার সময় যে শেষ হয়ে এলো রে লিঙ্কু... আমি কি সমুদ্র দেখতে পাব না?",
+     "hi": "मेरा वक़्त ख़त्म हो रहा है लिंकू... क्या मैं समुद्र नहीं देख पाऊँगा?",
+     "en": "My time is running out Linku... will I never get to see the sea?"
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "hold",
+      "face": "cry",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [
+     "rain"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "দ্রুতগতির একটা ট্রেন কাদা ছিটিয়ে হুশ করে চলে গেল।",
+     "hi": "एक तेज़ रफ़्तार ट्रेन कीचड़ उड़ाती हुई तेज़ी से निकल गई।",
+     "en": "A speeding train roared past, splashing mud everywhere."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "stand",
+      "face": "surprised",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "in"
+    },
+    "sfx": [
+     "train",
+     "rain"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "দাদুর থরথর হাত থেকে খেলনা ট্রেনটি কাদায় পড়ে ভেঙে গেল।",
+     "hi": "दादू के काँपते हाथों से खिलौना ट्रेन कीचड़ में गिरकर टूट गई।",
+     "en": "From Dadu's trembling hands, the wooden train fell into the mud and broke."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "kneel_hug",
+      "face": "cry",
+      "x": 0.4,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [
+     "thud",
+     "rain"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_old",
+    "line": {
+     "bn": "আমার ট্রেন ভেঙে গেল... আমার লিঙ্কু আর এল না রে...",
+     "hi": "मेरी ट्रेन टूट गई... मेरा लिंकू नहीं आया रे...",
+     "en": "My train broke... my Linku never came..."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "kneel_hug",
+      "face": "cry",
+      "x": 0.4,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "dadu_old",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 1.0,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "kneel_hug",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": "dadu_old",
+     "move": "out"
+    },
+    "sfx": [
+     "rain",
+     "sob"
+    ],
+    "lead": 1.5,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "বৃষ্টির শব্দের মাঝে ভারী পায়ের শব্দ এগিয়ে এলো।",
+     "hi": "बारिश की आवाज़ के बीच भारी क़दमों की आहट पास आई।",
+     "en": "Amidst the sound of rain, heavy footsteps approached."
+    },
+    "emotion": "surprised",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "kneel_hug",
+      "face": "sad",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "in"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "একটি হাত কাদা থেকে ভাঙা কাঠের চাকাটি তুলে নিল।",
+     "hi": "एक हाथ ने कीचड़ से टूटा हुआ पहिया उठा लिया।",
+     "en": "A hand picked up the broken wooden wheel from the mud."
+    },
+    "emotion": "happy",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "lintu_adult",
+      "pose": "reach",
+      "face": "sad",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "lintu_adult",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "lintu_adult",
+    "line": {
+     "bn": "ভাঙেনি দাদু... এই দেখো, চাকা আবার জোড়া লেগে গেছে!",
+     "hi": "टूटा नहीं दादू... ये देखो, पहिया फिर जुड़ गया!",
+     "en": "It's not broken Dadu... look, the wheel is fixed again!"
+    },
+    "emotion": "happy",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "kneel_hug",
+      "face": "surprised",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "lintu_adult",
+      "pose": "kneel_hug",
+      "face": "cry",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "lintu_adult",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_old",
+    "line": {
+     "bn": "লিঙ্কু? তুই... সত্যি এসেছিস? আমার চোখে জল তাই দেখতে পাচ্ছি না...",
+     "hi": "लिंकू? तू... सच में आया है? मेरी आँखों में पानी है इसलिए दिख नहीं रहा...",
+     "en": "Linku? Is it... really you? Tears are in my eyes so I cannot see clearly..."
+    },
+    "emotion": "cry",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "reach",
+      "face": "cry",
+      "x": 0.4,
+      "tear": true,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "lintu_adult",
+      "pose": "kneel_hug",
+      "face": "cry",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "dadu_old",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "lintu_adult",
+    "line": {
+     "bn": "তোমার কষ্টার্জিত টাকায় পাশ করে চাকরি পেয়েছি দাদু... আর এই দেখো, সমুদ্রের দুটো টিকিট!",
+     "hi": "तुम्हारी मेहनत के पैसों से पढ़कर नौकरी मिली दादू... और ये देखो, समुद्र के दो टिकट!",
+     "en": "I passed and got a job with your hard-earned savings Dadu... and look, two tickets to the ocean!"
+    },
+    "emotion": "happy",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "hug",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "lintu_adult",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "lintu_adult",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 1.2,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dadu_old",
+    "line": {
+     "bn": "আমার সোনা... আমার আসল সমুদ্র যে তুই রে!",
+     "hi": "मेरा सोना... मेरा असली समुद्र तो तू ही है रे!",
+     "en": "My precious child... you are my real ocean!"
+    },
+    "emotion": "happy",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "lintu_adult",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "dadu_old",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "lintu_adult",
+    "line": {
+     "bn": "আর কাঁদতে হবে না দাদু... আজ আমরা দুজনে একসাথে ট্রেনে উঠব!",
+     "hi": "अब रोना मत दादू... आज हम दोनों साथ में ट्रेन में बैठेंगे!",
+     "en": "No more crying Dadu... today both of us will board the train together!"
+    },
+    "emotion": "happy",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "lintu_adult",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "lintu_adult",
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "স্টেশনের প্লাটফর্মে সোনার আলো জ্বালিয়ে ট্রেন এসে থামল।",
+     "hi": "स्टेशन के प्लेटफ़ॉर्म पर सुनहरी रोशनी बिखेरती ट्रेन आ रुकी।",
+     "en": "Glowing with golden light, the train came to a stop at the platform."
+    },
+    "emotion": "happy",
+    "set": "station",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "lintu_adult",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [
+     "train"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "নাতির হাত ধরে বৃদ্ধ দাদু জীবনের সেরা ট্রেনে উঠলেন।",
+     "hi": "पोते का हाथ थामकर बूढ़े दादू ज़िंदगी की सबसे हसीन ट्रेन में चढ़े।",
+     "en": "Holding his grandson's hand, the old grandfather boarded the best train of his life."
+    },
+    "emotion": "happy",
+    "set": "station",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "walk",
+      "face": "happy",
+      "x": 0.34,
+      "move": 0.1,
+      "size": 1.0
+     },
+     {
+      "who": "lintu_adult",
+      "pose": "walk",
+      "face": "happy",
+      "x": 0.68,
+      "move": 0.1,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "dadu_old",
+     "move": "right",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "happy",
+    "set": "station",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dadu_old",
+      "pose": "sit_chair",
+      "face": "happy",
+      "x": 0.38,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "lintu_adult",
+      "pose": "sit_chair",
+      "face": "happy",
+      "x": 0.66,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.38,
+      "y": null
+     },
+     {
+      "what": "chair",
+      "x": 0.66,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "dadu_old",
+     "move": "in",
+     "x": 0.52,
+     "y": 950
+    },
+    "sfx": [
+     "train"
+    ],
+    "lead": 1.5,
+    "pause": 2.0,
+    "door_open": 0,
+    "min": 3.0
+   }
+  ]
+ },
+ "videos": {
+  "bn-landscape": {
+   "lang": "bn",
+   "format": "landscape",
+   "status": "done",
+   "tries": 1,
+   "duration": 361.0,
+   "resolution": "1920x1080",
+   "bytes": 77767735,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261226-01/MJ-20261226-01-bn-landscape.mp4",
+   "error": "",
+   "made": "2026-12-26T05:05:47+05:30"
+  },
+  "hi-landscape": {
+   "lang": "hi",
+   "format": "landscape",
+   "status": "done",
+   "tries": 1,
+   "duration": 319.4,
+   "resolution": "1920x1080",
+   "bytes": 70883327,
+   "voice": "Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261226-01/MJ-20261226-01-hi-landscape.mp4",
+   "error": "",
+   "made": "2026-12-26T05:19:20+05:30"
+  },
+  "en-landscape": {
+   "lang": "en",
+   "format": "landscape",
+   "status": "done",
+   "tries": 1,
+   "duration": 331.8,
+   "resolution": "1920x1080",
+   "bytes": 73596322,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261226-01/MJ-20261226-01-en-landscape.mp4",
+   "error": "",
+   "made": "2026-12-26T05:32:39+05:30"
+  }
+ },
+ "errors": [],
+ "rating": {
+  "scores": {
+   "originality": 4.0,
+   "emotion": 7.0,
+   "story": 5.0,
+   "characters": 5.0,
+   "cinematic": 7.0,
+   "engagement": 6.0
+  },
+  "overall": 5.7,
+  "reason_bn": "গল্পটি অত্যন্ত মেলোড্রামাটিক এবং এর কাহিনী বেশ পুরনো ও পরিচিত ঘরানার। তবে ভিজ্যুয়াল উপস্থাপনা এবং আবেগঘন মুহূর্তগুলো অ্যানিমেশন ও সংগীতের সাথে কার্যকরভাবে ফুটে উঠতে পারে। পরিণতি অতি-অনুমিত হলেও সাধারণ দর্শককে কিছুটা স্পর্শ করবে।",
+  "by": "AI-এর নিজের মূল্যায়ন (দর্শকের রেটিং নয়)"
+ },
+ "insta": {
+  "bn": "কিছু অপেক্ষা কখনো পুরোনো হয় না... 🚂💔\n\nগ্রামের বিষণ্ণ স্টেশনে প্রতিদিন বিকেলে এসে বসেন এক বৃদ্ধ দাদু। হাতে শক্ত করে ধরা নিজের হাতে তৈরি একটি কাঠের খেলনা ট্রেন। বছর কেটে গেলেও তাঁর মন বেঁচে থাকে এক পুরোনো প্রতিশ্রুতির ভরসায়। কিন্তু হঠাৎ আসা এক পশলা বৃষ্টি কি ভেঙে চুরমার করে দেবে তাঁর শেষ আশাটুকুও?\n\nভালোবাসার মানুষের জন্য এমন দীর্ঘ অপেক্ষা কি আপনিও কখনো করেছেন? কমেন্টে জানান! 👇\n\n#BengaliAnimation #ShortFilm #EmotionalStory #GrandfatherLove #BengaliReels #ShortAnimation #HeartwarmingStory #WestBengal",
+  "hi": "कुछ वादे कभी पुराने नहीं होते... 🚂💔\n\nगांव के शांत स्टेशन पर हर शाम एक बूढ़े दादाजी आ बैठते हैं। उनके हाथों में है अपने हाथों से बनाई लकड़ी की खिलौना ट्रेन। साल बीत गए, पर उनका मासूम इंतज़ार खत्म नहीं होता। क्या बारिश की ये बूंदें उनकी आखिरी उम्मीद भी तोड़ देंगी?\n\nक्या आपने भी किसी अपने के लिए ऐसा लंबा इंतज़ार किया है? कमेंट्स में ज़रूर बताएं! 👇\n\n#HindiAnimation #ShortFilm #EmotionalStory #GrandfatherLove #HindiReels #ShortAnimation #HeartwarmingStory #AnimatedFilm #TheWoodenToyTrain",
+  "en": "Some promises never fade with time... 🚂💔\n\nEvery evening, an aging grandfather waits at the quiet village station, holding a hand-carved wooden toy train. Years may have passed, but his heart refuses to let go of an old promise. Will a sudden rainstorm wash away his fragile dream forever?\n\nHave you ever waited endlessly for someone you love? Tell us in the comments! 👇\n\n#TheWoodenToyTrain #ShortFilm #EmotionalAnimation #GrandfatherLove #Storytelling #ShortAnimation #HeartwarmingStory #AnimatedFilm"
+ }
+}
