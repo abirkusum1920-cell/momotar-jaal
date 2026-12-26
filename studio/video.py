@@ -102,10 +102,10 @@ def make(script, lang, fmt, target, work, out_path, tts=voice.voices, pool=None,
     work.mkdir(parents=True)
     scenes, cast = script["scenes"], script["cast"]
     clips, used = tts(script, lang, work)
-    hi = max(target * 1.5, target + 6)
+    hi = max(target * 1.05, target + 6)
     scenes, clips = fit(scenes, clips, hi, work)
     spoken = {i: len(x) / audio.SR for i, x in clips.items()}
-    durs, lead = timeline(scenes, spoken, lo=target + 2, hi=hi)
+    durs, lead = timeline(scenes, spoken, lo=target - 2, hi=hi)
     starts = [sum(durs[:i]) for i in range(len(durs))]
     total = sum(durs)
     voices = [(clips[i], starts[i] + lead[i]) for i in clips]

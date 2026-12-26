@@ -68,7 +68,7 @@ def is_duplicate(script, existing):
 
 def prompt(st, existing):
     dur = st["duration"]
-    scenes = max(7, min(60, round(dur / 4.5)))
+    scenes = max(7, min(60, round(dur / 6)))
     words = int(dur * 1.3)
     used = "\n".join(f"- {s['script']['title']['en']}: {s['script']['synopsis_en']}" for s in existing[-60:] if s.get("script"))
     example = json.loads(SAMPLE.read_text(encoding="utf-8"))
@@ -92,6 +92,7 @@ Respect both characters; no suicide, no gore, no abuse.
 
 Story arc: a striking opening image, a warm flashback, growing hardship, loneliness and false hope, a painful climax, a heart-warming turn, a silent sweet final shot.
 Length about {dur} seconds: exactly about {scenes} shots, about {words} spoken words per language in total. A few shots are silent (all three lines "").
+The length is a HARD limit: at most {max(10, round(words / scenes) + 3)} words in any one line, in every language. Going over makes the video too long.
 Lines: short, spoken, natural, with pauses "...". Write bn = {config.LANGS['bn']}; hi = {config.LANGS['hi']}; en = {config.LANGS['en']}.
 
 cast: keys are short english ids. age: child|young|adult|old. gender: m|f. color: hex clothing colour. cloth: saree|frock|shirt|kurta|coat|uniform.
@@ -208,6 +209,12 @@ def instagram(script):
     return cap
 
 
+def too_long(script, duration):
+    """সবচেয়ে লম্বা ভাষার শব্দ গুনে দেখা — বেশি হলে ভিডিও ঠিক করা সময়ে আঁটবে না"""
+    words = max(sum(len(s["line"][l].split()) for s in script["scenes"]) for l in config.LANGS)
+    return words > duration * 1.55
+
+
 def create(st):
     """সেরা গল্প বেছে নেয়: MIN_RATING না পেলে আবার লেখে (সর্বোচ্চ ৩ বার)। ফেরত: (গল্প, ID, রেটিং)"""
     existing = all_stories()
@@ -232,12 +239,13 @@ def create(st):
         except Exception as e:  # রেটিং না হলেও ভিডিও আটকাবে না
             print(f"  [রেটিং] হলো না: {e}")
             rating = None
-        score = rating["overall"] if rating else 0
+        fits = not too_long(script, st["duration"])
+        score = (fits, rating["overall"] if rating else 0)
         if not best or score > best[0]:
             best = (score, script, rating)
-        if not rating or score >= MIN_RATING:
+        if fits and (not rating or rating["overall"] >= MIN_RATING):
             break
-        print(f"  [গল্প] রেটিং {score} — আরও ভালো লেখার চেষ্টা")
+        print(f"  [গল্প] রেটিং {score[1]}, দৈর্ঘ্য {'ঠিক' if fits else 'বেশি'} — আবার লেখার চেষ্টা")
     if not best:
         raise RuntimeError(f"গল্প তৈরি হলো না: {last}")
     return best[1], new_id(existing), best[2]
