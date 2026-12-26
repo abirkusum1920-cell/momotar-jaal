@@ -73,8 +73,8 @@ def prompt(st, existing):
     used = "\n".join(f"- {s['script']['title']['en']}: {s['script']['synopsis_en']}" for s in existing[-60:] if s.get("script"))
     example = json.loads(SAMPLE.read_text(encoding="utf-8"))
     shape = {"title": example["title"], "synopsis_en": "2-3 sentences", "synopsis_bn": "২-৩ বাক্য",
-             "cast": {k: example["cast"][k] for k in ("maa", "chhoto")},
-             "scenes": [example["scenes"][i] for i in (0, 2, 7, 15)]}
+             "cast": {k: example["cast"][k] for k in ("maa_young", "chhoto", "maa", "saurabh")},
+             "scenes": [example["scenes"][i] for i in (2, 3, 7, 15)]}  # শুধু সংলাপের দৃশ্য, লেখকের নয়
     idea = str(st.get("idea") or "").strip()[:IDEA_MAX]
     topic = (f"The studio owner gave this story idea or complete story (it may be in Bengali). Build the film on it, keeping the people and relationship it names. "
              f"If it is a complete story, follow its events, their order and its important dialogue faithfully; condense to fit the length, never swap it for a different story:\n{idea}"
@@ -93,10 +93,14 @@ Respect both characters; no suicide, no gore, no abuse.
 Story arc: a striking opening image, a warm flashback, growing hardship, loneliness and false hope, a painful climax, a heart-warming turn, a silent sweet final shot.
 Length about {dur} seconds: exactly about {scenes} shots, about {words} spoken words per language in total. A few shots are silent (all three lines "").
 The length is a HARD limit: at most {max(10, round(words / scenes) + 3)} words in any one line, in every language. Going over makes the video too long.
+DIALOGUE RULE (most important): the story is told only by the characters talking TO EACH OTHER. Every line is something one person really says to another
+(face to face, on the phone, or a remembered voice). No narrator during the story, and no character may narrate or describe events to the audience.
+The only exception: in the LAST shot the speaker may be "narrator", one short closing line of at most 14 words (a few seconds). Show time, place and past through pictures and dialogue.
+This rule also applies when the owner's story is written as narration: turn it into conversations.
 Lines: short, spoken, natural, with pauses "...". Write bn = {config.LANGS['bn']}; hi = {config.LANGS['hi']}; en = {config.LANGS['en']}.
 
 cast: keys are short english ids. age: child|young|adult|old. gender: m|f. color: hex clothing colour. cloth: saree|frock|shirt|kurta|coat|uniform.
-The same person at another age is a separate cast entry with the same name. speaker is a cast id or "narrator"; set "off_screen": true if the speaker is not drawn.
+The same person at another age is a separate cast entry with the same name. speaker is a cast id ("narrator" only in the last shot); set "off_screen": true if the speaker is not drawn.
 set: {"; ".join(f"{k} = {v}" for k, v in sets.SETS.items())}
 time: {"|".join(sets.TIMES)} (use "memory" for flashbacks)
 props ("what"): {"; ".join(f"{k} = {v}" for k, v in sets.PROPS.items())}
@@ -135,15 +139,18 @@ def validate(script):
         raise ValueError("দৃশ্য খুব কম")
     if not all(str(script["title"].get(l, "")).strip() for l in config.LANGS):
         raise ValueError("তিন ভাষার শিরোনাম নেই")
-    spoken = 0
+    spoken = muted = 0
     for i, sc in enumerate(scenes):
         line = sc.get("line") or {}
         line = {l: str(line.get(l) or "").strip() for l in config.LANGS}
         if any(line.values()) and not all(line.values()):
             raise ValueError(f"দৃশ্য {i + 1}-এ কোনো ভাষার সংলাপ নেই")
+        sc["speaker"] = sc.get("speaker") if sc.get("speaker") in cast else "narrator"
+        if sc["speaker"] == "narrator" and i < len(scenes) - 2 and any(line.values()):  # লেখক শুধু শেষে
+            line = dict.fromkeys(config.LANGS, "")
+            muted += 1
         spoken += bool(line["en"])
         sc["line"] = line
-        sc["speaker"] = sc.get("speaker") if sc.get("speaker") in cast else "narrator"
         sc["set"] = sc.get("set") if sc.get("set") in sets.SETS else "home"
         sc["time"] = sc.get("time") if sc.get("time") in sets.TIMES else "evening"
         sc["emotion"] = sc.get("emotion") if sc.get("emotion") in art.FACES else "calm"
@@ -182,6 +189,7 @@ def validate(script):
             sc["camera"].update(shot="medium", x=sum(a["x"] for a in actors) / 2, y=950)
     if spoken < 5:
         raise ValueError("সংলাপ খুব কম")
+    return muted
 
 
 def rate(script):
@@ -226,7 +234,7 @@ def create(st):
     for attempt in range(3):
         try:
             script = gemini.parse_json(gemini.generate(prompt(st, existing), json_mode=True, temperature=1.0)[0])
-            validate(script)
+            muted = validate(script)
             dup = None if st["relation"] == "owner idea" else is_duplicate(script, existing)
             if dup:
                 raise ValueError(f"{dup}-এর সঙ্গে মিল — নতুন করে লিখতে হবে")
@@ -239,13 +247,13 @@ def create(st):
         except Exception as e:  # রেটিং না হলেও ভিডিও আটকাবে না
             print(f"  [রেটিং] হলো না: {e}")
             rating = None
-        fits = not too_long(script, st["duration"])
+        fits = not too_long(script, st["duration"]) and muted <= 1  # লেখকের কথা বাদ পড়লে আবার লেখা ভালো
         score = (fits, rating["overall"] if rating else 0)
         if not best or score > best[0]:
             best = (score, script, rating)
         if fits and (not rating or rating["overall"] >= MIN_RATING):
             break
-        print(f"  [গল্প] রেটিং {score[1]}, দৈর্ঘ্য {'ঠিক' if fits else 'বেশি'} — আবার লেখার চেষ্টা")
+        print(f"  [গল্প] রেটিং {score[1]}, দৈর্ঘ্য/লেখকের নিয়ম {'ঠিক' if fits else 'ঠিক নেই'} — আবার লেখার চেষ্টা")
     if not best:
         raise RuntimeError(f"গল্প তৈরি হলো না: {last}")
     return best[1], new_id(existing), best[2]

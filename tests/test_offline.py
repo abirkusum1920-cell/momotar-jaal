@@ -65,6 +65,10 @@ def main():
     gemini.generate = fake_ai
     made, sid, rating = story.create({"duration": 60, "genre": "mixed"})
     assert rating["overall"] == 8.0 and sid != "MJ-TEST-01" and made["scenes"]
+    told = json.loads(json.dumps(full))
+    for sc in told["scenes"][:2]:
+        sc.update(speaker="narrator", line={"bn": "ক", "hi": "क", "en": "a"})
+    assert story.validate(told) >= 2 and not any(told["scenes"][0]["line"].values())
     pipeline.captions()
     assert story.all_stories()[0]["insta"]["en"] == "c"
     long = "গ" * 5000
