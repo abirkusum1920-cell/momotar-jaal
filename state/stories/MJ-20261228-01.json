@@ -1,0 +1,977 @@
+{
+ "id": "MJ-20261228-01",
+ "date": "2026-12-28",
+ "settings": {
+  "automation": true,
+  "formats": [
+   "vertical"
+  ],
+  "duration": 120,
+  "genre": "mixed",
+  "idea": "",
+  "relation": "old husband and wife"
+ },
+ "script": {
+  "title": {
+   "bn": "আবছা আলোয় দেখা",
+   "hi": "धुंधली रोशनी में प्यार",
+   "en": "Through Blurry Eyes"
+  },
+  "synopsis_en": "An elderly husband conceals his deteriorating eyesight to afford his ill wife's daily medication using his meager pension. Touched by his silent sacrifice, the wife sells her cherished family heirloom to buy him a new pair of spectacles, restoring clarity to his world and their enduring love.",
+  "synopsis_bn": "বৃদ্ধ অনিলবাবু নিজের চোখের দৃষ্টি হারিয়ে ফেলা সত্ত্বেও স্ত্রীর প্রতিদিনের ওষুধ কেনার জন্য চশমা কেনেন না। স্ত্রীর প্রতি স্বামীর এই নীরব ত্যাগ দেখে, স্ত্রী নিজের বাঁধানো পুরোনো সোনার গয়না বিক্রি করে স্বামীর জন্য নতুন চশমা নিয়ে আসেন, যা আবার তাঁদের ভালোবাসার আলো ফিরিয়ে আনে।",
+  "cast": {
+   "anil_old": {
+    "name": {
+     "bn": "অনিল",
+     "hi": "अनिल",
+     "en": "Anil"
+    },
+    "age": "old",
+    "gender": "m",
+    "color": "#4a3b32",
+    "cloth": "kurta",
+    "glasses": true,
+    "seed": 11
+   },
+   "bela_old": {
+    "name": {
+     "bn": "বেলা",
+     "hi": "बेला",
+     "en": "Bela"
+    },
+    "age": "old",
+    "gender": "f",
+    "color": "#8c4a4a",
+    "blouse": "#5c2e2e",
+    "glasses": false,
+    "seed": 12
+   },
+   "anil_young": {
+    "name": {
+     "bn": "অনিল",
+     "hi": "अनिल",
+     "en": "Anil"
+    },
+    "age": "adult",
+    "gender": "m",
+    "color": "#2c4c5e",
+    "cloth": "shirt",
+    "glasses": true,
+    "seed": 13
+   },
+   "bela_young": {
+    "name": {
+     "bn": "বেলা",
+     "hi": "बेला",
+     "en": "Bela"
+    },
+    "age": "adult",
+    "gender": "f",
+    "color": "#9e5e3a",
+    "blouse": "#6e3e2a",
+    "glasses": false,
+    "seed": 14
+   }
+  },
+  "scenes": [
+   {
+    "speaker": "anil_old",
+    "line": {
+     "bn": "ধুর ছাই... এই সুতোটাও আর চোখে দেখা যায় না।",
+     "hi": "धत् तेरे की... यह धागा भी अब दिखता नहीं।",
+     "en": "Confound it... I can't even see this thread anymore."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "sit_chair",
+      "face": "tired",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.12,
+      "y": null
+     },
+     {
+      "what": "diya",
+      "x": 0.2,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "anil_old",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bela_young",
+    "line": {
+     "bn": "তোমার ওই উজ্জ্বল দুটো চোখ ঢাকতে চশমাটা দারুণ লাগছে!",
+     "hi": "आपकी इन सुंदर आँखों पर यह चश्मा बहुत जँच रहा है!",
+     "en": "These glasses look wonderful on your bright eyes!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "anil_young",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "bela_young",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 0.5,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "anil_young",
+    "line": {
+     "bn": "তোমার মুখটা ছাড়া আর কিছু দেখার দরকার নেই বেলা।",
+     "hi": "तुम्हारे चेहरे के अलावा मुझे कुछ और देखना ही नहीं!",
+     "en": "I don't need to see anything except your face, Bela."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "anil_young",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "bela_young",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.68,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "anil_young",
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bela_old",
+    "line": {
+     "bn": "চা নাও। চশমাটা আবার সুতো দিয়ে বেঁধেছ কেন?",
+     "hi": "चाय लो। चश्मा फिर से धागे से क्यों बाँधा है?",
+     "en": "Here is tea. Why taped those broken glasses again?"
+    },
+    "emotion": "worried",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "sit_chair",
+      "face": "confused",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "bela_old",
+      "pose": "stand",
+      "face": "worried",
+      "x": 0.68,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.35,
+      "y": null
+     },
+     {
+      "what": "table",
+      "x": 0.88,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "left",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "anil_old",
+    "line": {
+     "bn": "আরে ধুর, কাজ তো মেটে! নতুন চশমার কী দরকার?",
+     "hi": "अरे छोड़ो, काम तो चलता है! नए चश्मे की क्या जरूरत?",
+     "en": "Oh it works fine! What is the need for new ones?"
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "wipe",
+      "face": "calm",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "bela_old",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.68,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.88,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "anil_old",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bela_old",
+    "line": {
+     "bn": "আমার ওষুধ কিনতেই তো তোমার পেনশনের সব টাকা শেষ হয়...",
+     "hi": "मेरी दवाइयाँ खरीदने में ही तो तुम्हारी सारी पेंशन खत्म होती है...",
+     "en": "All your pension goes into buying my monthly medicines..."
+    },
+    "emotion": "sad",
+    "set": "kitchen",
+    "time": "day",
+    "actors": [
+     {
+      "who": "bela_old",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "bela_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "anil_old",
+    "line": {
+     "bn": "আমার চশমা না হলেও চলবে... বেলার প্রেশারের ওষুধগুলো দিন।",
+     "hi": "मेरा चश्मा ना भी हो तो चलेगा... बेला की दवाइयाँ दीजिए।",
+     "en": "I don't need glasses... just give me Bela's medicines."
+    },
+    "emotion": "sad",
+    "set": "street",
+    "time": "day",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "anil_old",
+     "move": "right"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bela_old",
+    "line": {
+     "bn": "আরেকটু জমালেই তোমার জন্য একটা নতুন চশমা হবে...",
+     "hi": "थोड़े और पैसे जमते ही तुम्हारे लिए नया चश्मा लाऊँगी...",
+     "en": "A little more savings, and I can buy your glasses..."
+    },
+    "emotion": "sad",
+    "set": "bedroom",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "bela_old",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.45,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.45,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "bela_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "anil_old",
+    "line": {
+     "bn": "ওহ্‌! চোখের জ্যোতিটা মনে হয় একদমই চলে গেল...",
+     "hi": "ओह! आँखों की रोशनी शायद अब पूरी तरह चली गई...",
+     "en": "Oh! Seems my vision has completely gone away now..."
+    },
+    "emotion": "cry",
+    "set": "bedroom",
+    "time": "night",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "reach",
+      "face": "worried",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "anil_old",
+     "move": "in"
+    },
+    "sfx": [
+     "thud"
+    ],
+    "lead": 0.5,
+    "pause": 1.3,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bela_old",
+    "line": {
+     "bn": "তুমি এমন হাতড়ে হাতড়ে হাঁটছ... আমার যে বুক ফাটে!",
+     "hi": "तुम ऐसे टटोल कर चल रहे हो... मेरा दिल टूटता है!",
+     "en": "You fumble like this... it breaks my heart so much!"
+    },
+    "emotion": "cry",
+    "set": "bedroom",
+    "time": "night",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "bela_old",
+      "pose": "hold",
+      "face": "cry",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "bela_old",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.5,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "anil_old",
+    "line": {
+     "bn": "ঝাপসা হয়ে আসছে সব... বেলা, তোমার হাসিটাও দেখতে পাই না।",
+     "hi": "सब धुंधला हो रहा है... बेला, तुम्हारी मुस्कान भी नहीं दिखती।",
+     "en": "Everything is blurring... Bela, I can't even see your smile."
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "day",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "photo",
+      "x": 0.2,
+      "photo_of": "bela_young",
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "anil_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.7,
+    "pause": 1.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bela_old",
+    "line": {
+     "bn": "মায়ের দেওয়া শেষ গয়নাটা দিয়েই আজ তোমার চশমা আনব।",
+     "hi": "माँ का दिया आखिरी ज़ेवर बेचकर आज तुम्हारा चश्मा लाऊँगी।",
+     "en": "Selling mother's last gift today will bring back your eyesight."
+    },
+    "emotion": "sad",
+    "set": "bedroom",
+    "time": "day",
+    "actors": [
+     {
+      "who": "bela_old",
+      "pose": "hold",
+      "face": "sad",
+      "x": 0.45,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "bela_old",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "anil_old",
+    "line": {
+     "bn": "বেলা কোথায় গেলে তুমি? ঘরে আলো জ্বালতেও যে দেখতে পারছি না!",
+     "hi": "बेला कहाँ चली गई तुम? कमरे में दीया भी नहीं दिख रहा!",
+     "en": "Where are you Bela? I can't even see the light!"
+    },
+    "emotion": "worried",
+    "set": "doorway",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "reach",
+      "face": "worried",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "anil_old",
+     "move": "left"
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bela_old",
+    "line": {
+     "bn": "আমি এসে গেছি... একটুও ভয় পেও না, শোনো!",
+     "hi": "मैं आ गई हूँ... ज़रा भी मत डरो, सुनो!",
+     "en": "I have come back... please don't be afraid at all!"
+    },
+    "emotion": "happy",
+    "set": "doorstep",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "bela_old",
+      "pose": "walk",
+      "face": "happy",
+      "x": 0.67,
+      "move": -0.2,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "bela_old",
+     "move": "in"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "door_open": 1,
+    "lead": 0.5,
+    "pause": 1.2,
+    "min": 3.0
+   },
+   {
+    "speaker": "anil_old",
+    "line": {
+     "bn": "সন্ধ্যা হয়ে গেল, তুমি বাইরে একা... আমি কিছুই দেখতে পাই না!",
+     "hi": "शाम हो गई, तुम अकेली बाहर... मुझे कुछ नहीं दिखता!",
+     "en": "It got dark, you outside alone... I cannot see anything!"
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "wipe",
+      "face": "sad",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "bela_old",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "anil_old",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bela_old",
+    "line": {
+     "bn": "এই চশমাটা পোরো তো... দেখো তো আমায় চিনতে পারো কি না?",
+     "hi": "यह चश्मा पहनो तो... देखो तो मुझे पहचान पाते हो या नहीं?",
+     "en": "Put these glasses on... see if you recognize me now?"
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "stand",
+      "face": "surprised",
+      "x": 0.38,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "bela_old",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.66,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.52,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "anil_old",
+    "line": {
+     "bn": "বেলা! তোমার মুখটা... একদম আগের মতোই কত স্পষ্ট!",
+     "hi": "बेला! तुम्हारा चेहरा... बिल्कुल पहले की तरह कितना साफ़ है!",
+     "en": "Bela! Your face... it is so clear, just like before!"
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.38,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "bela_old",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.66,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "anil_old",
+     "move": "in",
+     "x": 0.52,
+     "y": 950
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.7,
+    "pause": 1.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "bela_old",
+    "line": {
+     "bn": "আজ থেকে আর অন্ধকার নয়... সবসময় আমায় স্পষ্ট দেখতে পাবে।",
+     "hi": "आज से कोई अँधेरा नहीं... हमेशा मुझे साफ़ देख पाओगे।",
+     "en": "No more darkness from today... you will always see me clearly."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.38,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "bela_old",
+      "pose": "open_arms",
+      "face": "happy",
+      "x": 0.66,
+      "flip": true,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "bela_old",
+     "move": "in",
+     "x": 0.52,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "anil_old",
+    "line": {
+     "bn": "আমার কাছে সেরা উপহার... আমার চোখের জ্যোতি তুমিই তো বেলা।",
+     "hi": "मेरे लिए सबसे बड़ा तोहफ़ा... मेरी आँखों की रोशनी तुम ही हो।",
+     "en": "My greatest gift... you are the light of my eyes, Bela."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "bela_old",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "ভালবাসা কোনোদিন আবছা হয় না, তা বয়সের সঙ্গে আরও স্পষ্ট হয়ে ওঠে।",
+     "hi": "प्यार कभी धुंधला नहीं होता, वो उम्र के साथ और साफ़ होता है।",
+     "en": "Love never turns blurry; with age, it only grows clearer."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "anil_old",
+      "pose": "sit_chair",
+      "face": "happy",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "bela_old",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.35,
+      "y": null
+     },
+     {
+      "what": "table",
+      "x": 0.88,
+      "y": null
+     },
+     {
+      "what": "diya",
+      "x": 0.45,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "out",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "off_screen": true,
+    "lead": 1.0,
+    "pause": 2.0,
+    "door_open": 0,
+    "min": 3.0
+   }
+  ]
+ },
+ "videos": {
+  "bn-vertical": {
+   "lang": "bn",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 126.5,
+   "resolution": "1080x1920",
+   "bytes": 33082427,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261228-01/MJ-20261228-01-bn-vertical.mp4",
+   "error": "",
+   "made": "2026-12-28T04:19:14+05:30"
+  },
+  "hi-vertical": {
+   "lang": "hi",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 126.5,
+   "resolution": "1080x1920",
+   "bytes": 33148430,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261228-01/MJ-20261228-01-hi-vertical.mp4",
+   "error": "",
+   "made": "2026-12-28T04:23:30+05:30"
+  },
+  "en-vertical": {
+   "lang": "en",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 126.4,
+   "resolution": "1080x1920",
+   "bytes": 32780482,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261228-01/MJ-20261228-01-en-vertical.mp4",
+   "error": "",
+   "made": "2026-12-28T04:29:08+05:30"
+  }
+ },
+ "errors": [],
+ "rating": {
+  "scores": {
+   "originality": 4.0,
+   "emotion": 7.0,
+   "story": 5.0,
+   "characters": 6.0,
+   "cinematic": 7.0,
+   "engagement": 6.0
+  },
+  "overall": 5.8,
+  "reason_bn": "গল্পটিতে ও হেনরির বিখ্যাত আত্মত্যাগের নাটকের রূপরেখা রয়েছে, যা বেশ পুরোনো এবং মেলোড্রামাটিক হওয়ায় মৌলিকতার অভাব স্পষ্ট। তবে বয়স্ক দম্পতির পরস্পরের প্রতি ভালোবাসা এবং দৃশ্যমান অন্ধত্বের বিষয়টি অ্যানিমেশনের মাধ্যমে আবেগঘনভাবে ফুটিয়ে তোলার ভালো সুযোগ রয়েছে। সামগ্রিকভাবে এটি একটি সাধারণ কিন্তু হৃদয়স্পর্শী গল্প।",
+  "by": "AI-এর নিজের মূল্যায়ন (দর্শকের রেটিং নয়)"
+ },
+ "insta": {
+  "bn": "সবাই দেখতে পায় না চোখের আড়ালের সেই নিঃশব্দ টান। নিজের কষ্ট লুকিয়ে শুধু ভালোবাসার মানুষটির পাশে থাকার এই তো আসল মানে। আচ্ছা, আপনার কাছে ভালোবাসার সংজ্ঞা কি এমনটাই? #AabchaAloayDekha #EmotionalAnimation #TrueLove #SilentSacrifice #BengaliReels #CoupleGoals #Heartwarming #EternalLove",
+  "hi": "हर कोई नहीं देख पाता उस खामोश प्यार को, जो दुनिया की नजरों से छिपा होता है। अपनी तकलीफ को छुपाकर बस अपनों की फिक्र करना ही तो इश्क है। क्या आपने भी कभी किसी के लिए ऐसा चुपचाप त्याग किया है? #DhundhliRoshniMePyar #EmotionalAnimation #SilentLove #Sacrifice #HindiReels #Aankhen #LoveStory #HeartTouching",
+  "en": "Some sacrifices are never spoken aloud, yet they scream the loudest of love. Hiding his own pain just to keep her safe, his world slowly fades into a blur. Have you ever witnessed love this selfless? #ThroughBlurryEyes #EmotionalShort #SilentSacrifice #EndlessLove #AnimationArt #HeartwarmingStories #ReelItFeelIt #TrueDevotion"
+ }
+}
