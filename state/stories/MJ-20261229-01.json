@@ -1,0 +1,957 @@
+{
+ "id": "MJ-20261229-01",
+ "date": "2026-12-29",
+ "settings": {
+  "automation": true,
+  "formats": [
+   "vertical"
+  ],
+  "duration": 120,
+  "genre": "mixed",
+  "idea": "",
+  "relation": "two childhood friends"
+ },
+ "script": {
+  "title": {
+   "bn": "উত্তরের দিক",
+   "hi": "दिशा की खोज",
+   "en": "True North"
+  },
+  "synopsis_en": "Two childhood friends are separated when Rahul moves away, leaving Pooja with a promised brass compass. Years of lost letters and silent years threaten to erode their bond, until a tearful return to their old village courtyard reveals a waiting warmth.",
+  "synopsis_bn": "বাল্যবন্ধু রাহুল দূরে চলে যাওয়ার সময় পূজাকে একটি পুরোনো পেতলের কম্পাস দিয়ে যায়। বছরের পর বছর চিঠি হারিয়ে যাওয়া আর দীর্ঘ নীরবতা তাদের স্মৃতি মলিন করতে পারে না; অবশেষে পুরানো উঠোনে ফিরে এসে রাহুল খুঁজে পায় তার আসল ঠিকানা।",
+  "cast": {
+   "rahul_child": {
+    "name": {
+     "bn": "রাহুল",
+     "hi": "राहुल",
+     "en": "Rahul"
+    },
+    "age": "child",
+    "gender": "m",
+    "color": "#3b5998",
+    "cloth": "shirt",
+    "seed": 10
+   },
+   "pooja_child": {
+    "name": {
+     "bn": "পূজা",
+     "hi": "पूजा",
+     "en": "Pooja"
+    },
+    "age": "child",
+    "gender": "f",
+    "color": "#e67e22",
+    "cloth": "frock",
+    "seed": 11
+   },
+   "rahul": {
+    "name": {
+     "bn": "রাহুল",
+     "hi": "राहुल",
+     "en": "Rahul"
+    },
+    "age": "adult",
+    "gender": "m",
+    "color": "#2c3e50",
+    "cloth": "kurta",
+    "seed": 12
+   },
+   "pooja": {
+    "name": {
+     "bn": "পূজা",
+     "hi": "पूजा",
+     "en": "Pooja"
+    },
+    "age": "adult",
+    "gender": "f",
+    "color": "#c0392b",
+    "blouse": "#8e44ad",
+    "seed": 13
+   }
+  },
+  "scenes": [
+   {
+    "speaker": "rahul",
+    "line": {
+     "bn": "কাঁচটা ভেঙে গেছে... তবু দিকটা বদলায়নি।",
+     "hi": "काँच टूट गया... फिर भी दिशा नहीं बदली।",
+     "en": "The glass broke... but the direction never changed."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "hold",
+      "face": "sad",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.2,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "rahul",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "pooja_child",
+    "line": {
+     "bn": "এই কম্পাসটা রাখ রাহুল... তুই ঠিক ফিরে আসবি।",
+     "hi": "यह कंपास रखो राहुल... तुम वापस ज़रूर आओगे।",
+     "en": "Keep this compass, Rahul... you will surely return."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "pooja_child",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "rahul_child",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 0.5,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rahul_child",
+    "line": {
+     "bn": "তুই এখানে থাকবি তো পূজা? আমার অপেক্ষা করবি?",
+     "hi": "तुम यहीं रहोगी ना पूजा? मेरा इंतज़ार करोगी?",
+     "en": "Will you stay here, Pooja? Will you wait?"
+    },
+    "emotion": "worried",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "rahul_child",
+      "pose": "hold",
+      "face": "worried",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "pooja_child",
+      "pose": "stand",
+      "face": "calm",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "rahul_child",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "pooja_child",
+    "line": {
+     "bn": "আমি এই অঙ্গনেই থাকব... তোর পথ চেয়ে।",
+     "hi": "मैं इसी आँगन में रहूँगी... तुम्हारी राह देखूंगी।",
+     "en": "I will stay in this courtyard... watching your path."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "pooja_child",
+      "pose": "open_arms",
+      "face": "happy",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "pooja_child",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.3,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rahul",
+    "line": {
+     "bn": "চিঠিগুলো সব ফেরত এল... তুই কোথায় পূজা?",
+     "hi": "सारे ख़त वापस आ गए... तुम कहाँ हो पूजा?",
+     "en": "All my letters came back... where are you, Pooja?"
+    },
+    "emotion": "sad",
+    "set": "bedroom",
+    "time": "night",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "letter",
+      "x": 0.52,
+      "y": null
+     },
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "rahul",
+     "move": "in"
+    },
+    "sfx": [
+     "wind"
+    ],
+    "lead": 0.6,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rahul",
+    "line": {
+     "bn": "হ্যালো? কেউ কি কথা বলবেন? পূজা কি ওখানে?",
+     "hi": "हैलो? क्या कोई बात करेगा? क्या पूजा वहाँ है?",
+     "en": "Hello? Is anyone there? Is Pooja there?"
+    },
+    "emotion": "worried",
+    "set": "office",
+    "time": "day",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "phone",
+      "face": "worried",
+      "x": 0.4,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.12,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "rahul",
+     "move": "in"
+    },
+    "sfx": [
+     "phone"
+    ],
+    "lead": 0.5,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rahul",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "cry",
+    "set": "office",
+    "time": "day",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "wipe",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "rahul",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.4,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rahul",
+    "line": {
+     "bn": "বারো বছর পর এলাম... চারপাশটা কেমন নিঝুম।",
+     "hi": "बारह साल बाद आया हूँ... सब कितना शांत है।",
+     "en": "Returned after twelve years... everything is so quiet."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "day",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "walk",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0.1,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "suitcase",
+      "x": 0.3,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": "rahul",
+     "move": "right"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "lead": 0.6,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rahul",
+    "line": {
+     "bn": "পূজা! দরজা খোলো... আমি রাহুল এসেছি!",
+     "hi": "पूजा! दरवाज़ा खोलो... मैं राहुल आया हूँ!",
+     "en": "Pooja! Open the door... I have come back, Rahul!"
+    },
+    "emotion": "worried",
+    "set": "doorstep",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "reach",
+      "face": "worried",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "rahul",
+     "move": "in"
+    },
+    "sfx": [
+     "thud"
+    ],
+    "lead": 0.5,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rahul",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "sad",
+    "set": "doorstep",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "rahul",
+     "move": "out"
+    },
+    "sfx": [
+     "wind"
+    ],
+    "lead": 0.5,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rahul",
+    "line": {
+     "bn": "আমি বড্ড দেরি করে ফেললাম... আমায় ক্ষমা করিস।",
+     "hi": "मैंने बहुत देर कर दी... मुझे माफ़ कर देना।",
+     "en": "I came too late... please forgive me."
+    },
+    "emotion": "cry",
+    "set": "courtyard",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "sit_floor",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "rahul",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.8,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rahul",
+    "line": {
+     "bn": "তুই বলেছিলি এই কম্পাস আমায় তোর কাছে আনবে...",
+     "hi": "तुमने कहा था यह कंपास मुझे तुम्हारे पास लाएगा...",
+     "en": "You said this compass would bring me to you..."
+    },
+    "emotion": "cry",
+    "set": "courtyard",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "hold",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "rahul",
+     "move": "in"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "pooja",
+    "line": {
+     "bn": "কম্পাস কি কখনো ভুল পথ দেখায়, রাহুল?",
+     "hi": "क्या कंपास कभी गलत रास्ता दिखाता है, राहुल?",
+     "en": "Does a compass ever show the wrong path, Rahul?"
+    },
+    "emotion": "calm",
+    "set": "courtyard",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "sit_floor",
+      "face": "surprised",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "pooja",
+      "pose": "stand",
+      "face": "calm",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.7,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "pooja",
+     "move": "left",
+     "x": 0.475,
+     "y": 950
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "off_screen": true,
+    "lead": 1.2,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rahul",
+    "line": {
+     "bn": "পূজা? তুই... তুই এখনো এখানেই আছিস?",
+     "hi": "पूजा? तुम... तुम अभी भी यहीं हो?",
+     "en": "Pooja? You... you are still here?"
+    },
+    "emotion": "surprised",
+    "set": "courtyard",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "stand",
+      "face": "surprised",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "pooja",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "rahul",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "pooja",
+    "line": {
+     "bn": "ডাকঘর বন্ধ ছিল... কিন্তু আমি যে কথা দিয়েছিলাম।",
+     "hi": "डाकघर बंद था... लेकिन मैंने वादा किया था।",
+     "en": "The post office closed... but I gave a promise."
+    },
+    "emotion": "cry",
+    "set": "courtyard",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "pooja",
+      "pose": "walk",
+      "face": "cry",
+      "x": 0.68,
+      "flip": true,
+      "move": -0.08,
+      "size": 1.0
+     },
+     {
+      "who": "rahul",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "pooja",
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "pooja",
+    "line": {
+     "bn": "রোজ সন্ধ্যায় এই প্রদীপ জ্বেলে তোর জন্য বসেছি।",
+     "hi": "हर शाम यह दीया जलाकर तुम्हारा इंतज़ार किया।",
+     "en": "Every evening I lit this lamp and waited for you."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "pooja",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.68,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "rahul",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "pooja",
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rahul",
+    "line": {
+     "bn": "আমার কম্পাস আজ তার সঠিক দিক খুঁজে পেল।",
+     "hi": "मेरे कंपास को आज उसकी सही दिशा मिल गई।",
+     "en": "My compass found its true direction today."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "pooja",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.68,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "rahul",
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.4,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "pooja",
+    "line": {
+     "bn": "বলেছিলাম না? আমাদের প্রেম হারাবে না।",
+     "hi": "कहा था ना? हमारा प्यार कभी खोएगा नहीं।",
+     "en": "Didn't I tell you? Our love wouldn't get lost."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "pooja",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.4,
+      "flip": false,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "rahul",
+      "pose": "kneel_hug",
+      "face": "happy",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.3,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rahul",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "pooja",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.68,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "out",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "যে ভালোবাসা বিশ্বাস আঁকড়ে থাকে, দূরত্ব তাকে কখনো হারাতে পারে না।",
+     "hi": "जो प्यार विश्वास को थामे रखता है, दूरी उसे कभी हरा नहीं सकती।",
+     "en": "Love that holds onto faith can never be defeated by distance."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "night",
+    "actors": [
+     {
+      "who": "rahul",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "pooja",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.68,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "out",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 0.8,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   }
+  ]
+ },
+ "videos": {
+  "bn-vertical": {
+   "lang": "bn",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 118.4,
+   "resolution": "1080x1920",
+   "bytes": 28224279,
+   "voice": "Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261229-01/MJ-20261229-01-bn-vertical.mp4",
+   "error": "",
+   "made": "2026-12-29T07:47:16+05:30"
+  },
+  "hi-vertical": {
+   "lang": "hi",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 118.3,
+   "resolution": "1080x1920",
+   "bytes": 28634320,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261229-01/MJ-20261229-01-hi-vertical.mp4",
+   "error": "",
+   "made": "2026-12-29T07:51:36+05:30"
+  },
+  "en-vertical": {
+   "lang": "en",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 118.4,
+   "resolution": "1080x1920",
+   "bytes": 28015424,
+   "voice": "Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261229-01/MJ-20261229-01-en-vertical.mp4",
+   "error": "",
+   "made": "2026-12-29T07:55:33+05:30"
+  }
+ },
+ "errors": [],
+ "rating": {
+  "scores": {
+   "originality": 4.0,
+   "emotion": 7.0,
+   "story": 5.0,
+   "characters": 5.0,
+   "cinematic": 7.0,
+   "engagement": 6.0
+  },
+  "overall": 5.7,
+  "reason_bn": "গল্পটিতে ভালোবাসার প্রতীক্ষার আবেগটি সুন্দরভাবে ফুটে উঠেছে, বিশেষ করে কম্পাসের রূপকটি ভালো লেগেছে। তবে ১২ বছর পর ফিরে আসা এবং প্রদীপ জ্বালিয়ে অপেক্ষা করার প্লটটি অত্যন্ত চেনা এবং মেলোড্রামাটিক। উপযুক্ত অ্যানিমেশন ও সংগীতের মাধ্যমে এটি একটি মোটামুটি আবেগী পরিবেশ তৈরি করতে পারে।",
+  "by": "AI-এর নিজের মূল্যায়ন (দর্শকের রেটিং নয়)"
+ },
+ "insta": {
+  "bn": "ঘড়ির কাঁটা কি সত্যিই পুরোনো দিনের সেই গন্ধ ফিরিয়ে দিতে পারে? ছোটবেলার এক মুঠো স্মৃতি আর একটি পুরোনো পিতলের কম্পাস পথ হারাতে দেয়নি তাদের। বছরের পর বছর জমে থাকা নীরবতা কি ভাঙবে এই ফিনফিনে বিকেলে? আপনারা কি কখনো প্রিয় বন্ধুকে ফিরে পাওয়ার অপেক্ষা করেছেন? #TrueNorth #BengaliAnimation #ChildhoodFriends #EmotionalAnimation #KolkataDiaries #Memories #AnimatedShort #Nostalgia",
+  "hi": "क्या पुराने दिनों की वो खुशबू कभी वापस लौट सकती है? बचपन की यादों और एक पुराने पीतल के कंपास ने उन्हें जोड़े रखा। क्या सालों की खामोशी इस शाम को पिघला पाएगी? क्या आपने भी कभी अपने किसी अपने के लौटने का इंतज़ार किया है? #TrueNorth #HindiAnimation #BachpanKiYaadein #EmotionalShort #Dosti #AnimatedFilm #Nostalgia #DilKiBaat",
+  "en": "Can a childhood promise survive years of silent distance? Separated by miles and lost letters, a single brass compass holds the fragile map of their bond. Will a hesitant return bring back the warmth they left behind? Have you ever waited this long for someone who truly matters? #TrueNorth #AnimatedShort #ChildhoodFriends #EmotionalFilm #ShortFilm #Animation #Nostalgia #Heartwarming"
+ }
+}
