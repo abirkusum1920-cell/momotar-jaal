@@ -1,0 +1,922 @@
+{
+ "id": "MJ-20261230-01",
+ "date": "2026-12-30",
+ "settings": {
+  "automation": true,
+  "formats": [
+   "vertical"
+  ],
+  "duration": 120,
+  "genre": "mixed",
+  "idea": "",
+  "relation": "grandmother and granddaughter"
+ },
+ "script": {
+  "title": {
+   "bn": "রুপোর নূপুর",
+   "hi": "चांदी के घूँघरू",
+   "en": "Silver Anklets"
+  },
+  "synopsis_en": "An aging grandmother waits every evening in her quiet village home, holding a pair of childhood silver anklets. When her exhausted granddaughter returns from the city heartbroken, a tender memory restores her spirit.",
+  "synopsis_bn": "এক বৃদ্ধা ঠাকুমা প্রতি সন্ধ্যায় গ্রামের নিস্তব্ধ ঘরে নাতনির ছোটবেলার রুপোর নূপুর হাতে নিয়ে অপেক্ষা করেন। শহর থেকে ক্লান্ত ও হতাশ হয়ে নাতনি ফিরে এলে এক মধুর স্মৃতি তার বেঁচে থাকার শক্তি ফিরিয়ে দেয়।",
+  "cast": {
+   "dida": {
+    "name": {
+     "bn": "ঠাকুমা",
+     "hi": "दादी",
+     "en": "Grandmother"
+    },
+    "age": "old",
+    "gender": "f",
+    "color": "#6b4c3b",
+    "blouse": "#3b271d",
+    "seed": 10
+   },
+   "tiya_child": {
+    "name": {
+     "bn": "তিয়া",
+     "hi": "तिया",
+     "en": "Tiya"
+    },
+    "age": "child",
+    "gender": "f",
+    "color": "#e29578",
+    "cloth": "frock",
+    "seed": 11
+   },
+   "tiya": {
+    "name": {
+     "bn": "তিয়া",
+     "hi": "तिया",
+     "en": "Tiya"
+    },
+    "age": "young",
+    "gender": "f",
+    "color": "#2a6f97",
+    "cloth": "saree",
+    "seed": 12
+   }
+  },
+  "scenes": [
+   {
+    "speaker": "dida",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dida",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.15,
+      "y": null
+     },
+     {
+      "what": "chair",
+      "x": 0.35,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": "dida",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.0,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dida",
+    "line": {
+     "bn": "এই তো... তোর নূপুর বেঁধে দিলাম, সোনা।",
+     "hi": "ये लो... तुम्हारे घूँघरू बाँध दिए, बेटा।",
+     "en": "Here... I tied your little anklets, my sweet child."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "dida",
+      "pose": "kneel_hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "tiya_child",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "tiya_child",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "lead": 0.5,
+    "pause": 0.5,
+    "sfx": [],
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "tiya_child",
+    "line": {
+     "bn": "দিদা! শোনো, আমি কত জোরে ছুটতে পারি!",
+     "hi": "दीदा! सुनो, मैं कितनी तेज़ भाग सकती हूँ!",
+     "en": "Dida! Listen, see how fast I can run!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "tiya_child",
+      "pose": "run",
+      "face": "happy",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": "tiya_child",
+     "move": "right"
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 0.2,
+    "pause": 0.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dida",
+    "line": {
+     "bn": "ছুটে চল... তোর নূপুরের শব্দে বাড়িটা হাসে!",
+     "hi": "भागती रह... तेरी पायल की छनछन से घर हँसता है!",
+     "en": "Keep running... the whole house laughs with your anklets!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "dida",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "dida",
+     "move": "in"
+    },
+    "lead": 0.2,
+    "pause": 0.8,
+    "sfx": [],
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "tiya",
+    "line": {
+     "bn": "দিদা... আমি আর পারছি না... বড্ড একা লাগছে।",
+     "hi": "दीदा... मुझसे और नहीं हो रहा... बहुत अकेली हूँ।",
+     "en": "Dida... I can't do this anymore... I am so alone."
+    },
+    "emotion": "cry",
+    "set": "street",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "tiya",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "tiya",
+     "move": "in"
+    },
+    "sfx": [
+     "rain"
+    ],
+    "lead": 0.8,
+    "pause": 0.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dida",
+    "line": {
+     "bn": "তিয়া? ফোনটা ধরে কেটে দিলি কেন রে?",
+     "hi": "तिया? फ़ोन उठाकर काट क्यों दिया बेटा?",
+     "en": "Tiya? Why did you hang up the phone, dear?"
+    },
+    "emotion": "worried",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dida",
+      "pose": "phone",
+      "face": "worried",
+      "x": 0.4,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.65,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "dida",
+     "move": "in"
+    },
+    "sfx": [
+     "phone"
+    ],
+    "lead": 0.5,
+    "pause": 0.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "tiya",
+    "line": {
+     "bn": "তোমাকে কী করে বলি... আমি হেরে গেছি, দিদা।",
+     "hi": "तुम्हें कैसे बताऊँ... मैं हार गई हूँ, दीदा।",
+     "en": "How do I tell you... I have failed, Dida."
+    },
+    "emotion": "cry",
+    "set": "street",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "tiya",
+      "pose": "phone",
+      "face": "cry",
+      "x": 0.5,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "tiya",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.4,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dida",
+    "line": {
+     "bn": "প্রতিটি সন্ধ্যায় ভাবি... ওই বুঝি নূপুর বেজে উঠল।",
+     "hi": "हर शाम सोचती हूँ... शायद अब छनछन सुनाई दे।",
+     "en": "Every evening I hope... to hear that little chime again."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "dida",
+      "pose": "wipe",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.2,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "dida",
+     "move": "in"
+    },
+    "lead": 0.5,
+    "pause": 1.0,
+    "sfx": [],
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "tiya",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "tired",
+    "set": "doorstep",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "tiya",
+      "pose": "walk",
+      "face": "tired",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "suitcase",
+      "x": 0.18,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": "tiya",
+     "move": "in"
+    },
+    "sfx": [
+     "footsteps",
+     "rain"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "tiya",
+    "line": {
+     "bn": "দিদা... আমি সব ছেড়ে চলে এলাম...",
+     "hi": "दीदा... मैं सब कुछ छोड़कर वापस आ गई...",
+     "en": "Dida... I left everything behind and came back..."
+    },
+    "emotion": "cry",
+    "set": "doorway",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "tiya",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "suitcase",
+      "x": 0.18,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "tiya",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "door_open": 1,
+    "lead": 0.6,
+    "pause": 0.8,
+    "min": 3.0
+   },
+   {
+    "speaker": "dida",
+    "line": {
+     "bn": "তিয়া! আমার সোনা রে... তুই এসেছিস?",
+     "hi": "तिया! मेरी बच्ची... तुम आ गई हो?",
+     "en": "Tiya! My precious child... did you really come home?"
+    },
+    "emotion": "surprised",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dida",
+      "pose": "stand",
+      "face": "surprised",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "dida",
+     "move": "out"
+    },
+    "lead": 0.4,
+    "pause": 0.6,
+    "sfx": [],
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "tiya",
+    "line": {
+     "bn": "আমি ব্যর্থ হয়েছি... শহর আমায় বদলে দিল...",
+     "hi": "मैं नाकाम हो गई... शहर ने मुझे तोड़ दिया...",
+     "en": "I failed in life... the big city broke me..."
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "tiya",
+      "pose": "sit_floor",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "tiya",
+     "move": "in"
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.4,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dida",
+    "line": {
+     "bn": "কে বলল তুই ব্যর্থ? তুই তো আমার আনন্দ!",
+     "hi": "किसने कहा तुम हारी हो? तुम मेरी खुशी हो!",
+     "en": "Who says you failed? You are my greatest joy!"
+    },
+    "emotion": "calm",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dida",
+      "pose": "kneel_hug",
+      "face": "calm",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "tiya",
+      "pose": "sit_floor",
+      "face": "cry",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "dida",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "lead": 0.5,
+    "pause": 0.6,
+    "sfx": [],
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dida",
+    "line": {
+     "bn": "এই দ্যাখ... প্রতিদিন এদের মেজে রেখেছি তোর জন্য।",
+     "hi": "ये देखो... हर दिन इन्हें चमकाकर रखती थी तुम्हारे लिए।",
+     "en": "Look... I polished these anklets every day for you."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dida",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "tiya",
+      "pose": "sit_floor",
+      "face": "sad",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.18,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "dida",
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "lead": 0.5,
+    "pause": 0.8,
+    "sfx": [],
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "tiya",
+    "line": {
+     "bn": "তুমি আজও এটা সামলে রেখেছ, দিদা?",
+     "hi": "तुमने आज भी इन्हें सँभालकर रखा है, दीदा?",
+     "en": "You kept these safe for me all these years, Dida?"
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "tiya",
+      "pose": "hold",
+      "face": "cry",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "tiya",
+     "move": "in"
+    },
+    "lead": 0.4,
+    "pause": 0.6,
+    "sfx": [],
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dida",
+    "line": {
+     "bn": "তোর প্রতিটা পদক্ষেপে আমি তোর পাশে ছিলাম...",
+     "hi": "तुम्हारी हर आहट पर मैं तुम्हारे साथ खड़ी थी...",
+     "en": "With every step you took, my heart walked beside you..."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dida",
+      "pose": "kneel_hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "tiya",
+      "pose": "sit_floor",
+      "face": "calm",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "dida",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "lead": 0.5,
+    "pause": 0.8,
+    "sfx": [],
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "tiya",
+    "line": {
+     "bn": "আমার আর কোথাও যাওয়ার নেই, দিদা...",
+     "hi": "मुझे अब कहीं नहीं जाना, दीदा... कहीं नहीं।",
+     "en": "I don't want to go anywhere ever again, Dida..."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dida",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "tiya",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "tiya",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "lead": 0.4,
+    "pause": 0.6,
+    "sfx": [],
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "dida",
+    "line": {
+     "bn": "এখন একটা পা ফেলে দ্যাখ তো, সোনা...",
+     "hi": "अब ज़रा एक कदम चलकर देखो ना, बेटा...",
+     "en": "Now take one small step and let me hear, child..."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dida",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "tiya",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.6,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "tiya",
+     "move": "in",
+     "x": 0.44999999999999996,
+     "y": 950
+    },
+    "lead": 0.4,
+    "pause": 0.6,
+    "sfx": [],
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "tiya",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dida",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "tiya",
+      "pose": "walk",
+      "face": "happy",
+      "x": 0.6,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "tiya",
+     "move": "right",
+     "x": 0.44999999999999996,
+     "y": 950
+    },
+    "lead": 0.5,
+    "pause": 1.2,
+    "sfx": [],
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "ভালোবাসার বাঁধনে বাঁধা দুটি হূদয় কখনো দূরে সরে যায় না।",
+     "hi": "प्यार के धागों से जुड़े दो दिल कभी दूर नहीं होते।",
+     "en": "Two hearts bound by pure love can never be separated by distance."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "dida",
+      "pose": "sit_chair",
+      "face": "happy",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "tiya",
+      "pose": "sit_floor",
+      "face": "happy",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.35,
+      "y": null
+     },
+     {
+      "what": "diya",
+      "x": 0.15,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "out",
+     "x": 0.51,
+     "y": 950
+    },
+    "lead": 0.5,
+    "pause": 1.5,
+    "sfx": [],
+    "door_open": 0,
+    "min": 3.0
+   }
+  ]
+ },
+ "videos": {
+  "bn-vertical": {
+   "lang": "bn",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 118.5,
+   "resolution": "1080x1920",
+   "bytes": 33036592,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261230-01/MJ-20261230-01-bn-vertical.mp4",
+   "error": "",
+   "made": "2026-12-30T05:38:03+05:30"
+  },
+  "hi-vertical": {
+   "lang": "hi",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 118.5,
+   "resolution": "1080x1920",
+   "bytes": 33442875,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261230-01/MJ-20261230-01-hi-vertical.mp4",
+   "error": "",
+   "made": "2026-12-30T05:41:10+05:30"
+  },
+  "en-vertical": {
+   "lang": "en",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 118.5,
+   "resolution": "1080x1920",
+   "bytes": 32988374,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261230-01/MJ-20261230-01-en-vertical.mp4",
+   "error": "",
+   "made": "2026-12-30T05:44:58+05:30"
+  }
+ },
+ "errors": [],
+ "rating": {
+  "scores": {
+   "originality": 6.0,
+   "emotion": 8.0,
+   "story": 6.0,
+   "characters": 7.0,
+   "cinematic": 9.0,
+   "engagement": 7.0
+  },
+  "overall": 7.2,
+  "reason_bn": "গল্পটি অত্যন্ত প্রচলিত ও পরিচিত হলেও এর আবেগময় উপস্থাপনা এবং রূপক হিসেবে ঘুঙুরের ব্যবহার একে বেশ হৃদয়গ্রাহী করে তুলেছে। অ্যানিমেশন ও সঙ্গীতের সাথে দৃশ্যগুলো কল্পনা করলে এটি দর্শকের মনে গভীর রেখাপাত করবে। তবে প্লট হিসেবে এতে নতুনত্ব বা মোচড়ের কিছুটা অভাব রয়েছে।",
+  "by": "AI-এর নিজের মূল্যায়ন (দর্শকের রেটিং নয়)"
+ },
+ "insta": {
+  "bn": "শহরের ভিড়ে ক্লান্ত হৃদয়ের শেষ আশ্রয় কি সত্যিই চেনা শৈশব? 🪙✨\n\nনিঝুম গ্রামের বাড়িতে প্রতি সন্ধ্যায় এক বৃদ্ধা ঠাকুমা বসে থাকেন ছোট্ট রুপোর নূপুর জোড়া হাতে নিয়ে। ভাঙা মন নিয়ে শহর থেকে ফিরে আসা নাতনি কি খুঁজে পাবে তার হারিয়ে যাওয়া হাসি?\n\nশৈশবের কোন স্মৃতিটা আজও আপনাকে শান্তি দেয়? কমেন্টে জানান। 🤍\n\n#রুপোরনূপুর #BengaliShortFilm #AnimationFilm #EmotionalStory #GrandmaLove #ChildhoodMemories #BengaliCaption #HeartTouching",
+  "hi": "शहर की भागदौड़ में जब दिल टूट जाए, तो क्या गाँव की पुरानी यादें मरहम बन सकती हैं? 🪙✨\n\nगाँव के शांत कोने में, एक बूढ़ी दादी रोज़ शाम हाथों में बचपन के चांदी के घूँघरू लिए इंतज़ार करती हैं। जब उनकी पोती टूटे दिल के साथ शहर से लौटती है, तो एक अनमोल एहसास उसका इंतज़ार कर रहा होता है।\n\nक्या आपके पास भी ऐसी कोई पुरानी चीज़ है जो बचपन की याद दिलाती है? कमेंट्स में बताइए। 🤍\n\n#चांदीकेघूँघरू #ShortFilm #HindiAnimation #EmotionalStory #GrandmotherLove #ChildhoodMemories #Heartwarming #Relatable #HindiCaption",
+  "en": "Some memories never fade, no matter how far we wander... 🪙✨\n\nEvery evening, an aging grandmother sits by the door holding a pair of childhood silver anklets. When her granddaughter returns from the exhausting city with a broken heart, a quiet warmth awaits her.\n\nHave you ever felt healed by just going back home? Tell us in the comments. 🤍\n\n#SilverAnklets #AnimatedShortFilm #EmotionalStory #GrandmotherLove #HomeIsWhereTheHeartIs #ShortFilm #Heartwarming #IndieAnimation"
+ }
+}
