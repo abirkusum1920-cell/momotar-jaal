@@ -1,0 +1,1055 @@
+{
+ "id": "MJ-20261231-01",
+ "date": "2026-12-31",
+ "settings": {
+  "automation": true,
+  "formats": [
+   "vertical"
+  ],
+  "duration": 120,
+  "genre": "mixed",
+  "idea": "",
+  "relation": "father and son"
+ },
+ "script": {
+  "title": {
+   "bn": "কাঠের পাখি",
+   "hi": "लकड़ी की चिड़िया",
+   "en": "The Wooden Bird"
+  },
+  "synopsis_en": "An aging woodcarver father saves every penny to send his son to study in the city, holding onto a small wooden sparrow they carved together. Years of silence and hardship leave the father heartbroken, until his son returns with a tearful surprise that honors his father's sacrifices.",
+  "synopsis_bn": "এক বৃদ্ধ কাঠ খোদাইকারী বাবা তার ছেলেকে শহরে পড়াশোনা করাতে নিজের সর্বস্ব বিলিয়ে দেন, আর আঁকড়ে থাকেন তাদের একসাথে বানানো একটি ছোট কাঠের পাখি। বছরের পর বছর নীরবতা ও কষ্টের পর, ছেলে একদিন এক অশ্রুসজল চমক নিয়ে ফিরে এসে বাবার ত্যাগের মর্যাদা দেয়।",
+  "cast": {
+   "baba_young": {
+    "name": {
+     "bn": "বাবা",
+     "hi": "बाबा",
+     "en": "Father"
+    },
+    "age": "adult",
+    "gender": "m",
+    "color": "#5c3a21",
+    "cloth": "kurta",
+    "seed": 1
+   },
+   "khoka": {
+    "name": {
+     "bn": "খোকন",
+     "hi": "खोकन",
+     "en": "Khokan"
+    },
+    "age": "child",
+    "gender": "m",
+    "color": "#d97736",
+    "cloth": "shirt",
+    "seed": 2
+   },
+   "baba": {
+    "name": {
+     "bn": "বাবা",
+     "hi": "बाबा",
+     "en": "Father"
+    },
+    "age": "old",
+    "gender": "m",
+    "color": "#6b7280",
+    "cloth": "kurta",
+    "seed": 3
+   },
+   "somnath": {
+    "name": {
+     "bn": "সোমনাথ",
+     "hi": "सोमनाथ",
+     "en": "Somnath"
+    },
+    "age": "adult",
+    "gender": "m",
+    "color": "#1e3a8a",
+    "cloth": "shirt",
+    "seed": 4
+   }
+  },
+  "scenes": [
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "তুই আর কাঠের পাখির গল্প শুনতে চাস না... তাই না?",
+     "hi": "तू अब लकड़ी की चिड़िया की कहानी नहीं सुनता...",
+     "en": "You don't listen to bird stories anymore... do you?"
+    },
+    "emotion": "sad",
+    "set": "bedroom",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "hold",
+      "face": "sad",
+      "x": 0.4,
+      "prop": "photo",
+      "photo_of": "khoka",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.7,
+      "y": null
+     },
+     {
+      "what": "diya",
+      "x": 0.7,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "baba",
+     "move": "in"
+    },
+    "sfx": [
+     "rain"
+    ],
+    "lead": 1.0,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba_young",
+    "line": {
+     "bn": "দেখ খোকন, এই কাঠের পাখির ডানা কিন্তু খুব শক্ত!",
+     "hi": "देखो खोकन, इस लकड़ी की चिड़िया के पंख मज़बूत हैं!",
+     "en": "Look Khokan, this wooden bird's wings are very strong!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "baba_young",
+      "pose": "sit_floor",
+      "face": "happy",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "khoka",
+      "pose": "sit_floor",
+      "face": "happy",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "khoka",
+    "line": {
+     "bn": "বাবা! বড় হয়ে আমি তোমাকে আসল বিমানে উড়িয়ে নেব!",
+     "hi": "बाबा! बड़ा होकर मैं तुम्हें असली जहाज़ में उड़ाऊँगा!",
+     "en": "Baba! When I grow up, I'll fly you in a plane!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "baba_young",
+      "pose": "sit_floor",
+      "face": "happy",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "khoka",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "khoka",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba_young",
+    "line": {
+     "bn": "আমি কোথায় যাব রে? আমার আকাশ তো তুই!",
+     "hi": "मैं कहाँ जाऊँगा? मेरा आसमान तो तू ही है!",
+     "en": "Where would I go? My sky is only you!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "baba_young",
+      "pose": "kneel_hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "khoka",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "baba_young",
+     "move": "out",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba_young",
+    "line": {
+     "bn": "আর অল্প কিছুদিন... তোর শহরের কলেজের ফি হয়ে যাবে।",
+     "hi": "बस कुछ दिन और... तेरे शहर के कॉलेज की फ़ीस हो जाएगी।",
+     "en": "Just a few more days... your city college fee will be ready."
+    },
+    "emotion": "tired",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "baba_young",
+      "pose": "sit_chair",
+      "face": "tired",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.4,
+      "y": null
+     },
+     {
+      "what": "table",
+      "x": 0.12,
+      "y": null
+     },
+     {
+      "what": "diya",
+      "x": 0.6,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "baba_young",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.0,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "khoka",
+    "line": {
+     "bn": "তোমার হাত কেটে গেছে বাবা... আর কাজ করো না!",
+     "hi": "तुम्हारा हाथ कट गया बाबा... अब और काम मत करो!",
+     "en": "Your hand is hurt, Baba... please stop working late!"
+    },
+    "emotion": "worried",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "baba_young",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.38,
+      "bruise": true,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "khoka",
+      "pose": "hold",
+      "face": "worried",
+      "x": 0.66,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.38,
+      "y": null
+     },
+     {
+      "what": "table",
+      "x": 0.12,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "khoka",
+     "move": "in",
+     "x": 0.52,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba_young",
+    "line": {
+     "bn": "তুই শুধু মন দিয়ে পড়বি... বাবার কষ্ট হয় না।",
+     "hi": "तू बस मन लगाकर पढ़ना... बाबा को दर्द नहीं होता।",
+     "en": "You just focus on studying... your Baba feels no pain."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "baba_young",
+      "pose": "wipe",
+      "face": "happy",
+      "x": 0.38,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "khoka",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.66,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.38,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "baba_young",
+     "move": "in",
+     "x": 0.52,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "somnath",
+    "line": {
+     "bn": "আমি যাচ্ছি বাবা... কাজ পেলে তোমাকে টাকা পাঠাব।",
+     "hi": "मैं जा रहा हूँ बाबा... काम मिलते ही पैसे भेजूँगा।",
+     "en": "I am leaving, Baba... I'll send money once I get work."
+    },
+    "emotion": "sad",
+    "set": "station",
+    "time": "day",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "somnath",
+      "pose": "pull_bag",
+      "face": "sad",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "suitcase",
+      "x": 0.72,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "somnath",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [
+     "train"
+    ],
+    "lead": 1.0,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "টাকা চাই না রে... তুই শুধু চিঠি দিস।",
+     "hi": "पैसे नहीं चाहिए... तू बस चिट्ठी लिखना।",
+     "en": "I don't want money... just write to me sometimes."
+    },
+    "emotion": "cry",
+    "set": "station",
+    "time": "day",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "reach",
+      "face": "cry",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "somnath",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "suitcase",
+      "x": 0.72,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "baba",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "আজও কি খোকনের ফোন এল না?",
+     "hi": "क्या आज भी खोकन का फोन नहीं आया?",
+     "en": "Did Khokan not call today either?"
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.4,
+      "y": null
+     },
+     {
+      "what": "table",
+      "x": 0.65,
+      "y": null
+     },
+     {
+      "what": "phone",
+      "x": 0.65,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "baba",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.2,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "somnath",
+    "line": {
+     "bn": "বাবাকে মুখ দেখাব কী করে... কাজ তো পেলাম না...",
+     "hi": "बाबा को मुँह कैसे दिखाऊँ... नौकरी जो नहीं मिली...",
+     "en": "How do I face Baba... I haven't found a job..."
+    },
+    "emotion": "cry",
+    "set": "office",
+    "time": "night",
+    "actors": [
+     {
+      "who": "somnath",
+      "pose": "sit_chair",
+      "face": "cry",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.5,
+      "y": null
+     },
+     {
+      "what": "table",
+      "x": 0.12,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "somnath",
+     "move": "in"
+    },
+    "sfx": [
+     "rain"
+    ],
+    "lead": 1.0,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "তোর খোদাই করা পাখিটা... অধুরাই রয়ে গেল রে...",
+     "hi": "तेरी बनाई चिड़िया... अधूरी ही रह गई...",
+     "en": "Your carved wooden bird... remains unfinished forever..."
+    },
+    "emotion": "tired",
+    "set": "bedroom",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "lie",
+      "face": "tired",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.75,
+      "y": null
+     },
+     {
+      "what": "letter",
+      "x": 0.75,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "baba",
+     "move": "in"
+    },
+    "sfx": [
+     "rain"
+    ],
+    "lead": 1.0,
+    "pause": 1.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "sad",
+    "set": "bedroom",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "lie",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.75,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": null,
+     "move": "out"
+    },
+    "sfx": [
+     "rain"
+    ],
+    "lead": 0.5,
+    "pause": 2.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "somnath",
+    "line": {
+     "bn": "বাবা! আমি ফিরে এসেছি... দরজাটা খোলো!",
+     "hi": "बाबा! मैं वापस आ गया... दरवाज़ा खोलो!",
+     "en": "Baba! I have come back... please open the door!"
+    },
+    "emotion": "cry",
+    "set": "doorway",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "somnath",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.65,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "suitcase",
+      "x": 0.4,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "somnath",
+     "move": "in"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "door_open": 1,
+    "lead": 0.8,
+    "pause": 1.0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "তুই... এতদিন কোথায় ছিলি রে খোকন?",
+     "hi": "तू... इतने दिन कहाँ था खोकन?",
+     "en": "You... where were you all these days, Khokan?"
+    },
+    "emotion": "surprised",
+    "set": "home",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "stand",
+      "face": "surprised",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "somnath",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.68,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "baba",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.6,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "somnath",
+    "line": {
+     "bn": "তোমার শেখানো কাঠের নকশা দিয়েই চাকরি পেয়েছি বাবা!",
+     "hi": "तुम्हारी सिखाई लकड़ी की कला से नौकरी मिल गई बाबा!",
+     "en": "I got a design job using the craft you taught me, Baba!"
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "somnath",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.68,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "somnath",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "somnath",
+    "line": {
+     "bn": "আমি আর কোনোদিন তোমাকে একা ফেলে যাব না।",
+     "hi": "मैं अब कभी तुम्हें अकेला छोड़कर नहीं जाऊँगा।",
+     "en": "I will never leave you alone again, Baba."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "kneel_hug",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "somnath",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.5,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "baba",
+    "line": {
+     "bn": "আমার পাখি শেষ পর্যন্ত ঘরে ফিরে এল...",
+     "hi": "मेरी चिड़िया आखिरकार घर लौट आई...",
+     "en": "My bird has finally returned home..."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "wipe",
+      "face": "happy",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "somnath",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.68,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "baba",
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 1.4,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "somnath",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "sit_floor",
+      "face": "happy",
+      "x": 0.36,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "somnath",
+      "pose": "sit_floor",
+      "face": "happy",
+      "x": 0.64,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "out",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 0.5,
+    "pause": 2.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "ভালোবাসা কোনো দূরত্ব বোঝে না, সে শুধু ঘরে ফেরার পথ চেনে।",
+     "hi": "प्यार दूरी नहीं जानता, वह बस वापस लौटने का रास्ता जानता है।",
+     "en": "Love knows no distance, it only knows the way back home."
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "baba",
+      "pose": "sit_floor",
+      "face": "happy",
+      "x": 0.36,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "somnath",
+      "pose": "sit_floor",
+      "face": "happy",
+      "x": 0.64,
+      "flip": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "out",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "off_screen": true,
+    "lead": 1.0,
+    "pause": 2.0,
+    "door_open": 0,
+    "min": 3.0
+   }
+  ]
+ },
+ "videos": {
+  "bn-vertical": {
+   "lang": "bn",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 118.6,
+   "resolution": "1080x1920",
+   "bytes": 34029712,
+   "voice": "Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261231-01/MJ-20261231-01-bn-vertical.mp4",
+   "error": "",
+   "made": "2026-12-31T05:41:02+05:30"
+  },
+  "hi-vertical": {
+   "lang": "hi",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 126.5,
+   "resolution": "1080x1920",
+   "bytes": 34658219,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261231-01/MJ-20261231-01-hi-vertical.mp4",
+   "error": "",
+   "made": "2026-12-31T05:44:55+05:30"
+  },
+  "en-vertical": {
+   "lang": "en",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 119.8,
+   "resolution": "1080x1920",
+   "bytes": 33752153,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20261231-01/MJ-20261231-01-en-vertical.mp4",
+   "error": "",
+   "made": "2026-12-31T05:55:03+05:30"
+  }
+ },
+ "errors": [],
+ "rating": {
+  "scores": {
+   "originality": 4.0,
+   "emotion": 6.0,
+   "story": 5.0,
+   "characters": 5.0,
+   "cinematic": 7.0,
+   "engagement": 6.0
+  },
+  "overall": 5.5,
+  "reason_bn": "গল্পটি অত্যন্ত পরিচিত এবং গতানুগতিক পারিবারিক আবেগ নির্ভর হওয়ায় এতে নতুনত্বের অভাব রয়েছে। তবে কাঠের পাখির রূপক এবং অ্যানিমেশনের দৃশ্যগত সম্ভাবনার কারণে এর আবেগিক দিকটি কার্যকর হয়েছে। সার্বিকভাবে এটি একটি সাধারণ কিন্তু হৃদয়স্পর্শী গল্প।",
+  "by": "AI-এর নিজের মূল্যায়ন (দর্শকের রেটিং নয়)"
+ },
+ "insta": {
+  "bn": "একটি কাঠের পাখি আর এক বাবার নিঃশব্দ আত্মত্যাগ... 💔\n\nনিজের সবটুকু সম্বল উজাড় করে ছেলেকে শহরে পাঠিয়েছিলেন এক বৃদ্ধ বাবা। বছরের পর বছর একাকী অপেক্ষা আর নিস্তব্ধতা একটু একটু করে ভেঙে দিচ্ছিল তাঁর হৃদয়। কিন্তু ভালোবাসার বাঁধন কি সত্যিই সময়ের সাথে হারিয়ে যায়?\n\nআপনার জীবনের সাফল্যের পেছনে কার আত্মত্যাগ সবচেয়ে বেশি? কমেন্টে জানান। 👇\n\n#কাঠেরপাখি #TheWoodenBird #FatherSonBond #EmotionalAnimation #ShortFilm #BengaliReels #FatherSacrifice #AnimatedShort",
+  "hi": "क्या बच्चों के सपनों की उड़ान में पिता के बलिदान पीछे छूट जाते हैं? 💔\n\nपाई-पाई जोड़कर बेटे को शहर भेजा, और पास रह गई बस एक छोटी सी नक्काशीदार चिड़िया। बरसों की खामोशी और इंतज़ार ने उस बूढ़े पिता की उम्मीदें तोड़ दी थीं। पर क्या एक औलाद अपने पिता के निस्वार्थ प्रेम को कभी भूल सकती है?\n\nआपकी कामयाबी के पीछे आपके पिता का कौन सा त्याग सबसे बड़ा रहा है? हमें कमेंट्स में बताएं। 👇\n\n#लकड़ीकीचिड़िया #TheWoodenBird #FatherLove #HindiAnimation #EmotionalReels #ShortFilm #HeartTouchingStory #AnimationFilm",
+  "en": "How much is a father willing to sacrifice just to see his child fly? 💔\n\nHe gave every penny he had to send his son away, holding tight to a tiny wooden sparrow carved in love. Years of silence and loneliness slowly broke the old man’s heart. But can a child truly forget the hands that built their future?\n\nWhen was the last time you thanked your parents for their silent sacrifices? Tell us in the comments below. 👇\n\n#TheWoodenBird #EmotionalAnimation #FatherSonBond #AnimatedShort #ShortFilm #FatherLove #HeartTouchingStory #IndieAnimation"
+ }
+}
