@@ -1,0 +1,1017 @@
+{
+ "id": "MJ-20270101-01",
+ "date": "2027-01-01",
+ "settings": {
+  "automation": true,
+  "formats": [
+   "vertical"
+  ],
+  "duration": 120,
+  "genre": "mixed",
+  "idea": "",
+  "relation": "mother and daughter"
+ },
+ "script": {
+  "title": {
+   "bn": "না-পাঠানো চিঠি",
+   "hi": "अनभेजा ख़त",
+   "en": "The Unsent Letter"
+  },
+  "synopsis_en": "A poor mother spent her life cleaning houses to fund her daughter's medical education, holding onto a precious childhood promise scribbled on a piece of paper. Years later, after city life drifts them apart, a rainy evening brings the daughter back to discover what truly sustained her mother's heart.",
+  "synopsis_bn": "মেয়ের ডাক্তারি পড়ার খরচ জোগাতে এক মা সারা জীবন লোকের বাড়ি কাজ করেছেন, আঁকড়ে ধরেছেন ছোটবেলায় মেয়ের লেখা এক টুকরো চিঠি। বহু বছর পর শহরের ব্যস্ততা পেরিয়ে এক বৃষ্টির সন্ধ্যায় বাড়ি ফিরে মেয়ে বুঝতে পারে মায়ের নীরব ভালোবাসার গভীরতা।",
+  "cast": {
+   "aarti_young": {
+    "name": {
+     "bn": "আরতি",
+     "hi": "आरती",
+     "en": "Aarti"
+    },
+    "age": "adult",
+    "gender": "f",
+    "color": "#c53030",
+    "blouse": "#742a2a",
+    "seed": 11
+   },
+   "rupa_child": {
+    "name": {
+     "bn": "রূপা",
+     "hi": "रूपा",
+     "en": "Rupa"
+    },
+    "age": "child",
+    "gender": "f",
+    "color": "#ecc94b",
+    "cloth": "frock",
+    "seed": 12
+   },
+   "aarti": {
+    "name": {
+     "bn": "আরতি",
+     "hi": "आरती",
+     "en": "Aarti"
+    },
+    "age": "old",
+    "gender": "f",
+    "color": "#a0aec0",
+    "blouse": "#4a5568",
+    "glasses": false,
+    "seed": 13
+   },
+   "rupa": {
+    "name": {
+     "bn": "রূপা",
+     "hi": "रूपा",
+     "en": "Rupa"
+    },
+    "age": "adult",
+    "gender": "f",
+    "color": "#319795",
+    "blouse": "#234e52",
+    "seed": 14
+   }
+  },
+  "scenes": [
+   {
+    "speaker": "rupa_child",
+    "line": {
+     "bn": "মা, এই চিঠিটা খোলো! তোমার জন্য লিখেছি!",
+     "hi": "माँ, यह ख़त खोलो! तुम्हारे लिए लिखा है!",
+     "en": "Ma, open this letter! I wrote it for you!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "rupa_child",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "aarti_young",
+      "pose": "sit_floor",
+      "face": "surprised",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "letter",
+      "x": 0.48,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "rupa_child",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 1.2,
+    "pause": 0.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "aarti_young",
+    "line": {
+     "bn": "বড় হয়ে তুই সত্যিই আমাকে রাজরানী করবি?",
+     "hi": "बड़ी होकर क्या सच में मुझे रानी बनाएगी?",
+     "en": "When you grow up, will you make me a queen?"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "rupa_child",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "aarti_young",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "aarti_young",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.8,
+    "pause": 0.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rupa_child",
+    "line": {
+     "bn": "মা, এত রাতেও কাজ করছ? চলো ঘুমোবে।",
+     "hi": "माँ, इतनी रात को भी काम? चलो सो जाओ।",
+     "en": "Ma, working so late? Come to sleep now."
+    },
+    "emotion": "worried",
+    "set": "kitchen",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "rupa_child",
+      "pose": "stand",
+      "face": "worried",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "aarti_young",
+      "pose": "sit_floor",
+      "face": "tired",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.5,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "rupa_child",
+     "move": "left",
+     "x": 0.49,
+     "y": 950
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.0,
+    "pause": 0.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "aarti_young",
+    "line": {
+     "bn": "তোর পড়ার খরচ জোগাড় করতে হবে তো, মা।",
+     "hi": "तुम्हारी पढ़ाई का इंतज़ाम तो करना है ना, बिटिया।",
+     "en": "I have to manage your school fees, my child."
+    },
+    "emotion": "calm",
+    "set": "kitchen",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "aarti_young",
+      "pose": "kneel_hug",
+      "face": "calm",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "rupa_child",
+      "pose": "hug",
+      "face": "sad",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.2,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "aarti_young",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.6,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rupa",
+    "line": {
+     "bn": "শহরে যাচ্ছি মা, প্রথম মাইনে পেয়েই তোমায় নিয়ে যাব!",
+     "hi": "शहर जा रही हूँ माँ, पहली तनख्वाह पर तुम्हें ले जाऊँगी!",
+     "en": "Going to the city, Ma! I'll bring you soon!"
+    },
+    "emotion": "happy",
+    "set": "doorway",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "rupa",
+      "pose": "pull_bag",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "aarti_young",
+      "pose": "stand",
+      "face": "worried",
+      "x": 0.7,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "suitcase",
+      "x": 0.25,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "rupa",
+     "move": "right",
+     "x": 0.55,
+     "y": 950
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "door_open": 1,
+    "lead": 1.0,
+    "pause": 0.5,
+    "min": 3.0
+   },
+   {
+    "speaker": "aarti_young",
+    "line": {
+     "bn": "নিজের খেয়াল রাখিস রুপা... পেট ভরে খাস কিন্তু।",
+     "hi": "अपना ख़याल रखना रूपा... वक्त पर खा लेना।",
+     "en": "Take care, Rupa... eat your meals on time."
+    },
+    "emotion": "sad",
+    "set": "doorstep",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "aarti_young",
+      "pose": "wipe",
+      "face": "sad",
+      "x": 0.67,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "aarti_young",
+     "move": "in"
+    },
+    "sfx": [
+     "wind"
+    ],
+    "door_open": 1,
+    "lead": 0.6,
+    "pause": 1.0,
+    "min": 3.0
+   },
+   {
+    "speaker": "aarti",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "aarti",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.52,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "chair",
+      "x": 0.52,
+      "y": null
+     },
+     {
+      "what": "phone",
+      "x": 0.12,
+      "y": null
+     },
+     {
+      "what": "clock",
+      "x": 0.75,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": "aarti",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.5,
+    "pause": 1.5,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "aarti",
+    "line": {
+     "bn": "রুপা? তুই ভালো আছিস মা? কেমন আছিস?",
+     "hi": "रूपा? तू ठीक है ना? कैसी है बच्चा?",
+     "en": "Rupa? Are you alright? How are you, child?"
+    },
+    "emotion": "worried",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "aarti",
+      "pose": "phone",
+      "face": "worried",
+      "x": 0.5,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.2,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "aarti",
+     "move": "in"
+    },
+    "sfx": [
+     "phone"
+    ],
+    "lead": 0.8,
+    "pause": 0.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rupa",
+    "line": {
+     "bn": "মা, এখন নয়... হাসপাতালে প্রচণ্ড চাপ, পরে করব।",
+     "hi": "माँ, अभी नहीं... अस्पताल में बहुत भीड़ है, बाद में।",
+     "en": "Ma, not now... hospital is too busy, later."
+    },
+    "emotion": "tired",
+    "set": "hospital",
+    "time": "night",
+    "actors": [
+     {
+      "who": "rupa",
+      "pose": "phone",
+      "face": "tired",
+      "x": 0.48,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "rupa",
+     "move": "out"
+    },
+    "sfx": [],
+    "lead": 0.5,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "aarti",
+    "line": {
+     "bn": "হ্যালো? রূপা?... ফোনটা কেটে দিল?",
+     "hi": "हैलो? रूपा?... क्या फोन कट गया?",
+     "en": "Hello? Rupa?... Did she hang up?"
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "aarti",
+      "pose": "hold",
+      "face": "sad",
+      "x": 0.5,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.12,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "aarti",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 0.7,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "aarti",
+    "line": {
+     "bn": "অনেক দিন তোকে দেখিনি রে... খুব ইচ্ছে করে...",
+     "hi": "बहुत दिन हो गए तुझे देखे... मन तरसता है...",
+     "en": "Haven't seen you in so long... I miss you..."
+    },
+    "emotion": "cry",
+    "set": "bedroom",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "aarti",
+      "pose": "lie",
+      "face": "cry",
+      "x": 0.45,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "letter",
+      "x": 0.55,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "aarti",
+     "move": "in"
+    },
+    "sfx": [
+     "rain"
+    ],
+    "lead": 1.0,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rupa",
+    "line": {
+     "bn": "মায়ের শরীর খারাপ?... ও ভগবান, আমি কী করলাম!",
+     "hi": "माँ की तबियत ख़राब है?... हे भगवान, मैंने क्या किया!",
+     "en": "Ma is sick?... Oh God, what have I done!"
+    },
+    "emotion": "worried",
+    "set": "street",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "rupa",
+      "pose": "phone",
+      "face": "worried",
+      "x": 0.48,
+      "prop": "phone",
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "rupa",
+     "move": "in"
+    },
+    "sfx": [
+     "rain",
+     "sob"
+    ],
+    "lead": 0.6,
+    "pause": 0.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rupa",
+    "line": {
+     "bn": "আর একটাও দেরি নয়... বাড়ি পৌঁছতেই হবে।",
+     "hi": "अब और देर नहीं... घर पहुँचना ही होगा।",
+     "en": "No more delay... I must reach home."
+    },
+    "emotion": "worried",
+    "set": "station",
+    "time": "rain",
+    "actors": [
+     {
+      "who": "rupa",
+      "pose": "run",
+      "face": "worried",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "suitcase",
+      "x": 0.35,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "rupa",
+     "move": "right"
+    },
+    "sfx": [
+     "running",
+     "train"
+    ],
+    "lead": 0.5,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rupa",
+    "line": {
+     "bn": "মা! দরজা খোলো মা! আমি এসেছি!",
+     "hi": "माँ! दरवाज़ा खोलो माँ! मैं आ गई!",
+     "en": "Ma! Open the door, Ma! I am here!"
+    },
+    "emotion": "cry",
+    "set": "doorstep",
+    "time": "night",
+    "actors": [
+     {
+      "who": "rupa",
+      "pose": "reach",
+      "face": "cry",
+      "x": 0.42,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "suitcase",
+      "x": 0.18,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "rupa",
+     "move": "in"
+    },
+    "sfx": [
+     "thud",
+     "rain"
+    ],
+    "door_open": 0,
+    "lead": 0.8,
+    "pause": 0.5,
+    "min": 3.0
+   },
+   {
+    "speaker": "aarti",
+    "line": {
+     "bn": "রুপা?... সত্যি তুই এসেছিস রে বাছা?",
+     "hi": "रूपा?... क्या सच में तू आई है मेरी बच्ची?",
+     "en": "Rupa?... Is it really you, my child?"
+    },
+    "emotion": "surprised",
+    "set": "doorway",
+    "time": "night",
+    "actors": [
+     {
+      "who": "aarti",
+      "pose": "stand",
+      "face": "surprised",
+      "x": 0.38,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "rupa",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.72,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "aarti",
+     "move": "in",
+     "x": 0.55,
+     "y": 950
+    },
+    "sfx": [
+     "wind"
+    ],
+    "door_open": 1,
+    "lead": 1.0,
+    "pause": 0.6,
+    "min": 3.0
+   },
+   {
+    "speaker": "rupa",
+    "line": {
+     "bn": "তুমি... তুমি এখনও আমার সেই ছোটবেলার চিঠিটা রেখেছ?",
+     "hi": "तुमने... तुमने अब भी मेरा बचपन का ख़त रखा है?",
+     "en": "You... you still kept my childhood letter?"
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "rupa",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "aarti",
+      "pose": "hold",
+      "face": "sad",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "letter",
+      "x": 0.65,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "rupa",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.8,
+    "pause": 0.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "aarti",
+    "line": {
+     "bn": "এটাই তো আমার সম্বল... তোর ভালোবাসা যে এতে।",
+     "hi": "यही तो मेरी पूँजी है... इसमें तेरा प्यार है।",
+     "en": "This is all I had... your love is inside."
+    },
+    "emotion": "calm",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "rupa",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "aarti",
+      "pose": "open_arms",
+      "face": "calm",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.15,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "aarti",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.7,
+    "pause": 0.7,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "rupa",
+    "line": {
+     "bn": "আমাকে ক্ষমা করো মা... আর কখনো তোমায় ছাড়ব না।",
+     "hi": "मुझे माफ़ कर दो माँ... अब कभी तुम्हें नहीं छोड़ूँगी।",
+     "en": "Forgive me, Ma... I will never leave you again."
+    },
+    "emotion": "cry",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "rupa",
+      "pose": "kneel_hug",
+      "face": "cry",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "aarti",
+      "pose": "hug",
+      "face": "cry",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.8,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "aarti",
+    "line": {
+     "bn": "তোর কোলে মাথা রেখেছি... আমি যে রাজরানী রে।",
+     "hi": "तू मेरे पास है... मैं तो सच में रानी हूँ।",
+     "en": "You are with me... I truly am a queen."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "rupa",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "aarti",
+      "pose": "kneel_hug",
+      "face": "happy",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.2,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "aarti",
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [],
+    "lead": 0.7,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "মায়ের ভালোবাসার চেয়ে বড় কোনো আশ্রয় এই সংসারে আর নেই।",
+     "hi": "माँ के आँचल से बड़ा कोई सुकून इस दुनिया में नहीं।",
+     "en": "No shelter in this world is greater than a mother's embrace."
+    },
+    "emotion": "calm",
+    "set": "courtyard",
+    "time": "day",
+    "actors": [
+     {
+      "who": "rupa",
+      "pose": "sit_floor",
+      "face": "happy",
+      "x": 0.34,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "aarti",
+      "pose": "sit_floor",
+      "face": "happy",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "out",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 1.2,
+    "pause": 1.8,
+    "door_open": 0,
+    "min": 3.0
+   }
+  ]
+ },
+ "videos": {
+  "bn-vertical": {
+   "lang": "bn",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 118.8,
+   "resolution": "1080x1920",
+   "bytes": 34473840,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20270101-01/MJ-20270101-01-bn-vertical.mp4",
+   "error": "",
+   "made": "2027-01-01T05:43:48+05:30"
+  },
+  "hi-vertical": {
+   "lang": "hi",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 118.6,
+   "resolution": "1080x1920",
+   "bytes": 34023746,
+   "voice": "Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20270101-01/MJ-20270101-01-hi-vertical.mp4",
+   "error": "",
+   "made": "2027-01-01T05:50:39+05:30"
+  },
+  "en-vertical": {
+   "lang": "en",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 118.5,
+   "resolution": "1080x1920",
+   "bytes": 33990700,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20270101-01/MJ-20270101-01-en-vertical.mp4",
+   "error": "",
+   "made": "2027-01-01T05:55:17+05:30"
+  }
+ },
+ "errors": [],
+ "rating": {
+  "scores": {
+   "originality": 3.0,
+   "emotion": 6.0,
+   "story": 4.0,
+   "characters": 4.0,
+   "cinematic": 6.0,
+   "engagement": 5.0
+  },
+  "overall": 4.7,
+  "reason_bn": "গল্পটির মূল ভাবনা অত্যন্ত চেনা এবং মেলোড্রামাটিক, যেখানে নতুন কোনো উদ্ভাবনী উপাদান নেই। ব্যস্ততা ও মায়ের প্রতি অবহেলার পুরোনো ছকটি বেশ দ্রুত শেষ করা হয়েছে। তবে অ্যানিমেশন ও ব্যাকগ্রাউন্ড মিউজিকের কারণে এটি কিছুটা আবেগ সৃষ্টি করতে পারে।",
+  "by": "AI-এর নিজের মূল্যায়ন (দর্শকের রেটিং নয়)"
+ },
+ "insta": {
+  "bn": "একটা ছেঁড়া কাগজের টুকরোয় লুকিয়ে ছিল এক মায়ের সারা জীবনের লড়াই... 🥺💔\n\nপরের বাড়িতে কাজ করে মেয়েকে ডাক্তার বানিয়েছিলেন তিনি। কিন্তু ব্যস্ত শহরের ভিড়ে দূরত্ব বাড়তেই, এক বৃষ্টিভেজা সন্ধ্যায় বদলে গেল সব কিছু।\n\nকাজের ব্যস্ততায় শেষ কবে মায়ের খোঁজ নিয়েছিলেন?\n#নাপাঠানোচিঠি #ShortFilm #BengaliAnimation #MotherLove #EmotionalReels #Maa #AnimationShort #BanglaReels #HeartTouching",
+  "hi": "कागज़ के एक छोटे से टुकड़े में सिमटी थी एक माँ की पूरी कायनात... 🥺💔\n\nदिन-रात दूसरों के घरों में काम करके उसने अपनी बेटी को डॉक्टर बनाया। वक्त के साथ शहर की भीड़ ने दोनों को दूर कर दिया, जब तक कि उस तूफानी बारिश ने दरवाज़ा नहीं खटखटाया।\n\nआखिरी बार आपने अपनी माँ को कब बताया था कि वो आपके लिए क्या मायने रखती हैं?\n#अनभेजाख़त #ShortFilm #EmotionalAnimation #Maa #MotherLove #HindiReels #AnimationVideo #HeartTouching #ReelsIndia",
+  "en": "A faded piece of paper held a mother’s entire world together... 🥺💔\n\nShe scrubbed floors day and night so her daughter could hold a stethoscope. But as city life pulled them apart, one rainy evening brought back every forgotten emotion.\n\nWhen was the last time you took a moment just to call your mother?\n#TheUnsentLetter #EmotionalAnimation #ShortFilm #MotherLove #Heartwarming #AnimationReels #FamilyLove #IndieAnimation"
+ }
+}
