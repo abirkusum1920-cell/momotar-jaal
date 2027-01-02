@@ -1,0 +1,980 @@
+{
+ "id": "MJ-20270102-01",
+ "date": "2027-01-02",
+ "settings": {
+  "automation": true,
+  "formats": [
+   "vertical"
+  ],
+  "duration": 120,
+  "genre": "mixed",
+  "idea": "",
+  "relation": "a teacher and a poor student"
+ },
+ "script": {
+  "title": {
+   "bn": "ভাঙা কলম",
+   "hi": "टूटी कलम",
+   "en": "The Broken Pen"
+  },
+  "synopsis_en": "An impoverished village teacher gives his only prized fountain pen to a destitute student so he can sit for his exams. After a decade of painful silence and village taunts, the boy returns with the cherished pen to honor the teacher who altered his destiny.",
+  "synopsis_bn": "এক দরিদ্র গ্রাম্য শিক্ষক তাঁর একমাত্র সাধের ফাউন্টেন পেনটি এক অভাবী ছাত্রের হাতে তুলে দেন যাতে সে পরীক্ষায় বসতে পারে। এক দশকের নীরবতা ও অপবাদের পর, সেই ছাত্র ফিরে আসে শিক্ষকের ঋণ ও স্নেহের সম্মান জানাতে।",
+  "cast": {
+   "sir_old": {
+    "name": {
+     "bn": "বিকাশ মাস্টার",
+     "hi": "बिकाश मास्टर",
+     "en": "Bikash Sir"
+    },
+    "age": "old",
+    "gender": "m",
+    "color": "#c2b69d",
+    "cloth": "kurta",
+    "glasses": true,
+    "seed": 11
+   },
+   "sir_young": {
+    "name": {
+     "bn": "বিকাশ মাস্টার",
+     "hi": "बिकाश मास्टर",
+     "en": "Bikash Sir"
+    },
+    "age": "adult",
+    "gender": "m",
+    "color": "#d5ccb6",
+    "cloth": "kurta",
+    "glasses": true,
+    "seed": 12
+   },
+   "subhash_child": {
+    "name": {
+     "bn": "সুভাষ",
+     "hi": "सुभाष",
+     "en": "Subhash"
+    },
+    "age": "child",
+    "gender": "m",
+    "color": "#e0dacb",
+    "cloth": "shirt",
+    "seed": 13
+   },
+   "subhash_adult": {
+    "name": {
+     "bn": "সুভাষ",
+     "hi": "सुभाष",
+     "en": "Subhash"
+    },
+    "age": "adult",
+    "gender": "m",
+    "color": "#2c3e50",
+    "cloth": "coat",
+    "seed": 14
+   }
+  },
+  "scenes": [
+   {
+    "speaker": "sir_old",
+    "line": {
+     "bn": "সুভাষ... তোর এই ভাঙা কলমটা আজও ফেলে দিতে পারিনি।",
+     "hi": "सुभाष... तेरी यह टूटी कलम आज भी नहीं फेंक सका।",
+     "en": "Subhash... I still could not throw away your broken pen."
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "sit_chair",
+      "face": "sad",
+      "x": 0.45,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.12,
+      "y": null
+     },
+     {
+      "what": "diya",
+      "x": 0.3,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "close",
+     "on": "sir_old",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.0,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "subhash_child",
+    "line": {
+     "bn": "মাস্টারমশাই, বাবার টাকা নেই... আমি আর পরীক্ষা দেব না।",
+     "hi": "मास्टरजी, पिता के पास पैसे नहीं... मैं परीक्षा नहीं दूँगा।",
+     "en": "Masterji, father has no money... I won't take the exam."
+    },
+    "emotion": "cry",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "sir_young",
+      "pose": "stand",
+      "face": "worried",
+      "x": 0.35,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "subhash_child",
+      "pose": "wipe",
+      "face": "cry",
+      "x": 0.65,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "schoolbag",
+      "x": 0.68,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "subhash_child",
+     "move": "in",
+     "x": 0.5,
+     "y": 950
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.6,
+    "pause": 0.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "sir_young",
+    "line": {
+     "bn": "চুপ একদম! এই কলমটা নে, নিজের ভাগ্য নিজে লেখ!",
+     "hi": "बिल्कुल चुप! यह कलम ले, अपनी तक़दीर खुद लिख!",
+     "en": "Quiet now! Take this pen, write your own destiny!"
+    },
+    "emotion": "worried",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "sir_young",
+      "pose": "reach",
+      "face": "calm",
+      "x": 0.36,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "subhash_child",
+      "pose": "hold",
+      "face": "surprised",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "sir_young",
+     "move": "in",
+     "x": 0.505,
+     "y": 950
+    },
+    "sfx": [
+     "wind"
+    ],
+    "lead": 0.5,
+    "pause": 0.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "subhash_child",
+    "line": {
+     "bn": "আমি অনেক বড় মানুষ হয়ে এই কলম ফেরাতে আসব!",
+     "hi": "मैं बहुत बड़ा आदमी बनकर यह कलम लौटाने आऊँगा!",
+     "en": "I will become a great man and return this pen!"
+    },
+    "emotion": "happy",
+    "set": "courtyard",
+    "time": "memory",
+    "actors": [
+     {
+      "who": "subhash_child",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.5,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "subhash_child",
+     "move": "in"
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 0.5,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "sir_old",
+    "line": {
+     "bn": "কত বছর কেটে গেল... শহরের ভিড়ে আমায় ভুলে গেলি?",
+     "hi": "कितने साल बीत गए... शहर की भीड़ में मुझे भूल गया?",
+     "en": "So many years passed... did city crowds make you forget?"
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "sit_chair",
+      "face": "tired",
+      "x": 0.42,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "clock",
+      "x": 0.2,
+      "y": null
+     },
+     {
+      "what": "table",
+      "x": 0.12,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": "sir_old",
+     "move": "out"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "sir_old",
+    "line": {
+     "bn": "লোকে যাই বলুক, তুই স্বার্থপর হতেই পারিস না রে।",
+     "hi": "लोग कुछ भी कहें, तू मतलबी हो ही नहीं सकता।",
+     "en": "Whatever people say, you can never be selfish, child."
+    },
+    "emotion": "worried",
+    "set": "doorway",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.48,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "sir_old",
+     "move": "in"
+    },
+    "sfx": [
+     "wind"
+    ],
+    "door_open": 1,
+    "lead": 0.6,
+    "pause": 0.8,
+    "min": 3.0
+   },
+   {
+    "speaker": "sir_old",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "sad",
+    "set": "home",
+    "time": "night",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "sit_floor",
+      "face": "tired",
+      "x": 0.48,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "diya",
+      "x": 0.25,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "wide",
+     "on": "sir_old",
+     "move": "in"
+    },
+    "sfx": [
+     "crickets"
+    ],
+    "lead": 1.2,
+    "pause": 1.2,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "sir_old",
+    "line": {
+     "bn": "ডাকপিয়ন ভাই, আজ কি সত্যিই আমার কোনো চিঠি নেই?",
+     "hi": "डाकिया भाई, क्या आज सच में मेरी कोई चिट्ठी नहीं?",
+     "en": "Postman brother, is there truly no letter for me today?"
+    },
+    "emotion": "sad",
+    "set": "street",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "sir_old",
+     "move": "in"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "lead": 0.6,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "sir_old",
+    "line": {
+     "bn": "চোখ দুটো যে বুজে আসছে... তুই একবার দেখা দিবি না?",
+     "hi": "आँखें बंद हो रही हैं... तू एक बार नहीं दिखेगा?",
+     "en": "My eyes are fading... will you not see me once?"
+    },
+    "emotion": "cry",
+    "set": "bedroom",
+    "time": "night",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "lie",
+      "face": "cry",
+      "x": 0.5,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "close",
+     "on": "sir_old",
+     "move": "in"
+    },
+    "sfx": [
+     "wind"
+    ],
+    "lead": 0.8,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "sir_old",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "sad",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "sit_floor",
+      "face": "tired",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "wide",
+     "on": "sir_old",
+     "move": "out"
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 1.0,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "sir_old",
+    "line": {
+     "bn": "",
+     "hi": "",
+     "en": ""
+    },
+    "emotion": "surprised",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "sit_floor",
+      "face": "confused",
+      "x": 0.28,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "sir_old",
+     "move": "in"
+    },
+    "sfx": [
+     "footsteps"
+    ],
+    "lead": 1.2,
+    "pause": 0.6,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "sir_old",
+    "line": {
+     "bn": "কে ওখানে দাঁড়িয়ে? আমার চোখের আলো যে কমে গেছে...",
+     "hi": "वहाँ कौन खड़ा है? मेरी आँखों की रोशनी कम हो गई...",
+     "en": "Who is standing there? My eyesight has grown so weak..."
+    },
+    "emotion": "worried",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "reach",
+      "face": "worried",
+      "x": 0.25,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "subhash_adult",
+      "pose": "stand",
+      "face": "sad",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "sir_old",
+     "move": "right",
+     "x": 0.45,
+     "y": 950
+    },
+    "sfx": [
+     "wind"
+    ],
+    "lead": 0.5,
+    "pause": 0.7,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "subhash_adult",
+    "line": {
+     "bn": "মাস্টারমশাই... আপনার অবাধ্য সেই গরিব ছাত্রটা ফিরে এসেছে।",
+     "hi": "मास्टरजी... आपका वह ज़िद्दी गरीब छात्र लौट आया है।",
+     "en": "Masterji... your stubborn poor student has come back."
+    },
+    "emotion": "cry",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "sit_floor",
+      "face": "surprised",
+      "x": 0.25,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "subhash_adult",
+      "pose": "stand",
+      "face": "cry",
+      "x": 0.65,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "subhash_adult",
+     "move": "in",
+     "x": 0.45,
+     "y": 950
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.6,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "sir_old",
+    "line": {
+     "bn": "সুভাষ? বাবা আমার... এ কি সত্যি তুই?",
+     "hi": "सुभाष? मेरे बच्चे... क्या यह सच में तू है?",
+     "en": "Subhash? My child... is it really you?"
+    },
+    "emotion": "cry",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "reach",
+      "face": "cry",
+      "x": 0.28,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "subhash_adult",
+      "pose": "bow",
+      "face": "cry",
+      "x": 0.62,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "sir_old",
+     "move": "in",
+     "x": 0.45,
+     "y": 950
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.5,
+    "pause": 0.7,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "subhash_adult",
+    "line": {
+     "bn": "দেরি করে ফেললাম স্যার... আমায় ক্ষমা করে দিন।",
+     "hi": "देर कर दी सर... मुझे माफ़ कर दीजिए।",
+     "en": "I was late, Sir... please forgive me."
+    },
+    "emotion": "cry",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "sit_floor",
+      "face": "cry",
+      "x": 0.28,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "subhash_adult",
+      "pose": "bow",
+      "face": "cry",
+      "x": 0.58,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "subhash_adult",
+     "move": "in",
+     "x": 0.43,
+     "y": 950
+    },
+    "sfx": [
+     "sob"
+    ],
+    "lead": 0.6,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "subhash_adult",
+    "line": {
+     "bn": "আপনার দেওয়া কলম দিয়েই আজ জেলা জজের সই করেছি।",
+     "hi": "आपकी दी कलम से ही आज जिला जज के दस्तखत किए।",
+     "en": "With your pen, I signed as district judge today."
+    },
+    "emotion": "happy",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "sit_floor",
+      "face": "surprised",
+      "x": 0.28,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "subhash_adult",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.58,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "subhash_adult",
+     "move": "in",
+     "x": 0.43,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 0.5,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "sir_old",
+    "line": {
+     "bn": "আমার বুক ভরে গেছে রে... এর চেয়ে বড় আর কী হতে পারে!",
+     "hi": "मेरा सीना चौड़ा हो गया... इससे बड़ा क्या हो सकता है!",
+     "en": "My heart is full... what could be greater than this!"
+    },
+    "emotion": "happy",
+    "set": "doorstep",
+    "time": "day",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "reach",
+      "face": "happy",
+      "x": 0.34,
+      "tear": true,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "subhash_adult",
+      "pose": "hold",
+      "face": "happy",
+      "x": 0.68,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": "sir_old",
+     "move": "in",
+     "x": 0.51,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 0.5,
+    "pause": 0.8,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "subhash_adult",
+    "line": {
+     "bn": "চলুন স্যার, এবার সারা জীবন আমি আপনার সেবা করব।",
+     "hi": "चलिए सर, अब सारी ज़िंदगी मैं आपकी सेवा करूँगा।",
+     "en": "Come Sir, now I will serve you all my life."
+    },
+    "emotion": "happy",
+    "set": "doorway",
+    "time": "day",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.4,
+      "move": 0,
+      "size": 1.0,
+      "flip": false
+     },
+     {
+      "who": "subhash_adult",
+      "pose": "hug",
+      "face": "happy",
+      "x": 0.63,
+      "move": 0,
+      "size": 1.0,
+      "flip": true
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.515,
+     "y": 950
+    },
+    "sfx": [
+     "wind"
+    ],
+    "door_open": 1,
+    "lead": 0.6,
+    "pause": 0.8,
+    "min": 3.0
+   },
+   {
+    "speaker": "sir_old",
+    "line": {
+     "bn": "আমার ছেঁড়া মাদুরেই আজ বিশ্বজয়ী রাজা বসেছে রে।",
+     "hi": "मेरी फटी चटाई पर आज दुनिया जीतने वाला राजा बैठा है।",
+     "en": "On my torn mat sits a king who conquered the world."
+    },
+    "emotion": "happy",
+    "set": "home",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "sit_chair",
+      "face": "happy",
+      "x": 0.3,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "subhash_adult",
+      "pose": "sit_floor",
+      "face": "happy",
+      "x": 0.65,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [
+     {
+      "what": "table",
+      "x": 0.88,
+      "y": null
+     },
+     {
+      "what": "diya",
+      "x": 0.48,
+      "y": null
+     }
+    ],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "in",
+     "x": 0.475,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 0.6,
+    "pause": 1.0,
+    "door_open": 0,
+    "min": 3.0
+   },
+   {
+    "speaker": "narrator",
+    "line": {
+     "bn": "শিক্ষকের আত্মত্যাগের আলোয় অন্ধকারের পথও একদিন স্বর্ণালি ভোরে পৌঁছে যায়।",
+     "hi": "शिक्षक के त्याग की रोशनी में अंधेरा रास्ता भी सुनहरी सुबह तक पहुँचता है।",
+     "en": "In the light of a teacher's sacrifice, dark paths reach a golden dawn."
+    },
+    "emotion": "happy",
+    "set": "doorstep",
+    "time": "evening",
+    "actors": [
+     {
+      "who": "sir_old",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.32,
+      "move": 0,
+      "size": 1.0
+     },
+     {
+      "who": "subhash_adult",
+      "pose": "stand",
+      "face": "happy",
+      "x": 0.62,
+      "move": 0,
+      "size": 1.0
+     }
+    ],
+    "props": [],
+    "camera": {
+     "shot": "medium",
+     "on": null,
+     "move": "out",
+     "x": 0.47,
+     "y": 950
+    },
+    "sfx": [
+     "birds"
+    ],
+    "lead": 0.8,
+    "pause": 1.8,
+    "door_open": 0,
+    "min": 3.0
+   }
+  ]
+ },
+ "videos": {
+  "bn-vertical": {
+   "lang": "bn",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 126.5,
+   "resolution": "1080x1920",
+   "bytes": 30061395,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20270102-01/MJ-20270102-01-bn-vertical.mp4",
+   "error": "",
+   "made": "2027-01-02T05:55:21+05:30"
+  },
+  "hi-vertical": {
+   "lang": "hi",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 126.3,
+   "resolution": "1080x1920",
+   "bytes": 29968303,
+   "voice": "Edge + Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20270102-01/MJ-20270102-01-hi-vertical.mp4",
+   "error": "",
+   "made": "2027-01-02T05:58:32+05:30"
+  },
+  "en-vertical": {
+   "lang": "en",
+   "format": "vertical",
+   "status": "done",
+   "tries": 1,
+   "duration": 118.4,
+   "resolution": "1080x1920",
+   "bytes": 28778632,
+   "voice": "Gemini",
+   "url": "https://github.com/abirkusum1920-cell/momotar-jaal/releases/download/MJ-20270102-01/MJ-20270102-01-en-vertical.mp4",
+   "error": "",
+   "made": "2027-01-02T06:01:51+05:30"
+  }
+ },
+ "errors": [],
+ "rating": {
+  "scores": {
+   "originality": 4.0,
+   "emotion": 7.0,
+   "story": 6.0,
+   "characters": 5.0,
+   "cinematic": 8.0,
+   "engagement": 6.0
+  },
+  "overall": 6.0,
+  "reason_bn": "গল্পটি অত্যন্ত প্রচলিত ও আবেগঘন একটি গুরু-শিষ্যের সম্পর্কের ট্র্যাকিং দেখায়, যা কিছুটা প্রেডিক্টেবল হলেও সঙ্গীতের ছোঁয়ায় বেশ হৃদয়গ্রাহী। চিত্রায়ন ও আবেগের প্রকাশ ভালো হলেও এর প্লট বা টুইস্টে নতুনত্বের অভাব রয়েছে।",
+  "by": "AI-এর নিজের মূল্যায়ন (দর্শকের রেটিং নয়)"
+ },
+ "insta": {
+  "bn": "এক টুকরো উপহার কখনো কখনো কারো ভাগ্য বদলে দিতে পারে। 🖋️✨\n\nনিজের একমাত্র সম্বল প্রিয় ফাউন্টেন পেনটি এক দুঃস্থ ছাত্রের হাতে তুলে দিয়েছিলেন এক গ্রামের শিক্ষক। ১০ বছর ধরে মানুষের টিটকারি আর দীর্ঘ নীরবতা সহ্য করেও কি বেঁচে ছিল তাঁর সেই বিশ্বাস?\n\nআপনার জীবনে কি এমন কোনো শিক্ষক আছেন যিনি আপনার পথ দেখিয়েছেন? কমেন্টে জানান! 👇\n\n#ভাঙাকলম #BengaliShortFilm #EmotionalStory #AnimationFilm #TeacherAndStudent #InspirationalStory #BengaliAnimation #ShortFilm",
+  "hi": "कभी-कभी एक छोटा सा तोहफ़ा किसी की पूरी ज़िंदगी बदल देता है। 🖋️✨\n\nएक गरीब गाँव के शिक्षक ने अपने सबसे कीमती फ़ाउंटेन पेन को एक लाचार छात्र की परीक्षा के लिए सौंप दिया। दस साल तक पूरा गाँव उन पर तंज कसता रहा, पर क्या उनका वो भरोसा रंग लाएगा?\n\nक्या आपकी ज़िंदगी में भी कोई ऐसा गुरु रहा है जिसने आपकी राह बदल दी? कमेंट्स में ज़रूर बताएं! 👇\n\n#टूटीकलम #HindiAnimation #ShortFilm #EmotionalStory #GuruShishya #HeartTouching #HindiShortFilm #Inspirational #AnimatedFilm",
+  "en": "Some gifts don't just write exams—they rewrite entire destinies. 🖋️✨\n\nAn impoverished village teacher gave away his most prized fountain pen to a destitute student. For ten long years, the village mocked his kindness while a silent sacrifice waited in the shadows.\n\nHave you ever had a teacher who completely changed your life? Tell us in the comments! 👇\n\n#TheBrokenPen #AnimatedShortFilm #EmotionalStory #TeachersTouch #InspirationalAnimation #ShortFilm #Heartwarming #IndieAnimation"
+ }
+}
